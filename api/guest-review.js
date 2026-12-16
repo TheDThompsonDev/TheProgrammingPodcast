@@ -27,6 +27,9 @@ function page() {
   <script nonce="${nonce}">
   const token = location.hash.slice(1)
   history.replaceState(null,'',location.pathname)
+  window.addEventListener('hashchange', () => {
+    if (location.hash) location.reload()
+  })
   const title = document.querySelector('h1'), message = document.querySelector('#message'), button = document.querySelector('button')
   async function review(confirm) {
     button.disabled = true

@@ -28,7 +28,10 @@ function links(message) {
   assert(!html.includes('<Example>'))
   return [...html.matchAll(/href="[^"]+\/api\/guest-review#([^"]+)"/g)].map(m=>m[1])
 }
-const [yes,no] = links(compose(sample,key))
+const delivered = compose({...sample,image:Buffer.from('preview')},key)
+assert.equal(delivered.payload.parts[1].content_id,'<guest-card>')
+assert.match(delivered.payload.parts[0].parts[1].body.content,/src="cid:guest-card"/)
+const [yes,no] = links({payload:delivered.payload.parts[0]})
 assert(yes && no && yes !== no)
 const inspect = token => request({token,confirm:false})
 const act = token => request({token,confirm:true})

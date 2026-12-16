@@ -34,7 +34,7 @@ export function compose({card, code, image, demo = false, sha}, key, now = Date.
   <b style="font: bold 13px monospace;color:#173ae2">${label} · EP. ${episode}</b>
   <h1 style="font:bold 30px/1.1 Arial;margin:12px 0">${esc(name)}</h1>
   <p>${esc(notice)}</p>
-  <img src="${source}" width="290" alt="Guest card for ${esc(name)}" style="display:block;max-width:100%;height:auto">
+  <img src="cid:guest-card" width="290" alt="Guest card for ${esc(name)}" style="display:block;max-width:100%;height:auto">
   <p><strong>${esc(role)}</strong><br>${esc(credit)}${company ? '<br>Proposed company mark · '+esc(company) : ''}</p>
   <p style="margin:24px 0"><a href="${approve}" style="background:#183de7;color:#fff;border-radius:25px;display:inline-block;padding:13px 25px;font-weight:bold;text-decoration:none">Approve</a> &nbsp;
   <a href="${dismiss}" style="background:#101113;color:#fff;border-radius:25px;display:inline-block;padding:13px 25px;font-weight:bold;text-decoration:none">Reject</a></p>
@@ -45,7 +45,7 @@ export function compose({card, code, image, demo = false, sha}, key, now = Date.
     {mime_type:'text/plain',charset:'UTF-8',body:{content:text}},
     {mime_type:'text/html',charset:'UTF-8',body:{content:html}}
   ]}
-  const payload = demo ? {mime_type:'multipart/related',parts:[message,
+  const payload = image ? {mime_type:'multipart/related',parts:[message,
     {mime_type:'image/png',content_id:'<guest-card>',filename:'guest-card.png',content_disposition:'inline',
       body:{base64_url_content:image.toString('base64url')}}]} : message
   return {code, subject, payload}
@@ -88,7 +88,7 @@ function pending(folder) {
     if (!validCode.test(code)) throw Error('Invalid code')
     const receipt = join(folder, code)
     const last = existsSync(receipt) ? Number(readFileSync(receipt,'utf8')) : 0
-    if (Date.now()-last >= lifetime) return {code,card,sha}
+    if (Date.now()-last >= lifetime) return {code,card,sha,image:git('show',sha+':'+stem+'.png')}
   }
 }
 
