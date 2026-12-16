@@ -93,12 +93,12 @@ nav a:hover, footer a:hover, .hosts a:hover, .appearances a:hover { color: var(-
 .tile .play { right: auto; left: 14px }
 .tag, #video-meta { display: block; font: 500 13px var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--blue) }
 .tile .tag { margin: 18px 0 6px }
-.time { color: white; background: #101113dc; position: absolute; right: 14px; bottom: 14px; padding: 4px 9px; font-size: 14px; font-weight: 700; border-radius: 6px }
+.time { color: white; background: var(--ink); position: absolute; right: 14px; bottom: 14px; padding: 4px 9px; font-size: 14px; font-weight: 700; border-radius: 6px }
 .hosts { display: grid; grid-template-columns: 1fr 1fr; gap: 6% }
 .hosts article { display: flex; gap: 20px; min-width: 0 }
 .portrait { border-radius: 50%; width: 23%; flex: none; aspect-ratio: 1; overflow: hidden; align-self: start }
-.portrait img { width: 200%; height: 100%; object-fit: cover; filter: grayscale(1) }
-.hosts article + article img { transform: translateX(-50%) }
+.portrait img { width: 100%; height: 100%; object-fit: cover; object-position: left; filter: grayscale(1) }
+.hosts article + article img { object-position: right }
 .hosts a { display: flex; gap: 6px; align-items: center }
 .hosts p { margin-top: 10px; color: var(--muted); line-height: 1.65 }
 

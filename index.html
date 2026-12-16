@@ -102,8 +102,15 @@
       <div class="wrap">
         <h2>The guest <em>lineup</em></h2>
         <div class="guest-stage">
-          <svg class="backprint" viewBox="-15 0 740 535" preserveAspectRatio="none" aria-hidden="true"><use href="#blue-brush"/></svg>
-          <svg class="backprint" viewBox="-15 0 740 535" preserveAspectRatio="none" aria-hidden="true"><use href="#blue-brush"/></svg>
+          <svg class="backprint" viewBox="0 0 740 1070" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <pattern id="lineup-brush" patternUnits="userSpaceOnUse" width="740" height="1070">
+                <use href="#blue-brush" x="15"/>
+                <use href="#blue-brush" transform="translate(725 535) scale(-1 1)"/>
+              </pattern>
+            </defs>
+            <rect width="740" height="1070" fill="url(#lineup-brush)"/>
+          </svg>
           <div id="guest-list" class="gallery" role="group" aria-label="Guest interviews">
             <button class="lineup-card guest-invite" data-contact>
               <span class="polaroid">

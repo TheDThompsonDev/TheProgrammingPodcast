@@ -47,6 +47,34 @@ async function visit(page, path, width, height = 850) {
   await page.evaluate(() => document.fonts.ready)
 }
 
+async function checkHomepage(page) {
+  const gallery = page.getByRole('group', { name: 'Guest interviews' })
+  const cards = await gallery.locator('.guest').allInnerTexts()
+  assert(cards.length > 0)
+  for (const text of cards) {
+    assert.equal(await gallery.getByRole('button', { name: text }).count(), 1, text)
+  }
+  assert.equal(await page.getByRole('button', { name: 'Watch highlights', exact: true }).count(), 1)
+
+  // Axe doesn't measure text rendered through SVG <use>. Check the ink against its backing.
+  const ratios = await page.evaluate(() => {
+    const { Color, getContrast } = window.axe.commons.color
+    function contrast(background, foreground) {
+      const bg = new Color(), fg = new Color()
+      bg.parseString(background)
+      fg.parseString(foreground)
+      return getContrast(bg, fg)
+    }
+    const [outline, names] = document.querySelectorAll('#show-art .labels use')
+    const stamp = document.querySelector('.stamp')
+    return {
+      hosts: contrast(getComputedStyle(outline).stroke, getComputedStyle(names).fill),
+      stamp: contrast(getComputedStyle(stamp).backgroundColor, getComputedStyle(stamp.querySelector('use')).fill)
+    }
+  })
+  for (const [label, ratio] of Object.entries(ratios)) assert(ratio >= 4.5, label + ' contrast ' + ratio)
+}
+
 async function scan() {
   const page = await newPage()
   await page.addInitScript({ content: axe.source })
@@ -54,6 +82,7 @@ async function scan() {
     const [path, width, trigger] = jobs.shift()
     await visit(page, path, width, width === 320 ? 256 : 850)
     if (trigger) await page.locator(trigger).click()
+    if (path === '/' && !trigger) await checkHomepage(page)
     const result = await page.evaluate(async () => {
       const { violations, incomplete } = await window.axe.run({
         runOnly: { type: 'tag', values: ['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa','best-practice'] },
@@ -62,10 +91,12 @@ async function scan() {
       return {
         overflow: document.documentElement.scrollWidth > innerWidth,
         violations: violations.map(rule => [rule.id, rule.nodes[0].target, rule.helpUrl]),
-        manual: incomplete.map(rule => rule.id)
+        manual: incomplete.map(rule => rule.id),
+        unmeasured: incomplete.find(rule => rule.id === 'color-contrast')?.nodes.map(node => node.target)
       }
     })
-    if (result.overflow || result.violations.length) failures.push({ path, width, trigger, ...result })
+    if (result.overflow || result.violations.length || (path === '/' && !trigger && result.unmeasured?.length))
+      failures.push({ path, width, trigger, ...result })
     result.manual.forEach(id => manual.add(id))
   }
   await page.close()

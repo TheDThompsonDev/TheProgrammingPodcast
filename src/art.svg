@@ -40,9 +40,15 @@
       </g>
     </g>
   </g>
-  <g class="labels" fill="#101114">
-    <text x="23" y="88" transform="rotate(-9 23 88)">Danny</text>
-    <text x="629" y="50" transform="rotate(8 629 50)">Leon</text>
+  <defs>
+    <g id="host-names">
+      <text x="23" y="88" transform="rotate(-9 23 88)">Danny</text>
+      <text x="629" y="50" transform="rotate(8 629 50)">Leon</text>
+    </g>
+  </defs>
+  <g class="labels" fill="var(--ink)">
+    <use href="#host-names" stroke="var(--paper)" stroke-width="5" stroke-linejoin="round"/>
+    <use href="#host-names"/>
     <g stroke="#101114" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
       <path d="M31 98Q26 116 49 128M44 114Q46 124 51 129L35 132"/>
       <path d="M674 62Q667 79 632 92M641 77 629 93Q642 92 653 98"/>

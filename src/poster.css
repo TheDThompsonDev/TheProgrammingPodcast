@@ -87,7 +87,7 @@ body::after {
 .added-company svg { fill: currentColor; width: 1em; height: 1em }
 .company-name { display: none }
 @media (forced-colors: active) {
-  .company-logos img, body::after, #guests::before { display: none }
+  .company-logos img, body::after, .backprint { display: none }
   .company-name { display: inline }
   .company-logos button { border: 1px solid ButtonText; padding-inline: 10px }
 }
@@ -97,15 +97,13 @@ body::after {
 main h2 { font: 400 clamp(58px, 5.55vw, 88px)/1 var(--display); text-transform: uppercase; letter-spacing: -.016em }
 main h2 em { color: var(--blue); font: 400 .92em/1 var(--marker); text-transform: none; display: inline-block; transform: rotate(-6deg); letter-spacing: -.06em }
 #guests { color: var(--paper); background: #111214; overflow: clip; position: relative; padding-block: clamp(36px,3.4vw,60px) clamp(48px,5vw,80px) }
-#guests::before { content: ''; position: absolute; inset: 0; background: url('/grain.svg'); opacity: .09; pointer-events: none }
 #guests h2 { position: relative; z-index: 1; margin-bottom: clamp(42px, 4vw, 66px) }
 #guests h2 em { color: var(--flash); margin-left: -.04em }
 .guest-stage { position: relative; isolation: isolate }
 .backprint {
-  position: absolute; top: 0; left: 50%; width: min(120%, 100vw); height: 50%;
+  position: absolute; top: 0; left: 50%; width: min(120%, 100vw); height: 100%;
   z-index: -1; pointer-events: none; transform: translateX(-50%); overflow: visible;
 }
-.backprint + .backprint { top: 50%; transform: translateX(-50%) scaleX(-1) }
 .gallery .guest-invite .play svg { fill: none; width: 58%; height: auto; margin: 0 }
 .guest-invite .guest-image { background: var(--flash) }
 #other-visits .more { white-space: normal; font-size: 14px }
@@ -116,13 +114,13 @@ main h2 em { color: var(--blue); font: 400 .92em/1 var(--marker); text-transform
   gap: clamp(40px, 4.5vw, 74px) clamp(8px, .85vw, 16px);
 }
 .lineup-card {
-  --tilt: -7deg; --shift: 3%;
+  --tilt: -4deg; --shift: 3%;
   color: var(--ink); position: relative; text-align: left;
   display: flex; min-width: 0; align-items: stretch;
 }
 .lineup-card:nth-child(4n+2) { --tilt: -2deg; --shift: -2.5%; z-index: 1 }
 .lineup-card:nth-child(4n+3) { --tilt: 2.5deg; --shift: -2%; z-index: 1 }
-.lineup-card:nth-child(4n) { --tilt: 7deg; --shift: 3% }
+.lineup-card:nth-child(4n) { --tilt: 4deg; --shift: 3% }
 .polaroid {
   display: block; width: 100%; padding: 3%; background: #fffcf2;
   border: 2px solid var(--ink); border-radius: 5px;
@@ -146,7 +144,8 @@ main h2 em { color: var(--blue); font: 400 .92em/1 var(--marker); text-transform
 }
 .lineup-card .play { color: var(--paper); background: var(--ink); width: 15%; aspect-ratio: 1; height: auto; bottom: 6%; right: 6%; border: 1px solid #ffffffa1 }
 .lineup-card:is(:hover,:focus-visible) .play { background: var(--flash); color: var(--ink) }
-.caption { padding: 5% 2% 4%; display: block }
+.caption { position: relative; padding: 5% 2% 4%; display: block }
+.caption > * { width: fit-content }
 .caption strong { display: block; font: 400 clamp(21px,2.05vw,32px)/1.1 var(--display); text-transform: uppercase }
 .role, .credit { display: block; font-size: clamp(13px,1.04vw,16px); line-height: 1.26; letter-spacing: -.025em; text-wrap: balance }
 .role { margin-top: 7px; font-weight: 720 }
@@ -177,9 +176,9 @@ main h2 em { color: var(--blue); font: 400 .92em/1 var(--marker); text-transform
 @media (max-width: 1100px) {
   .intro p { max-width: 94%; margin-top: 2em }
   .gallery { --cols: 3 }
-  .gallery .lineup-card:nth-child(3n+1) { --tilt: -7deg; --shift: 3%; z-index: 0 }
+  .gallery .lineup-card:nth-child(3n+1) { --tilt: -4deg; --shift: 3%; z-index: 0 }
   .gallery .lineup-card:nth-child(3n+2) { --tilt: -1deg; --shift: -3%; z-index: 1 }
-  .gallery .lineup-card:nth-child(3n) { --tilt: 7deg; --shift: 3%; z-index: 0 }
+  .gallery .lineup-card:nth-child(3n) { --tilt: 4deg; --shift: 3%; z-index: 0 }
   .caption strong { font-size: 2.5vw }
 }
 @media (max-width: 920px) {
