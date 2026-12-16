@@ -1,0 +1,214 @@
+{
+  "title": "The Software Developer's AI Cheat Sheet Revealed",
+  "date": "2025-05-15",
+  "seconds": 3632,
+  "audio": "https://anchor.fm/s/fd45682c/podcast/play/102698660/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-15%2F400336000-44100-2-30ccd498601cc.mp3",
+  "apple": "https://podcasts.apple.com/us/podcast/the-software-developers-ai-cheat-sheet-revealed/id1778885184?i=1000708586482",
+  "spotify": "https://open.spotify.com/episode/4MgI740flMNvvU5BMYxcp0",
+  "notesSource": "rss",
+  "notes": [
+    "In this episode of The Programming Podcast, Danny Thompson and Leon Noel are joined by special guest Santiago, a machine learning engineer and teacher of the Machine Learning School cohort, for one of the most actionable and grounded AI discussions in tech today.",
+    "We cut through the hype and dive deep into:",
+    "- How AI is (and isn’t) replacing developers",
+    "- Using AI as a co-pilot vs letting AI drive",
+    "- Vector databases, embeddings, and Retrieval-Augmented Generation (RAG)",
+    "- Model Context Protocol (MCP), agent-based systems, and why no one agrees on what an agent is",
+    "- The underhyped power of edge ML and TinyML",
+    "- Real-world agent use cases (like automating DocuSign workflows)",
+    "- Getting started with AI as a developer today — beyond building chatbots",
+    "Follow our Guest Co-host:",
+    "https://x.com/svpino",
+    "https://www.ml.school/",
+    "https://www.youtube.com/@UCgLxmJ8xER7Y7sywMN5SfWg",
+    "This episode is loaded with insights for junior devs, industry veterans, and anyone curious about building real AI-enhanced applications.",
+    "🔔 Don’t forget to like, comment, and subscribe for more developer-first conversations!",
+    "⏱️ Timestamps & Chapters:",
+    "0:00 – Will AI Replace Software Developers?",
+    "0:45 – Embracing AI as a Developer Tool",
+    "2:00 – Meet the Hosts and Guest (Danny, Leon, Santiago)",
+    "3:20 – Leon’s AI Skepticism Journey",
+    "4:30 – Why “AI Won’t Replace You, But Someone Using It Might”",
+    "6:30 – Becoming a Solo Builder at Scale with AI",
+    "8:15 – Real Examples of Using AI to Get More Done",
+    "9:45 – AI and the Power of Prototyping",
+    "11:00 – AI Co-pilot vs. You Co-piloting AI",
+    "13:00 – Future of Tools Built for AI (MCP, A2A)",
+    "14:40 – Shifting Between Developer Modes with AI",
+    "17:00 – Intro to Vector Databases & Embeddings",
+    "20:45 – What is Retrieval-Augmented Generation (RAG)?",
+    "23:00 – Large Context Windows vs RAG: Is RAG Still Relevant?",
+    "25:30 – Indexing Speed & Clustering Explained with Spice Rack Analogy",
+    "27:50 – Why Grounding Matters (Reducing Hallucinations in LLMs)",
+    "31:00 – The Importance of the Ingestion Layer",
+    "32:10 – Other Crucial AI Trends: MCP, Agent-to-Agent",
+    "33:00 – Defining AI Agents (Why No One Agrees)",
+    "35:00 – The Browser Wars of Agent Definitions",
+    "36:30 – Overhyped vs Underrepresented AI Concepts",
+    "38:00 – Specialized Tools for AI Builders",
+    "39:45 – Agents Will Be the Next Microservices",
+    "41:00 – Real-World Example: AI + DocuSign + Slack + Asana Integration",
+    "43:00 – Underhyped: TinyML and AI on Edge Devices",
+    "45:00 – Apple’s Adapter Strategy with LoRA Models",
+    "47:00 – Companies Aren’t Ready to Train Custom Models Yet",
+    "48:30 – Santiago’s Current AI Stack: Cursor, Windsurf, Tracer, and More",
+    "50:30 – Specialized Tools for GitHub Issues, Jupyter Notebooks",
+    "52:20 – Fine-Tuning Tools & Lightweight Model Training (DPO, RLHF)",
+    "54:00 – Ask Danny, Leon & Santiago: How to Get Started in AI",
+    "55:00 – First Project Ideas: RAG with YouTube, Building MCP Servers",
+    "58:00 – Easy Agent Idea: Email Filter for Promotions",
+    "59:00 – Leon’s Learning Stack: FastAI, MCP Docs, Replicate",
+    "1:00:00 – Danny’s Favorite Beginner Project: Alt Text Generator",
+    "1:00:25 – Wrap-Up and Goodbye"
+  ],
+  "links": [
+    "https://x.com/svpino",
+    "https://www.ml.school/",
+    "https://www.youtube.com/@UCgLxmJ8xER7Y7sywMN5SfWg"
+  ],
+  "chapters": [
+    [
+      0,
+      "Will AI Replace Software Developers?"
+    ],
+    [
+      45,
+      "Embracing AI as a Developer Tool"
+    ],
+    [
+      120,
+      "Meet the Hosts and Guest (Danny, Leon, Santiago)"
+    ],
+    [
+      200,
+      "Leon’s AI Skepticism Journey"
+    ],
+    [
+      270,
+      "Why “AI Won’t Replace You, But Someone Using It Might”"
+    ],
+    [
+      390,
+      "Becoming a Solo Builder at Scale with AI"
+    ],
+    [
+      495,
+      "Real Examples of Using AI to Get More Done"
+    ],
+    [
+      585,
+      "AI and the Power of Prototyping"
+    ],
+    [
+      660,
+      "AI Co-pilot vs. You Co-piloting AI"
+    ],
+    [
+      780,
+      "Future of Tools Built for AI (MCP, A2A)"
+    ],
+    [
+      880,
+      "Shifting Between Developer Modes with AI"
+    ],
+    [
+      1020,
+      "Intro to Vector Databases & Embeddings"
+    ],
+    [
+      1245,
+      "What is Retrieval-Augmented Generation (RAG)?"
+    ],
+    [
+      1380,
+      "Large Context Windows vs RAG: Is RAG Still Relevant?"
+    ],
+    [
+      1530,
+      "Indexing Speed & Clustering Explained with Spice Rack Analogy"
+    ],
+    [
+      1670,
+      "Why Grounding Matters (Reducing Hallucinations in LLMs)"
+    ],
+    [
+      1860,
+      "The Importance of the Ingestion Layer"
+    ],
+    [
+      1930,
+      "Other Crucial AI Trends: MCP, Agent-to-Agent"
+    ],
+    [
+      1980,
+      "Defining AI Agents (Why No One Agrees)"
+    ],
+    [
+      2100,
+      "The Browser Wars of Agent Definitions"
+    ],
+    [
+      2190,
+      "Overhyped vs Underrepresented AI Concepts"
+    ],
+    [
+      2280,
+      "Specialized Tools for AI Builders"
+    ],
+    [
+      2385,
+      "Agents Will Be the Next Microservices"
+    ],
+    [
+      2460,
+      "Real-World Example: AI + DocuSign + Slack + Asana Integration"
+    ],
+    [
+      2580,
+      "Underhyped: TinyML and AI on Edge Devices"
+    ],
+    [
+      2700,
+      "Apple’s Adapter Strategy with LoRA Models"
+    ],
+    [
+      2820,
+      "Companies Aren’t Ready to Train Custom Models Yet"
+    ],
+    [
+      2910,
+      "Santiago’s Current AI Stack: Cursor, Windsurf, Tracer, and More"
+    ],
+    [
+      3030,
+      "Specialized Tools for GitHub Issues, Jupyter Notebooks"
+    ],
+    [
+      3140,
+      "Fine-Tuning Tools & Lightweight Model Training (DPO, RLHF)"
+    ],
+    [
+      3240,
+      "Ask Danny, Leon & Santiago: How to Get Started in AI"
+    ],
+    [
+      3300,
+      "First Project Ideas: RAG with YouTube, Building MCP Servers"
+    ],
+    [
+      3480,
+      "Easy Agent Idea: Email Filter for Promotions"
+    ],
+    [
+      3540,
+      "Leon’s Learning Stack: FastAI, MCP Docs, Replicate"
+    ],
+    [
+      3600,
+      "Danny’s Favorite Beginner Project: Alt Text Generator"
+    ],
+    [
+      3625,
+      "Wrap-Up and Goodbye"
+    ]
+  ]
+}

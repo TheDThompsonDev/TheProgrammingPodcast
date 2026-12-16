@@ -1,0 +1,114 @@
+{
+  "title": "The ONLY JavaScript Roadmap You’ll Ever Need (For Devs in 2025)",
+  "date": "2025-08-07",
+  "seconds": 4262,
+  "audio": "https://anchor.fm/s/fd45682c/podcast/play/106549407/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-7-7%2F405256310-44100-2-65411e26dbb6d.mp3",
+  "apple": "https://podcasts.apple.com/us/podcast/the-only-javascript-roadmap-youll-ever-need-for-devs-in-2025/id1778885184?i=1000721034929",
+  "spotify": "https://open.spotify.com/episode/6IVJHNaeAmPyTKP4zHkHXB",
+  "notesSource": "rss",
+  "notes": [
+    "If you're learning JavaScript in 2025, **this is the definitive roadmap** you didn’t know you needed. Whether you're just opening your first `.js` file or you’ve been dabbling and finally want to get serious, this episode of *The Programming Podcast* with Danny Thompson and Leon Noel is a *masterclass in what actually matters*.",
+    "NEW SITE https://www.programmingpodcast.com/",
+    "Stay in Touch:",
+    "📧 Have ideas or questions for the show? Or are you a business that wants to talk business?",
+    "Email us at dannyandleonspodcast@gmail.com!",
+    "💡 Sponsor: Level Up Financial Planning",
+    "Changing careers or increasing your income? Get financial clarity with Level Up Financial Planning—helping early and mid-career tech professionals secure their financial future. Visit LevelUpFinancialPlanning.com for a free consultation!",
+    "https://www.levelupfinancialplanning.com/",
+    "Danny Thompson",
+    "https://x.com/DThompsonDev",
+    "https://www.linkedin.com/in/DThompsonDev",
+    "www.DThompsonDev.com",
+    "Leon Noel",
+    "https://x.com/leonnoel",
+    "https://www.linkedin.com/in/leonnoel/",
+    "https://100devs.org/",
+    "📧 Have ideas or questions for the show? Or are you a business that wants to talk business?",
+    "Email us at dannyandleonspodcast@gmail.com!",
+    "We break down:",
+    "* ✅ What to learn (and **why** each concept matters)",
+    "* ✅ How to structure your learning path without getting overwhelmed",
+    "* ✅ The **hard truths** about JavaScript in the real world",
+    "* ✅ Mistakes that beginners make (and how to avoid them)",
+    "* ✅ How to go from *tutorial nightmares* to building projects that actually get you hired",
+    "“You don’t need 50 tutorials, you need 20 projects that work your brain in the right way.”",
+    "We cover everything from fundamentals (variables, loops, functions) to advanced topics like async/await, the event loop, testing, and working with frameworks like React and backend tools like Node.js. We don’t just tell you *what* to learn — we tell you *how to think like a developer*.",
+    "Whether you're headed toward a front-end career, full stack mastery, or just want to build real apps, this roadmap will serve you today and 10 years from now. No fluff. No hype. Just honest, actionable advice from two developers who have taught thousands of devs to land six-figure jobs.",
+    "Leave a comment with the word (gotta watch to the end) if you made it to the end. We want to shout out the real ones.",
+    "🔔 Subscribe for more episodes, and drop a like if you got value, it costs nothing but tells us to keep going.",
+    "Chapters",
+    "00:00 – Why This Roadmap Had to Be Made",
+    "03:15 – The Only Reason to Learn JavaScript in 2025",
+    "06:30 – What Companies Actually Use JavaScript For",
+    "10:00 – The Big 4: Variables, Loops, Conditionals, Functions",
+    "17:00 – Arrays, Objects, and the Must-Know Methods (Map, Filter, Reduce)",
+    "23:30 – Practice Over Theory: Codewars, Repetition & Your First 20 Projects",
+    "29:00 – Async/Await, APIs, and What the Event Loop Actually Does",
+    "35:00 – DOM Manipulation vs. JavaScript: What’s Really Going On",
+    "38:30 – When to Learn React, Node, and TypeScript",
+    "44:00 – Why Testing (Especially Unit Testing) Makes You Stand Out",
+    "51:00 – Git, GitHub, and Getting Comfortable with Deployment",
+    "56:00 – Stop Being Scared of Errors — Learn to Debug Like a Dev",
+    "01:00:00 – Building the Mindset to Learn Forever",
+    "01:05:00 – Final Thoughts + Community Q&A Prompt"
+  ],
+  "links": [
+    "https://www.programmingpodcast.com/",
+    "https://www.levelupfinancialplanning.com/",
+    "https://x.com/DThompsonDev",
+    "https://www.linkedin.com/in/DThompsonDev",
+    "https://x.com/leonnoel",
+    "https://www.linkedin.com/in/leonnoel/",
+    "https://100devs.org/"
+  ],
+  "chapters": [
+    [
+      0,
+      "Why This Roadmap Had to Be Made"
+    ],
+    [
+      195,
+      "The Only Reason to Learn JavaScript in 2025"
+    ],
+    [
+      390,
+      "What Companies Actually Use JavaScript For"
+    ],
+    [
+      600,
+      "The Big 4: Variables, Loops, Conditionals, Functions"
+    ],
+    [
+      1020,
+      "Arrays, Objects, and the Must-Know Methods (Map, Filter, Reduce)"
+    ],
+    [
+      1410,
+      "Practice Over Theory: Codewars, Repetition & Your First 20 Projects"
+    ],
+    [
+      1740,
+      "Async/Await, APIs, and What the Event Loop Actually Does"
+    ],
+    [
+      2100,
+      "DOM Manipulation vs. JavaScript: What’s Really Going On"
+    ],
+    [
+      2310,
+      "When to Learn React, Node, and TypeScript"
+    ],
+    [
+      2640,
+      "Why Testing (Especially Unit Testing) Makes You Stand Out"
+    ],
+    [
+      3060,
+      "Git, GitHub, and Getting Comfortable with Deployment"
+    ],
+    [
+      3360,
+      "Stop Being Scared of Errors — Learn to Debug Like a Dev"
+    ]
+  ]
+}

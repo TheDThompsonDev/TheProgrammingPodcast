@@ -1,0 +1,126 @@
+{
+  "title": "Opus 4.6 and Codex 5.3 Just Dropped at the Same Time! They Not Like US?!",
+  "date": "2026-02-12",
+  "seconds": 3192,
+  "audio": "https://traffic.megaphone.fm/APO9298648323.mp3",
+  "apple": "https://podcasts.apple.com/us/podcast/opus-4-6-and-codex-5-3-just-dropped-at-the-same-time/id1778885184?i=1000749508021",
+  "spotify": "https://open.spotify.com/episode/1wElOTChO6ri0zO9VOPGt9",
+  "notesSource": "rss",
+  "notes": [
+    "In this episode, Danny and Leon break down a massive 48 hours in AI. With the surprise drop of Anthropic Opus 4.6 and OpenAI’s Codex 5.3, the landscape for software engineers has shifted again. We dive deep into what a 1-million-token context window actually means for your workflow, the rise of Agent Teams, and why \"vibe coding\" recently led to a massive security blunder in the dev community. We also answer a listener question about whether custom code or off-the-shelf builders like Shopify are the right choice for small business clients.",
+    "📑 Chapters",
+    "0:00 – Intro: The Drake vs. Kendrick of AI Drops",
+    "1:20 – Opus 4.6 Metrics & Terminal Bench 2.0",
+    "3:02 – The 1-Million-Token Window: Game Changer or Overkill?",
+    "4:36 – How Large Context Affects Codebase Scanning",
+    "5:45 – Adaptive vs. Extended Thinking: Effort Parameters Explained",
+    "7:50 – The Gemini Ratchet: How Google Set the Standard for Context",
+    "9:15 – Playwright & MCP: Unlocking Visual Testing with Massive Windows",
+    "10:55 – Understanding Context Rot & Reduction in Long Chats",
+    "13:30 – Does a Million Tokens Kill RAG? (Retrieval-Augmented Generation)",
+    "14:35 – Orchestration Layers: Sub-Agents vs. Agent Teams",
+    "17:23 – Cost Analysis: Comparing Sonnet 4.5 vs. Opus 4.6 Pricing",
+    "20:00 – Anthropic’s Response to Developer Complaints (The \"Think Harder\" Meme)",
+    "22:20 – Skill Frameworks & Code Standards Files",
+    "24:45 – The \"Feel\" of the Model: Speed vs. Risk-Taking in Logic",
+    "27:00 – Current Dev Workflows: When to switch to Codex 5.3",
+    "30:50 – Prompt Engineering in the Thinking Model Era",
+    "32:45 – Sam Altman’s \"Bar\" & The Reality of Benchmarks",
+    "36:15 – Is Coding Dead? Addressing the Hype Cycle and Management Fears",
+    "37:55 – The \"Maltbot\" Security Blunder: Why Humans Must Stay in the Loop",
+    "42:15 – AI in WebDev vs. Embedded Systems & Cloud",
+    "45:55 – Q&A: Website Builders (Shopify/Wix) vs. Custom Code for Clients",
+    "50:50 – Final Thoughts: Selling Your Time and Knowledge, Not Just Syntax"
+  ],
+  "links": [],
+  "chapters": [
+    [
+      0,
+      "Intro: The Drake vs. Kendrick of AI Drops"
+    ],
+    [
+      80,
+      "Opus 4.6 Metrics & Terminal Bench 2.0"
+    ],
+    [
+      182,
+      "The 1-Million-Token Window: Game Changer or Overkill?"
+    ],
+    [
+      276,
+      "How Large Context Affects Codebase Scanning"
+    ],
+    [
+      345,
+      "Adaptive vs. Extended Thinking: Effort Parameters Explained"
+    ],
+    [
+      470,
+      "The Gemini Ratchet: How Google Set the Standard for Context"
+    ],
+    [
+      555,
+      "Playwright & MCP: Unlocking Visual Testing with Massive Windows"
+    ],
+    [
+      655,
+      "Understanding Context Rot & Reduction in Long Chats"
+    ],
+    [
+      810,
+      "Does a Million Tokens Kill RAG? (Retrieval-Augmented Generation)"
+    ],
+    [
+      875,
+      "Orchestration Layers: Sub-Agents vs. Agent Teams"
+    ],
+    [
+      1043,
+      "Cost Analysis: Comparing Sonnet 4.5 vs. Opus 4.6 Pricing"
+    ],
+    [
+      1200,
+      "Anthropic’s Response to Developer Complaints (The \"Think Harder\" Meme)"
+    ],
+    [
+      1340,
+      "Skill Frameworks & Code Standards Files"
+    ],
+    [
+      1485,
+      "The \"Feel\" of the Model: Speed vs. Risk-Taking in Logic"
+    ],
+    [
+      1620,
+      "Current Dev Workflows: When to switch to Codex 5.3"
+    ],
+    [
+      1850,
+      "Prompt Engineering in the Thinking Model Era"
+    ],
+    [
+      1965,
+      "Sam Altman’s \"Bar\" & The Reality of Benchmarks"
+    ],
+    [
+      2175,
+      "Is Coding Dead? Addressing the Hype Cycle and Management Fears"
+    ],
+    [
+      2275,
+      "The \"Maltbot\" Security Blunder: Why Humans Must Stay in the Loop"
+    ],
+    [
+      2535,
+      "AI in WebDev vs. Embedded Systems & Cloud"
+    ],
+    [
+      2755,
+      "Q&A: Website Builders (Shopify/Wix) vs. Custom Code for Clients"
+    ],
+    [
+      3050,
+      "Final Thoughts: Selling Your Time and Knowledge, Not Just Syntax"
+    ]
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "title": "How One Email Nearly Broke the Internet!",
+  "date": "2025-09-15",
+  "seconds": 3209,
+  "audio": "https://anchor.fm/s/fd45682c/podcast/play/108334030/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-8-15%2F407524107-44100-2-849a46271c9c8.mp3",
+  "apple": "https://podcasts.apple.com/us/podcast/how-one-email-nearly-broke-the-internet/id1778885184?i=1000726924183",
+  "spotify": "https://open.spotify.com/episode/3YmfCJYqLGLmlJK0N8Zyhu",
+  "notesSource": "youtube",
+  "notes": [
+    "One phishy email to an npm maintainer set off a supply-chain scare that could’ve torched the webyet the real on-chain damage was… cents. Listen to The Programming Podcast on Spotify or wherever else you listen to podcasts! https://open.spotify.com/episode/3YmfCJYqLGLmlJK0N8Zyhu?si=127b0f7993464f86",
+    "In this episode, we break down how a fake npm 2FA reset (from npmjs.help) led to malicious releases of popular packages like chalk and debug, how the payload hijacked browser crypto flows (monkey-patching window.ethereum, fetch, and XHR), why the blast radius stayed small, and what teams did right (shoutout to Aikido & Vercel).",
+    "We finish with a rapid “Career Corner” on how to follow up after an interview—with copy-ready lines you can use.",
+    "SITE https://www.programmingpodcast.com/",
+    "Stay in Touch:",
+    "📧 Have ideas or questions for the show? Or are you a business that wants to talk business?",
+    "Email us at dannyandleonspodcast@gmail.com!",
+    "Danny Thompson",
+    "https://x.com/DThompsonDev",
+    "https://www.linkedin.com/in/DThompsonDev",
+    "www.DThompsonDev.com",
+    "Leon Noel",
+    "https://x.com/leonnoel",
+    "https://www.linkedin.com/in/leonnoel/",
+    "https://100devs.org/",
+    "📧 Have ideas or questions for the show? Or are you a business that wants to talk business?",
+    "Email us at dannyandleonspodcast@gmail.com!",
+    "You’ll learn:",
+    "- Spotting modern phishing (look-alike TLDs, urgency cues)",
+    "- What the malware did and why front-end focus limited impact",
+    "- The minute-by-minute timeline from phish → publish → takedown",
+    "- Practical defenses: pin versions, lockfiles, audits, password managers, least-privilege tokens",
+    "- How to write a follow-up email that closes",
+    "If this helps, hit 👍 and share with a teammate.",
+    "Chapters",
+    "0:00 – The phish that “almost destroyed the internet” (cold open)",
+    "0:24 – Who clicked: maintainer behind big OSS (chalk, debug)",
+    "0:44 – Payload in plain English (browser wallet-drainer)",
+    "1:04 – Actual impact vs. potential blast radius",
+    "1:20 – Intro + what we’ll cover",
+    "2:23 – Why this story is everywhere & our plan",
+    "3:43 – What you’ll know by the end (safety + lessons)",
+    "4:20 – Act 1: The Email — npmjs.help and urgency tactics",
+    "6:08 – Phishing 101: quick checks before you click",
+    "8:25 – Psychology of scams (filtering + anecdotes)",
+    "12:17 – Act 2: The Payload — monkey-patching fetch/XHR/window.ethereum",
+    "14:44 – Why front-end focus limited the damage",
+    "16:41 – How it was caught (Node fetch ReferenceErrors)",
+    "17:52 – Six–eight hours to fix: containment recap",
+    "20:04 – Magic links & password managers (practical wins)",
+    "22:15 – Act 3: The Timeline — 18 packages, what happened when",
+    "23:39 – Minutes matter: publish → detection → takedown",
+    "25:12 – Community/GitHub issues light up; npm intervenes",
+    "26:48 – Root-cause analysis & related accounts",
+    "28:32 – “System worked” takeaways (+ why that’s good)",
+    "31:18 – Dev hygiene: pin versions, audits, reduce deps",
+    "33:10 – Myths debunked (no, every machine wasn’t “fully owned”)",
+    "35:04 – Shout-outs: Aikido, Vercel, others that responded fast",
+    "38:22 – Career Corner: following up after interviews (templates)",
+    "53:22 – Wrap-up & next steps",
+    "Helpful links (add your URLs)",
+    "Aikido write-up / detection notes",
+    "Vercel incident summary + cache purge notes",
+    "npm/GitHub advisories for affected packages",
+    "Password manager recommendations / setup guide"
+  ],
+  "links": [
+    "https://open.spotify.com/episode/3YmfCJYqLGLmlJK0N8Zyhu?si=127b0f7993464f86",
+    "https://www.programmingpodcast.com/",
+    "https://x.com/DThompsonDev",
+    "https://www.linkedin.com/in/DThompsonDev",
+    "https://x.com/leonnoel",
+    "https://www.linkedin.com/in/leonnoel/",
+    "https://100devs.org/"
+  ],
+  "chapters": [
+    [
+      0,
+      "The phish that “almost destroyed the internet” (cold open)"
+    ],
+    [
+      24,
+      "Who clicked: maintainer behind big OSS (chalk, debug)"
+    ],
+    [
+      44,
+      "Payload in plain English (browser wallet-drainer)"
+    ],
+    [
+      64,
+      "Actual impact vs. potential blast radius"
+    ],
+    [
+      80,
+      "Intro + what we’ll cover"
+    ],
+    [
+      143,
+      "Why this story is everywhere & our plan"
+    ],
+    [
+      223,
+      "What you’ll know by the end (safety + lessons)"
+    ],
+    [
+      260,
+      "Act 1: The Email — npmjs.help and urgency tactics"
+    ],
+    [
+      368,
+      "Phishing 101: quick checks before you click"
+    ],
+    [
+      505,
+      "Psychology of scams (filtering + anecdotes)"
+    ],
+    [
+      737,
+      "Act 2: The Payload — monkey-patching fetch/XHR/window.ethereum"
+    ],
+    [
+      884,
+      "Why front-end focus limited the damage"
+    ],
+    [
+      1001,
+      "How it was caught (Node fetch ReferenceErrors)"
+    ],
+    [
+      1072,
+      "Six–eight hours to fix: containment recap"
+    ],
+    [
+      1204,
+      "Magic links & password managers (practical wins)"
+    ],
+    [
+      1335,
+      "Act 3: The Timeline — 18 packages, what happened when"
+    ],
+    [
+      1419,
+      "Minutes matter: publish → detection → takedown"
+    ],
+    [
+      1512,
+      "Community/GitHub issues light up; npm intervenes"
+    ],
+    [
+      1608,
+      "Root-cause analysis & related accounts"
+    ],
+    [
+      1712,
+      "“System worked” takeaways (+ why that’s good)"
+    ],
+    [
+      1878,
+      "Dev hygiene: pin versions, audits, reduce deps"
+    ],
+    [
+      1990,
+      "Myths debunked (no, every machine wasn’t “fully owned”)"
+    ],
+    [
+      2104,
+      "Shout-outs: Aikido, Vercel, others that responded fast"
+    ],
+    [
+      2302,
+      "Career Corner: following up after interviews (templates)"
+    ],
+    [
+      3202,
+      "Wrap-up & next steps"
+    ]
+  ]
+}

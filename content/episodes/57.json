@@ -1,0 +1,91 @@
+{
+  "title": "Production Error EXPOSED: Internal Variables Leaked Public (Software Developers React)",
+  "date": "2025-12-19",
+  "seconds": 2547,
+  "audio": "https://traffic.megaphone.fm/APO4078299053.mp3",
+  "apple": "https://podcasts.apple.com/us/podcast/production-error-exposed-internal-variables-leaked/id1778885184?i=1000741985593",
+  "spotify": "https://open.spotify.com/episode/2MP7EydaLmACgqMVcKlsP4",
+  "notesSource": "rss",
+  "notes": [
+    "We caught a massive production error during the new Steam Machine launch that exposed internal database IDs and undefined variables to the public. In this episode, we break down exactly what went wrong, how a simple try/catch or React Error Boundary could have saved them, and why \"testing in production\" is terrifying when millions of dollars are on the line.",
+    "Plus, we answer a listener's question about getting stuck on \"perfecting\" projects. Danny explains why building a \"Discord Clone\" might actually be hurting your resume and why you need to stop obsessing over your navbar and just SHIP.",
+    "SITE https://www.programmingpodcast.com/",
+    "💡 Sponsor: Level Up Financial Planning",
+    "Changing careers or increasing your income? Get financial clarity with Level Up Financial Planning—helping early and mid-career tech professionals secure their financial future. Visit LevelUpFinancialPlanning.com for a free consultation!",
+    "https://www.levelupfinancialplanning.com/",
+    "Stay in Touch:",
+    "📧 Have questions for the show? Or are you a business that wants to talk business?",
+    "Email us at dannyandleonspodcast@gmail.com!",
+    "Danny Thompson",
+    "https://x.com/DThompsonDev",
+    "https://www.linkedin.com/in/DThompsonDev",
+    "www.DThompsonDev.com",
+    "Leon Noel",
+    "https://x.com/leonnoel",
+    "https://www.linkedin.com/in/leonnoel/",
+    "https://100devs.org/",
+    "📧 Have questions for the show? Or are you a business that wants to talk business?",
+    "Email us at dannyandleonspodcast@gmail.com!",
+    "In this episode:",
+    "The Steam Machine Incident: How a launch page leaked internal naming conventions.",
+    "Frontend Defense: Using Zod, Optional Chaining, and Error Boundaries to fail gracefully.",
+    "The \"Clone\" Trap: Why recruiters don't care about your Discord clone (and what to build instead).",
+    "The 95% Rule: How to stop letting small features kill big projects.",
+    "Chapters: 0:00 - The Steam Machine Production Error 03:15 - Leaking Database IDs & Console Logs 06:28 - The Fix: React Error Boundaries & Fallback UIs 10:50 - Frontend Defense: Optional Chaining, Zod & Defaults 13:06 - Sponsor: Level Up Financial Planning 15:32 - The Power of Try/Catch & Environment Variables 18:57 - Root Cause Analysis: How did this hit Prod? 26:19 - HackerOne & Getting Paid for Bugs 29:50 - Q&A: \"I can't finish my projects\" (The Navbar Trap) 37:36 - Why \"Clone Projects\" Are Hurting Your Resume 41:00 - Conclusion: Let it die on a small feature"
+  ],
+  "links": [
+    "https://www.programmingpodcast.com/",
+    "https://www.levelupfinancialplanning.com/",
+    "https://x.com/DThompsonDev",
+    "https://www.linkedin.com/in/DThompsonDev",
+    "https://x.com/leonnoel",
+    "https://www.linkedin.com/in/leonnoel/",
+    "https://100devs.org/"
+  ],
+  "chapters": [
+    [
+      0,
+      "The Steam Machine Production Error"
+    ],
+    [
+      195,
+      "Leaking Database IDs & Console Logs"
+    ],
+    [
+      388,
+      "The Fix: React Error Boundaries & Fallback UIs"
+    ],
+    [
+      650,
+      "Frontend Defense: Optional Chaining, Zod & Defaults"
+    ],
+    [
+      786,
+      "Sponsor: Level Up Financial Planning"
+    ],
+    [
+      932,
+      "The Power of Try/Catch & Environment Variables"
+    ],
+    [
+      1137,
+      "Root Cause Analysis: How did this hit Prod?"
+    ],
+    [
+      1579,
+      "HackerOne & Getting Paid for Bugs"
+    ],
+    [
+      1790,
+      "Q&A: \"I can't finish my projects\" (The Navbar Trap)"
+    ],
+    [
+      2256,
+      "Why \"Clone Projects\" Are Hurting Your Resume"
+    ],
+    [
+      2460,
+      "Conclusion: Let it die on a small feature"
+    ]
+  ]
+}

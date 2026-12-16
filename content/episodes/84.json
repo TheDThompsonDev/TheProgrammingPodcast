@@ -1,0 +1,121 @@
+{
+  "title": "Nvidia. Freezer Hacks, Banks are down, The Software Developer Holiday guide",
+  "date": "2026-11-26",
+  "seconds": 2589,
+  "audio": "https://traffic.megaphone.fm/APO3527928027.mp3",
+  "apple": "https://podcasts.apple.com/us/podcast/nvidia-freezer-hacks-banks-are-down-the-software/id1778885184?i=1000804230710",
+  "spotify": "https://open.spotify.com/episode/78eloecyAwK7J3u9OZzwSM",
+  "notesSource": "rss",
+  "notes": [
+    "Why did Zelle payments slow down, flights get grounded, and Microsoft 365 go offline? Get the developer’s guide to your Thanksgiving tech questions.",
+    "If you’re the person who fixes the printer at Thanksgiving, you’re probably getting the tech questions too. Danny Thompson and Leon Noel walk through why NVidia’s GPUs matter to AI companies, what an FAA communications upgrade had to do with grounded flights, and how grocery chains responded to a cyberattack on commercial freezers.",
+    "They also look at how a Chase software bug slowed payments and what the Microsoft 365 outage says about relying on one provider. Then they answer a question they hear from their communities. Is it still worth learning to code when AI can write it for you?",
+    "In this episode:",
+    "- Why AI companies’ reliance on NVidia GPUs matters to the broader market",
+    "- How two routers factored into the FAA ground stop",
+    "- How grocery chains responded to attacks on commercial freezer controls",
+    "- How a Chase software bug slowed Zelle payments",
+    "- How a traffic shift exposed a gateway bug during Microsoft 365 maintenance",
+    "- How coding fundamentals help you evaluate what AI builds",
+    "🤝 Thank You to Our Sponsors!",
+    "Undersold!",
+    "https://www.undersold.ai",
+    "🔗 Resources & Links Mentioned",
+    "The Developer's Guide to AI: Grab the newly released book by Danny Thompson here! http://developersguide.ai/",
+    "Commit Your Code Conference (CYC): https://www.commityourcode.com/",
+    "Resilient Coders: Free coding boot camp paying you a stipend to learn. https://www.resilientcoders.org/",
+    "⏱️ Chapters",
+    "00:00 Thanksgiving tech questions",
+    "02:02 NVidia leadership discussion",
+    "05:52 Why AI relies on GPUs",
+    "10:24 Handshake deals and succession",
+    "15:54 FAA ground stop",
+    "20:37 Commercial freezer cyberattack",
+    "24:26 Security for small teams",
+    "27:06 Chase and Zelle payment delays",
+    "31:29 Microsoft’s gateway outage",
+    "35:01 Should you learn to code?",
+    "40:04 Coding for jobs and AI",
+    "✅ If you made it to the end, comment: “Digital Christmas card” so we know who is a real one!",
+    "Stay in Touch:",
+    "📧 Have ideas or questions for the show? Or are you a business that wants to talk business?",
+    "Email us at dannyandleonspodcast@gmail.com!",
+    "Danny Thompson",
+    "https://x.com/DThompsonDev",
+    "https://www.linkedin.com/in/DThompsonDev",
+    "www.DThompsonDev.com",
+    "Leon Noel",
+    "https://x.com/leonnoel",
+    "https://www.linkedin.com/in/leonnoel/",
+    "https://100devs.org/",
+    "#SoftwareEngineering #TechNews #CyberSecurity",
+    "00:00 Thanksgiving tech questions",
+    "02:02 NVidia leadership discussion",
+    "05:52 Why AI relies on GPUs",
+    "10:24 Handshake deals and succession",
+    "15:54 FAA ground stop",
+    "20:37 Commercial freezer cyberattack",
+    "24:26 Security for small teams",
+    "27:06 Chase and Zelle payment delays",
+    "31:29 Microsoft’s gateway outage",
+    "35:01 Should you learn to code?",
+    "40:04 Coding for jobs and AI"
+  ],
+  "links": [
+    "https://www.undersold.ai",
+    "http://developersguide.ai/",
+    "https://www.commityourcode.com/",
+    "https://www.resilientcoders.org/",
+    "https://x.com/DThompsonDev",
+    "https://www.linkedin.com/in/DThompsonDev",
+    "https://x.com/leonnoel",
+    "https://www.linkedin.com/in/leonnoel/",
+    "https://100devs.org/"
+  ],
+  "chapters": [
+    [
+      0,
+      "Thanksgiving tech questions"
+    ],
+    [
+      122,
+      "NVidia leadership discussion"
+    ],
+    [
+      352,
+      "Why AI relies on GPUs"
+    ],
+    [
+      624,
+      "Handshake deals and succession"
+    ],
+    [
+      954,
+      "FAA ground stop"
+    ],
+    [
+      1237,
+      "Commercial freezer cyberattack"
+    ],
+    [
+      1466,
+      "Security for small teams"
+    ],
+    [
+      1626,
+      "Chase and Zelle payment delays"
+    ],
+    [
+      1889,
+      "Microsoft’s gateway outage"
+    ],
+    [
+      2101,
+      "Should you learn to code?"
+    ],
+    [
+      2404,
+      "Coding for jobs and AI"
+    ]
+  ]
+}

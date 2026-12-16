@@ -1,0 +1,178 @@
+{
+  "title": "Is React Native Actually Dead? James Ide on the Future of Mobile",
+  "date": "2026-12-15",
+  "seconds": 3942,
+  "audio": "https://traffic.megaphone.fm/APO9578002504.mp3",
+  "apple": "https://podcasts.apple.com/us/podcast/is-react-native-actually-dead-james-ide-on-the-future/id1778885184?i=1000807624154",
+  "spotify": "https://open.spotify.com/episode/5tslgxLn4Qx6WSG1pntXF3",
+  "notesSource": "rss",
+  "notes": [
+    "If AI makes writing code significantly cheaper, does the original value proposition of React Native still hold up?",
+    "🤝 Thank You to Our Sponsor!",
+    "Undersold.ai! You're not underqualified. You're undersold.",
+    "https://www.undersold.ai",
+    "🔗 Resources & Links Mentioned",
+    "The Developer's Guide to AI:",
+    "https://developersguide.ai/",
+    "Commit Your Code Conference (CYC):https://www.commityourcode.com/",
+    "Resilient Coders: A free coding bootcamp that pays you a stipend to learn:",
+    "https://www.resilientcoders.org/",
+    "We sit down with James Ide, co-founder and CTO of Expo, to discuss whether React Native is still the right choice for mobile development, how AI is changing engineering economics, and where the software industry is heading in 2027.",
+    "But this conversation goes well beyond React Native.",
+    "James takes us inside Expo's engineering culture, how the company approaches AI adoption, why it's investing in infrastructure, and how he personally develops applications using multiple AI agents, even without his laptop.",
+    "In this episode, we discuss:",
+    "React Native vs. native development in the AI era",
+    "Whether AI changes the economics of cross-platform development",
+    "Expo's business strategy and product roadmap",
+    "The engineering skills that will matter most in 2027",
+    "How Expo encourages engineers to tackle seemingly impossible projects",
+    "James's personal multi-agent development setup",
+    "Building applications that AI agents can interact with",
+    "Using evals, smaller AI models, and deterministic code to reduce costs",
+    "If you're a software developer, engineering leader, or founder trying to make better technical decisions in the age of AI, this conversation is for you.",
+    "What are you choosing for your next mobile application: React Native or native development? Let us know in the comments!",
+    "✅ If you made it to the end, comment \"Digital Christmas card\" so we know who is a real one!",
+    "📧 Stay in Touch",
+    "Have questions, episode ideas, or business inquiries?",
+    "dannyandleonspodcast@gmail.com",
+    "Danny Thompson",
+    "https://x.com/DThompsonDev",
+    "https://www.linkedin.com/in/DThompsonDev",
+    "https://www.DThompsonDev.com",
+    "Leon Noel",
+    "https://x.com/leonnoel",
+    "https://www.linkedin.com/in/leonnoel/",
+    "https://100devs.org/",
+    "Subscribe to The Programming Podcast for weekly conversations about software engineering, AI, technology, and building better software.",
+    "#ReactNative #Expo #SoftwareEngineering",
+    "0:00 Intro",
+    "1:06 Is React Native Dead?",
+    "2:40 Can Small Teams Compete With AI?",
+    "4:18 The Hidden Cost of Maintaining Multiple Codebases",
+    "5:54 How Expo Is Adapting to AI",
+    "7:54 React Native vs. Swift and Kotlin",
+    "11:40 Why Proven Frameworks Matter More Than Ever",
+    "14:01 Are Prompt Engineering Tricks Becoming Obsolete?",
+    "16:29 Why Expo Is Betting on Infrastructure",
+    "19:58 What Happens When AI Chooses Your Tech Stack?",
+    "26:22 Building a Business Roadmap in the AI Era",
+    "31:29 How Expo Gets Engineers to Adopt AI",
+    "33:34 Expo's Insane Hackathon",
+    "36:05 What AI Adoption Actually Looks Like at Expo",
+    "38:37 The Expo CTO's Personal AI Agent Setup",
+    "41:09 Building Software Without a Laptop",
+    "44:07 Using Evals to Build Agent-Friendly Software",
+    "47:37 MCP and the Future of Mobile Applications",
+    "48:47 The Rise of Agentic Commerce",
+    "51:13 The Future of On-Device AI",
+    "54:40 When Smaller AI Models Are Good Enough",
+    "57:21 When AI Should Be Replaced With Traditional Code",
+    "58:47 Question of the Day: What Skills Will Give Developers an Edge?"
+  ],
+  "links": [
+    "https://www.undersold.ai",
+    "https://developersguide.ai/",
+    "https://www.commityourcode.com/",
+    "https://www.resilientcoders.org/",
+    "https://x.com/DThompsonDev",
+    "https://www.linkedin.com/in/DThompsonDev",
+    "https://www.DThompsonDev.com",
+    "https://x.com/leonnoel",
+    "https://www.linkedin.com/in/leonnoel/",
+    "https://100devs.org/"
+  ],
+  "chapters": [
+    [
+      0,
+      "Intro"
+    ],
+    [
+      66,
+      "Is React Native Dead?"
+    ],
+    [
+      160,
+      "Can Small Teams Compete With AI?"
+    ],
+    [
+      258,
+      "The Hidden Cost of Maintaining Multiple Codebases"
+    ],
+    [
+      354,
+      "How Expo Is Adapting to AI"
+    ],
+    [
+      474,
+      "React Native vs. Swift and Kotlin"
+    ],
+    [
+      700,
+      "Why Proven Frameworks Matter More Than Ever"
+    ],
+    [
+      841,
+      "Are Prompt Engineering Tricks Becoming Obsolete?"
+    ],
+    [
+      989,
+      "Why Expo Is Betting on Infrastructure"
+    ],
+    [
+      1198,
+      "What Happens When AI Chooses Your Tech Stack?"
+    ],
+    [
+      1582,
+      "Building a Business Roadmap in the AI Era"
+    ],
+    [
+      1889,
+      "How Expo Gets Engineers to Adopt AI"
+    ],
+    [
+      2014,
+      "Expo's Insane Hackathon"
+    ],
+    [
+      2165,
+      "What AI Adoption Actually Looks Like at Expo"
+    ],
+    [
+      2317,
+      "The Expo CTO's Personal AI Agent Setup"
+    ],
+    [
+      2469,
+      "Building Software Without a Laptop"
+    ],
+    [
+      2647,
+      "Using Evals to Build Agent-Friendly Software"
+    ],
+    [
+      2857,
+      "MCP and the Future of Mobile Applications"
+    ],
+    [
+      2927,
+      "The Rise of Agentic Commerce"
+    ],
+    [
+      3073,
+      "The Future of On-Device AI"
+    ],
+    [
+      3280,
+      "When Smaller AI Models Are Good Enough"
+    ],
+    [
+      3441,
+      "When AI Should Be Replaced With Traditional Code"
+    ],
+    [
+      3527,
+      "Question of the Day: What Skills Will Give Developers an Edge?"
+    ]
+  ]
+}

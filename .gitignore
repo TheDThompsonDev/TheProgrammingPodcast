@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.vite/
+*.local
+.DS_Store
+/episodes/
+/guests/
+/sponsors/
+/public/sitemap.xml
+/public/robots.txt
+/public/transcript-search.json
+__pycache__/
+.venv/
+.models/

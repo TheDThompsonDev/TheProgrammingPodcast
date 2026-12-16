@@ -1,0 +1,45 @@
+name: Import podcast episodes
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 12 * * *'
+
+concurrency:
+  group: podcast-import
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Prepare audio decoding
+        run: |
+          if ! command -v ffmpeg > /dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y ffmpeg
+          fi
+      - name: Generate transcripts, build and verify every page
+        run: |
+          npm ci
+          npm run sync
+      - name: Save verified additions to the repository
+        run: |
+          git add content/catalog.json content/episodes content/transcripts content/ratings.json public/episodes
+          if git diff --staged --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Import latest podcast episodes and transcripts"
+          git push

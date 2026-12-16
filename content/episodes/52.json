@@ -1,0 +1,187 @@
+{
+  "title": "Is PewDiePie Secretly a Coding Genius?",
+  "date": "2025-11-07",
+  "seconds": 3815,
+  "audio": "https://anchor.fm/s/fd45682c/podcast/play/110827755/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-7%2F410780332-44100-2-b0a37940fc635.mp3",
+  "apple": "https://podcasts.apple.com/us/podcast/is-pewdiepie-secretly-a-coding-genius/id1778885184?i=1000735702226",
+  "spotify": "https://open.spotify.com/episode/3JtPL45OPDdANqWAIv0bC8",
+  "notesSource": "rss",
+  "notes": [
+    "Is PewDiePie a better software developer than you? The answer might shock you (and make you rethink your entire career). While many developers get stuck on \"ideas,\" PewDiePie just shipped an impressive, custom-built AI application.",
+    "SITE https://www.programmingpodcast.com/",
+    "💡 Sponsor: Level Up Financial Planning",
+    "Changing careers or increasing your income? Get financial clarity with Level Up Financial Planning—helping early and mid-career tech professionals secure their financial future. Visit LevelUpFinancialPlanning.com for a free consultation!",
+    "https://www.levelupfinancialplanning.com/",
+    "Stay in Touch:",
+    "📧 Have ideas or questions for the show? Or are you a business that wants to talk business?",
+    "Email us at dannyandleonspodcast@gmail.com!",
+    "Danny Thompson",
+    "https://x.com/DThompsonDev",
+    "https://www.linkedin.com/in/DThompsonDev",
+    "www.DThompsonDev.com",
+    "Leon Noel",
+    "https://x.com/leonnoel",
+    "https://www.linkedin.com/in/leonnoel/",
+    "https://100devs.org/",
+    "📧 Have ideas or questions for the show? Or are you a business that wants to talk business?",
+    "Email us at dannyandleonspodcast@gmail.com!",
+    "On this episode of The Programming Podcast, Danny Thompson and Leon Noel dive into PewDiePie's journey from gamer to engineer, exploring how he built his own AI chat agent from the ground up to protect his privacy from Big Tech. We break down the tech stack he used (custom UI, RAG, distributed agents), the $20,000 hardware cost, and the \"pure joy\" of building that many senior devs have lost.",
+    "But the real lesson isn't about PewDiePie—it's about you.",
+    "We discuss the hard truth: people with a fraction of your talent are lapping you simply because they build in public and create \"public proof\" of their skills. Are you hiding your best work in private GitHub repos?",
+    "Danny shares a powerful analogy: If someone offered you $20,000 to get 10 networking conversations in a week, you'd do it. Why aren't you doing it for the $100,000 job you want?",
+    "We also cover Danny's new free, open-source project, \"Commit Your Talk,\" designed to help developers conquer public speaking, and how to find the \"hidden\" junior developer jobs that are never posted on LinkedIn.",
+    "Plus, we answer a question from the community: \"As an introvert, how do I learn to network?\"",
+    "00:00:00 - The Hook: \"You're Letting People Lap You\"",
+    "00:01:11 - Is PewDiePie a Better Developer Than You?",
+    "00:02:11 - PewDiePie is \"Living The Engineering Dream\"",
+    "04:47 - Danny's New FREE Project: \"Commit Your Talk\"",
+    "05:32 - Why developers get nervous advocating for themselves",
+    "07:38 - Why Toastmasters doesn't always work for devs",
+    "08:40 - Leon's \"Banky Brunch\" for behavioral practice",
+    "10:10 - Sponsor: Level Up Financial Planning",
+    "11:15 - Back to PewDiePie: The Power of Just SHIPPING",
+    "12:22 - The real reason PewDiePie built his own AI app",
+    "13:33 - The Big Tech Lie: \"Delete\" Does Not Mean Delete",
+    "15:37 - Inside PewDiePie's Impressive AI Tech Stack (RAG, Agents)",
+    "17:18 - The \"Pure Joy\" of building (and why we lose it)",
+    "19:14 - The Hard Truth: People With Half Your Talent Are Lapping You",
+    "21:24 - Your private GitHub repo is worthless (The Power of Public Proof)",
+    "23:23 - The $20,000 Cost of True AI Privacy",
+    "25:21 - The local AI hardware arms race (Nvidia 5090s)",
+    "28:46 - Are we in an AI bubble?",
+    "31:40 - Why Local Models & SLMs (Small Language Models) are the future",
+    "35:24 - \"You Don't Need to Cure Cancer With Code, Just Build\"",
+    "38:45 - The $20k Challenge vs. Your $100k Career (Leon's Mic Drop)",
+    "41:46 - How to Find The \"Hidden\" Junior Dev Jobs (Not on LinkedIn)",
+    "44:22 - The problem with \"hot topics\" vs. \"accurate\" info",
+    "47:25 - Mailbag: \"How Do I Network as an Introvert?\"",
+    "50:30 - Leon's Answer: Networking is about finding a champion",
+    "53:35 - Danny's Answer: The \"Punch in the Face\" Analogy",
+    "57:40 - Stop \"networking,\" start \"having conversations\"",
+    "1:01:33 - The Ultimate Networking Cheat Code: A well-placed question",
+    "1:03:35 - Wrap-up and Sign-off"
+  ],
+  "links": [
+    "https://www.programmingpodcast.com/",
+    "https://www.levelupfinancialplanning.com/",
+    "https://x.com/DThompsonDev",
+    "https://www.linkedin.com/in/DThompsonDev",
+    "https://x.com/leonnoel",
+    "https://www.linkedin.com/in/leonnoel/",
+    "https://100devs.org/"
+  ],
+  "chapters": [
+    [
+      0,
+      "00 - The Hook: \"You're Letting People Lap You\""
+    ],
+    [
+      1,
+      "11 - Is PewDiePie a Better Developer Than You?"
+    ],
+    [
+      2,
+      "11 - PewDiePie is \"Living The Engineering Dream\""
+    ],
+    [
+      287,
+      "Danny's New FREE Project: \"Commit Your Talk\""
+    ],
+    [
+      332,
+      "Why developers get nervous advocating for themselves"
+    ],
+    [
+      458,
+      "Why Toastmasters doesn't always work for devs"
+    ],
+    [
+      520,
+      "Leon's \"Banky Brunch\" for behavioral practice"
+    ],
+    [
+      610,
+      "Sponsor: Level Up Financial Planning"
+    ],
+    [
+      675,
+      "Back to PewDiePie: The Power of Just SHIPPING"
+    ],
+    [
+      742,
+      "The real reason PewDiePie built his own AI app"
+    ],
+    [
+      813,
+      "The Big Tech Lie: \"Delete\" Does Not Mean Delete"
+    ],
+    [
+      937,
+      "Inside PewDiePie's Impressive AI Tech Stack (RAG, Agents)"
+    ],
+    [
+      1038,
+      "The \"Pure Joy\" of building (and why we lose it)"
+    ],
+    [
+      1154,
+      "The Hard Truth: People With Half Your Talent Are Lapping You"
+    ],
+    [
+      1284,
+      "Your private GitHub repo is worthless (The Power of Public Proof)"
+    ],
+    [
+      1403,
+      "The $20,000 Cost of True AI Privacy"
+    ],
+    [
+      1521,
+      "The local AI hardware arms race (Nvidia 5090s)"
+    ],
+    [
+      1726,
+      "Are we in an AI bubble?"
+    ],
+    [
+      1900,
+      "Why Local Models & SLMs (Small Language Models) are the future"
+    ],
+    [
+      2124,
+      "\"You Don't Need to Cure Cancer With Code, Just Build\""
+    ],
+    [
+      2325,
+      "The $20k Challenge vs. Your $100k Career (Leon's Mic Drop)"
+    ],
+    [
+      2506,
+      "How to Find The \"Hidden\" Junior Dev Jobs (Not on LinkedIn)"
+    ],
+    [
+      2662,
+      "The problem with \"hot topics\" vs. \"accurate\" info"
+    ],
+    [
+      2845,
+      "Mailbag: \"How Do I Network as an Introvert?\""
+    ],
+    [
+      3030,
+      "Leon's Answer: Networking is about finding a champion"
+    ],
+    [
+      3215,
+      "Danny's Answer: The \"Punch in the Face\" Analogy"
+    ],
+    [
+      3460,
+      "Stop \"networking,\" start \"having conversations\""
+    ],
+    [
+      3693,
+      "The Ultimate Networking Cheat Code: A well-placed question"
+    ]
+  ]
+}

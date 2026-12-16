@@ -1,0 +1,153 @@
+{
+  "title": "How We Cut 80% of Dev Time with AI: Our Ultimate Tool Stack",
+  "date": "2025-07-24",
+  "seconds": 3160,
+  "audio": "https://anchor.fm/s/fd45682c/podcast/play/105917851/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-6-24%2F404446770-44100-2-1b8df2b45dcd8.mp3",
+  "apple": "https://podcasts.apple.com/us/podcast/how-we-cut-80-of-dev-time-with-ai-our-ultimate-tool-stack/id1778885184?i=1000718840700",
+  "spotify": "https://open.spotify.com/episode/6TSohJoXCbWkWFrCl9sIpu",
+  "notesSource": "youtube",
+  "notes": [
+    "Listen on spotify or anywhere else you listen to podcasts!",
+    "https://open.spotify.com/episode/6TSohJoXCbWkWFrCl9sIpu?si=3acba943743a4aed",
+    "Join hosts Danny Thompson (Director of Technology at This Dot Labs) and Leon Noel (Managing Director of Engineering at Resilient Coders) on The Programming Podcast as they dive into the AI-powered tools transforming their daily workflows—everything from productivity boosters and prompt engineering to hands-free coding and customizable models.",
+    "They reflect on why \"strong opinions held weakly\" is a winning mindset, the integration of tools like Whisper Flow, Superhuman, Claude Code, Cursor, Warp, and more, each tailored to their distinct working styles and unique needs. Stay tuned as they unpack how AI is not here to replace developers, but to accelerate them, and demystify which tools offer real ROI versus mere hype. Plus, hear insightful advice on re-entering front-end development, guided by real-world experience from the Dallas tech landscape. Whether you’re an entry-level coder or a seasoned engineer, you’ll walk away ready to rethink your toolbox and workflow in today’s AI-infused environment.",
+    "⏱️ Chapters & Timestamps",
+    "Time Segment",
+    "0:00 Intro: expectations & mindset of “strong opinions held weekly”",
+    "0:51 Hosts’ intros: Danny & Leon—what they do",
+    "3:34 Why healthy debate matters—on the podcast and in teams",
+    "4:27 AI adoption: evolve when evidence shows a better way",
+    "5:21 Overview: today’s topic — their AI stacks",
+    "6:08 Leon: AI saving him from legacy code headaches",
+    "7:39 Tools Leon uses: Whisper Flow, prompts, local LLMs",
+    "10:06 Leon’s AI-enhanced code stack: Canva, Remove BG, Cursor",
+    "12:54 Danny: voice-to-text workflows, prompt strategy",
+    "14:00 AI for communication tone-checking",
+    "18:18 Superhuman: email automation and sponsorship workflow",
+    "21:51 Concerns & control: bring-your-own AI models at work",
+    "24:00 Danny’s model breakdown: strengths of GPT, Anthropic",
+    "30:58 Claude Code: top performer for coding",
+    "31:59 DIY dev experience: VS Code + Root Code extension",
+    "34:45 Copilot resurgence: Microsoft’s comeback",
+    "36:26 Cursor Web wins: background agents & ADHD workflow",
+    "40:27 Warp terminal: infrastructure that keeps tasks running",
+    "43:45 How they evaluate AI tools—time savings, not perfection",
+    "46:56 Context & prompt engineering: build better templates first",
+    "48:51 Q&A: returning to front-end—React + Next.js advice",
+    "50:31 Market demand: full-stack vs. front-end only roles",
+    "51:50 Learn by doing: tutorials + personal projects",
+    "52:40 Outro & farewell",
+    "🔗 Resources Mentioned in This Episode:",
+    "Whisper Flow",
+    "Superhuman (via Grammarly)",
+    "Claude Code (Anthropic)",
+    "Cursor & Cursor Web",
+    "Root Code extension (VS Code)",
+    "GitHub Copilot",
+    "Warp terminal & AI agents",
+    "Prompt templates and AI Dev Task repo",
+    "👍 If you found this discussion helpful:",
+    "Hit Like",
+    "Subscribe for weekly episodes",
+    "Drop your thoughts or questions in the comments",
+    "Follow us on [Twitter X] for updates & bonus content",
+    "🎧 Available on: Spotify • Apple Podcasts • Google Podcasts • YouTube"
+  ],
+  "links": [
+    "https://open.spotify.com/episode/6TSohJoXCbWkWFrCl9sIpu?si=3acba943743a4aed"
+  ],
+  "chapters": [
+    [
+      0,
+      "Intro: expectations & mindset of “strong opinions held weekly”"
+    ],
+    [
+      51,
+      "Hosts’ intros: Danny & Leon—what they do"
+    ],
+    [
+      214,
+      "Why healthy debate matters—on the podcast and in teams"
+    ],
+    [
+      267,
+      "AI adoption: evolve when evidence shows a better way"
+    ],
+    [
+      321,
+      "Overview: today’s topic — their AI stacks"
+    ],
+    [
+      368,
+      "Leon: AI saving him from legacy code headaches"
+    ],
+    [
+      459,
+      "Tools Leon uses: Whisper Flow, prompts, local LLMs"
+    ],
+    [
+      606,
+      "Leon’s AI-enhanced code stack: Canva, Remove BG, Cursor"
+    ],
+    [
+      774,
+      "Danny: voice-to-text workflows, prompt strategy"
+    ],
+    [
+      840,
+      "AI for communication tone-checking"
+    ],
+    [
+      1098,
+      "Superhuman: email automation and sponsorship workflow"
+    ],
+    [
+      1311,
+      "Concerns & control: bring-your-own AI models at work"
+    ],
+    [
+      1440,
+      "Danny’s model breakdown: strengths of GPT, Anthropic"
+    ],
+    [
+      1858,
+      "Claude Code: top performer for coding"
+    ],
+    [
+      1919,
+      "DIY dev experience: VS Code + Root Code extension"
+    ],
+    [
+      2085,
+      "Copilot resurgence: Microsoft’s comeback"
+    ],
+    [
+      2186,
+      "Cursor Web wins: background agents & ADHD workflow"
+    ],
+    [
+      2427,
+      "Warp terminal: infrastructure that keeps tasks running"
+    ],
+    [
+      2625,
+      "How they evaluate AI tools—time savings, not perfection"
+    ],
+    [
+      2816,
+      "Context & prompt engineering: build better templates first"
+    ],
+    [
+      2931,
+      "Q&A: returning to front-end—React + Next.js advice"
+    ],
+    [
+      3031,
+      "Market demand: full-stack vs. front-end only roles"
+    ],
+    [
+      3110,
+      "Learn by doing: tutorials + personal projects"
+    ]
+  ]
+}

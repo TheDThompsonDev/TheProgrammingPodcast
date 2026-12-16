@@ -1,0 +1,512 @@
+[
+  {
+    "number": 85,
+    "id": "waHr_ZPuhwM",
+    "title": "The future of React Native with Expo’s James Ide",
+    "guid": "15cfe141-aa27-4f47-b290-901538d5c0d8"
+  },
+  {
+    "number": 84,
+    "id": "pTAx7ZxMagk",
+    "title": "What’s behind the holiday tech outages?",
+    "guid": "a6115966-8164-4f7c-add4-815275189cbf"
+  },
+  {
+    "number": 83,
+    "id": "HshzSG5E5DE",
+    "title": "14 ways to put Grok to work",
+    "guid": "c0b07053-9345-4d94-b3c6-9f68edd44dd2"
+  },
+  {
+    "number": 82,
+    "id": "B1qlmRsp-Q4",
+    "title": "Why is everyone getting hacked?",
+    "guid": "212bda66-5506-47c7-8bce-bc5b4d2a2c07"
+  },
+  {
+    "number": 81,
+    "id": "y-Kb3RSk0bo",
+    "title": "What Ray Fernando learned in 12 years at Apple",
+    "guid": "a75dc583-0185-46da-b769-ec95b50c0dd7"
+  },
+  {
+    "number": 80,
+    "id": "RG2iXSaIIFU",
+    "title": "A look at OpenAI DevDay and Anthropic’s IPO plans",
+    "guid": "a861db0e-a826-4393-9f7c-39ff0bc37de6"
+  },
+  {
+    "number": 79,
+    "id": "HEuj6oeGEYY",
+    "title": "How the top AI models compare",
+    "guid": "18f6f27f-cd5a-4caa-9cad-5f7cdf3c315a"
+  },
+  {
+    "number": 78,
+    "id": "31JY7TZSDhs",
+    "title": "The interview mistakes that cost developers offers",
+    "guid": "baf673c2-168e-46ee-8fbb-0e36b88214d4"
+  },
+  {
+    "number": 77,
+    "id": "41n64QWKRT8",
+    "title": "Opus 5 and the hype cycle",
+    "guid": "6a6cdeba-10f6-4f41-bedc-79ba82669014"
+  },
+  {
+    "number": 76,
+    "id": "4d6QpKrXnig",
+    "title": "How Kimi K3 stacks up against Claude",
+    "guid": "53c0df21-3607-4b46-ad26-203f730f3c49"
+  },
+  {
+    "number": 75,
+    "id": "z1_vba-NCJY",
+    "title": "Why experienced developers struggle to land jobs",
+    "guid": "3b48b2a6-32d4-4b5f-8ecd-69fe48e62011"
+  },
+  {
+    "number": 74,
+    "id": "NO95Cvf42IA",
+    "title": "What makes a great developer?",
+    "guid": "f3669daa-6f65-466e-bbc4-f8132ba91a29"
+  },
+  {
+    "number": 73,
+    "id": "KPqVrtlpK8A",
+    "title": "How we design software with AI",
+    "guid": "919954a6-e9a0-4b45-af4c-c40efd8c305a"
+  },
+  {
+    "number": 72,
+    "id": "hiRcpwgkk5Q",
+    "title": "Jack Dorsey’s case for fewer managers",
+    "guid": "fad8fc2f-a7c9-4dcb-88db-03821720a864"
+  },
+  {
+    "number": 71,
+    "id": "yXvpAWkxoyw",
+    "title": "What happens when senior engineers stop writing code?",
+    "guid": "8fa139c3-2ee3-4526-b91c-cf2e88e3326c"
+  },
+  {
+    "number": 70,
+    "id": "VPkSeSOe6cA",
+    "title": "Can you trust GitHub stars?",
+    "guid": "28f9e026-19ae-4f5d-87a0-957b18bb8cd4"
+  },
+  {
+    "number": 69,
+    "id": "gmbjsD5MOnw",
+    "title": "Making the jump to staff engineer with Adam Argyle and Robbie Wagner",
+    "guid": "7af57cef-57dd-49ad-b1ec-b41f215b34fc"
+  },
+  {
+    "number": 68,
+    "id": "SRM9GpVET08",
+    "title": "Finding a tech job in a changing market",
+    "guid": "683a691a-e037-41b9-ac0f-60e2f8dbbf9e"
+  },
+  {
+    "number": 67,
+    "id": "_2l4ZL0EZoc",
+    "title": "Inside the Claude Code source leak",
+    "guid": "7957be83-3a7a-4385-b28c-a2b20e261111"
+  },
+  {
+    "number": 66,
+    "id": "wl2lWewj-UA",
+    "title": "Is learning to code still worth it?",
+    "guid": "8ce6b55c-58f7-4aca-9a58-e4163b1264f5"
+  },
+  {
+    "number": 65,
+    "id": "300Fz3r2qRU",
+    "title": "How HackerRank is changing the coding interview",
+    "guid": "74515a20-1d2d-4574-9ebc-c7de5227e697"
+  },
+  {
+    "number": 64,
+    "id": "PHfxLd6eVFM",
+    "title": "Securing AI agents with Okta’s Monica Bajaj",
+    "guid": "47f6739f-06e6-4006-8537-90d6e1460231"
+  },
+  {
+    "number": 63,
+    "id": "Qx7ZGEFA7ps",
+    "title": "Comparing Opus 4.6 and Codex 5.3",
+    "guid": "3288bd9b-e284-42e6-83e5-f91b3ef7f631"
+  },
+  {
+    "number": 62,
+    "id": "FNRCsFEEBrw",
+    "title": "What changes when you program in English?",
+    "guid": "a3acc2b9-71cf-43c5-b3cd-418f839e4c25"
+  },
+  {
+    "number": 61,
+    "id": "45YTtESYyY8",
+    "title": "Inside Google Gemini with Logan Kilpatrick",
+    "guid": "0bdbcaff-f7a1-4aa7-824e-aacb604a8b7c"
+  },
+  {
+    "number": 60,
+    "id": "6wcBj7_Nlls",
+    "title": "What Tailwind’s troubles mean for open source",
+    "guid": "9e1662b8-7f0d-4231-a1c8-ae02b0c0ebd8"
+  },
+  {
+    "number": 59,
+    "id": "SmpeNXkTHc4",
+    "title": "A roadmap for learning to code in 2026",
+    "guid": "86271478-b50d-425e-ab68-c8729a6be4be"
+  },
+  {
+    "number": 58,
+    "id": "n5FB_GtAG8Y",
+    "title": "Keeping up with AI as a staff engineer",
+    "guid": "4a5e5da6-b28e-4597-bcc0-1a8f2f40e94f"
+  },
+  {
+    "number": 57,
+    "id": "df74UJeVB_Q",
+    "title": "When database IDs go public",
+    "guid": "3c138925-d970-477e-a80a-bb3d5c2abcc4"
+  },
+  {
+    "number": 56,
+    "id": "lxpPKzNSasU",
+    "title": "What developers can learn from the React vulnerability",
+    "guid": "7eb40a73-d9a0-4e7c-ab28-a729d9866a9b"
+  },
+  {
+    "number": 55,
+    "id": "ap9kVWOs-fk",
+    "title": "One question that can change a job interview",
+    "guid": "35d5b895-b040-4595-8fc5-573879eb9b03"
+  },
+  {
+    "number": 54,
+    "id": "2Z-letdPhxQ",
+    "title": "What Gemini 3 Pro means for Cursor",
+    "guid": "d8c50e37-2c59-4852-bb4e-800c234bf2c3"
+  },
+  {
+    "number": 53,
+    "id": "KrBPMWNcY1I",
+    "title": "When the dream engineering job feels wrong",
+    "guid": "2a95db43-2c4f-44df-9431-f6e26a347a37"
+  },
+  {
+    "number": 52,
+    "id": "wPWH8M7t6ZA",
+    "title": "What PewDiePie’s code tells us about learning",
+    "guid": "5921afe7-fedb-48bc-b895-34936bee9f7b"
+  },
+  {
+    "number": 51,
+    "id": "cYD3ZBFMB_U",
+    "title": "The hidden costs of a small JavaScript fix",
+    "guid": "dca67a07-84ed-4a56-aa71-40701f376188"
+  },
+  {
+    "number": 50,
+    "id": "JbJD98UF1fg",
+    "title": "Taking AI into production with Apollo CEO Matt DeBergalis",
+    "guid": "9ab5a77d-d068-4289-b662-843c40aa45f8"
+  },
+  {
+    "number": 49,
+    "id": "kEIG3n5W8_Q",
+    "title": "How senior engineers think with Kent C. Dodds",
+    "guid": "8be18a94-a514-44ed-a68a-ad4b50e11b4a"
+  },
+  {
+    "number": 48,
+    "id": "si_ZCT5NnJ4",
+    "title": "Learning how to learn with Dr. Barbara Oakley",
+    "guid": "104b2b9e-fcf9-4ba1-a6e6-9c4573e747e1"
+  },
+  {
+    "number": 47,
+    "id": "ioho4MFBBxM",
+    "title": "Building voice agents that work in production",
+    "guid": "9fe8724d-4cab-4c37-8956-06d5be42aa33"
+  },
+  {
+    "number": 46,
+    "id": "JVueeJ2Ah2o",
+    "title": "Getting the most out of a tech conference",
+    "guid": "2d07129a-f935-4019-8aaa-40172a89a456"
+  },
+  {
+    "number": 45,
+    "id": "Kxx6dOrjEKE",
+    "title": "The email that almost broke the internet",
+    "guid": "9155cd40-6a2f-42c2-b88a-5b99b46b5daa"
+  },
+  {
+    "number": 44,
+    "id": "_LOz3YBm73A",
+    "title": "What makes a résumé earn an interview?",
+    "guid": "56823b52-d063-47b6-907a-51ab74d5cdee"
+  },
+  {
+    "number": 43,
+    "id": "GYGJQkWlafA",
+    "title": "Which software roles do developers want?",
+    "guid": "597e3e65-c50a-47be-a309-3bd465271cfb"
+  },
+  {
+    "number": 42,
+    "id": "UShnzONd5b4",
+    "title": "Testing 12 common programming myths",
+    "guid": "f8188a30-6d5b-43a2-af17-9d8fd1de135a"
+  },
+  {
+    "number": 41,
+    "id": "I3hXjy9v4R0",
+    "title": "What to do after thousands of applications",
+    "guid": "85c59828-81da-4fa5-9c3f-8c746df0214c"
+  },
+  {
+    "number": 40,
+    "id": "b7X701Cqous",
+    "title": "How Figma challenged Adobe",
+    "guid": "eb98619e-e5ae-4d7e-ab94-50480ee177c3"
+  },
+  {
+    "number": 39,
+    "id": "U4CbEV1QfOs",
+    "title": "A practical guide to learning JavaScript",
+    "guid": "d250b1a0-f54f-497a-93c5-a35c4131d3bb"
+  },
+  {
+    "number": 38,
+    "id": "RbJPDqoNWJ8",
+    "title": "Why qualified engineers miss out on offers",
+    "guid": "584a85d5-6ae7-4dcf-a7a6-e36c1d2cff3f"
+  },
+  {
+    "number": 37,
+    "id": "Hg2I6CD7OL8",
+    "title": "Inside our AI development toolkit",
+    "guid": "27c045ee-1589-486a-9ead-cc23a8df830e"
+  },
+  {
+    "number": 36,
+    "id": "tyNKvN9HSzg",
+    "title": "Windsurf and the fight for AI coding tools",
+    "guid": "cdfae904-7827-4bd1-b3be-df53f78cb368"
+  },
+  {
+    "number": 35,
+    "id": "evxWWg57p7Q",
+    "title": "Can one developer work four jobs?",
+    "guid": "4ca82bf5-2c94-410f-bd9b-a6460f88d749"
+  },
+  {
+    "number": 34,
+    "id": "LW8KBokaSyM",
+    "title": "Six updates from Vercel Ship",
+    "guid": "4d0c2b6e-37e2-4c69-ac4d-6c84271dc5c2"
+  },
+  {
+    "number": 33,
+    "id": "IE5Pin1taYY",
+    "title": "JavaScript array methods and CSS tricks",
+    "guid": "46453563-087f-452e-a8fa-f2575a6a255e"
+  },
+  {
+    "number": 32,
+    "id": "cnNhNPtvVUU",
+    "title": "How to practice JavaScript effectively",
+    "guid": "1cb8789c-f857-440a-9541-0d009978ea65"
+  },
+  {
+    "number": 31,
+    "id": "BucGFZEucMg",
+    "title": "Lessons from the AI Engineer World’s Fair",
+    "guid": "a11b8c42-adff-4136-ab88-b774e4d7757f"
+  },
+  {
+    "number": 30,
+    "id": "wV1eumg9gzI",
+    "title": "Are HTML, CSS, and JavaScript enough?",
+    "guid": "38010ae3-46e2-410d-9174-428f04157ec2"
+  },
+  {
+    "number": 29,
+    "id": "9ag2_ZEUW2k",
+    "title": "What changed at Google I/O?",
+    "guid": "18e7c0c4-d0b6-424b-94de-265767d8bf8c"
+  },
+  {
+    "number": 28,
+    "id": "xMVXeS8EWWk",
+    "title": "Mistakes that can cost you an offer",
+    "guid": "307ac440-8df8-40a5-82ed-ad3113c929de"
+  },
+  {
+    "number": 27,
+    "id": "IShoCF-KcgE",
+    "title": "Choosing AI tools for development",
+    "guid": "0c6df290-a8dd-4085-a951-6e166a0c6778"
+  },
+  {
+    "number": 26,
+    "id": "6WkOM8WENAA",
+    "title": "The realities of getting into tech",
+    "guid": "82059ece-ae75-43fd-823d-d1ed1e6816ab"
+  },
+  {
+    "number": 25,
+    "id": "XCrKDpddp5c",
+    "title": "Recovering from Git mistakes",
+    "guid": "c136f67d-cef0-4bff-8806-9f51d82230b8"
+  },
+  {
+    "number": 24,
+    "id": "qyclQNKuQH8",
+    "title": "Networking with a thoughtful first message",
+    "guid": "318a9425-5f7e-4819-8d0f-55b07e8f7fb5"
+  },
+  {
+    "number": 23,
+    "id": "a4RqtmEA2_k",
+    "title": "What’s happening with Angular?",
+    "guid": "6a5420a6-af2d-466c-a334-2fe483afe964"
+  },
+  {
+    "number": 22,
+    "id": "gCxIh32gaic",
+    "title": "Mentoring junior engineers with Meta’s Andy Wong",
+    "guid": "19f19362-77e6-41ab-b822-d04b912cd362"
+  },
+  {
+    "number": 21,
+    "id": "ShrHamNIqqQ",
+    "title": "Deciding what to learn next",
+    "guid": "838aa5f7-246d-4a57-b921-64a5ca358352"
+  },
+  {
+    "number": 20,
+    "id": "jBCjWteomoI",
+    "title": "From Netflix to HashiCorp with Robbie Wagner",
+    "guid": "10722aae-d04d-43d8-827f-955e2972c761"
+  },
+  {
+    "number": 19,
+    "id": "r_f4uRvhlE0",
+    "title": "How recruiters decide who stands out",
+    "guid": "de9f7261-ea72-40a3-9a22-4f220034091c"
+  },
+  {
+    "number": 18,
+    "id": "yNP_3g9r9Lk",
+    "title": "Four projects for a developer portfolio",
+    "guid": "44d226eb-05e1-4488-9b2a-60c002828d6a"
+  },
+  {
+    "number": 17,
+    "id": "dkKSjb7vRWQ",
+    "title": "Building a career with James Q Quick",
+    "guid": "c351d9b0-9dff-4a2f-9258-d21d2ba31b8d"
+  },
+  {
+    "number": 16,
+    "id": "Ql0m8PxGJrI",
+    "title": "A better approach to solving coding problems",
+    "guid": "5b04621b-a9e1-4c71-8b9d-42263f0579d9"
+  },
+  {
+    "number": 15,
+    "id": "u4NXglIjraI",
+    "title": "React 19 and networking with Shruti Kapoor",
+    "guid": "799c0b93-8457-439a-90e9-95381dcab401"
+  },
+  {
+    "number": 14,
+    "id": "TwpcWoZCQ_4",
+    "title": "What makes SolidJS fast with Dev Agrawal",
+    "guid": "f7a74c01-605e-4bd9-b87e-aa5a47656461"
+  },
+  {
+    "number": 13,
+    "id": "_wYaP6wSBKA",
+    "title": "DeepSeek and the cost of AI subscriptions",
+    "guid": "40c64d99-4845-4be9-8f10-d8d28029e6e2"
+  },
+  {
+    "number": 12,
+    "id": "g1tU8oJWl_M",
+    "title": "Finding your first freelance client",
+    "guid": "99225ea0-6697-43fd-8f1e-8e77f8b0e1e5"
+  },
+  {
+    "number": 11,
+    "id": "zSUItHvifVY",
+    "title": "Building a lasting career in tech",
+    "guid": "688e993d-aca0-424b-924f-0442528c788a"
+  },
+  {
+    "number": 10,
+    "id": "Iwiy5vyx9Ew",
+    "title": "Choosing between front-end and full-stack roles",
+    "guid": "fe48a0b9-9c20-4322-a1ec-e3eed06218e4"
+  },
+  {
+    "number": 9,
+    "id": "SwF6MEpqyv0",
+    "title": "How to learn to code in 2025, part two",
+    "guid": "473defe4-f65d-4552-8c30-6c3ab630415d"
+  },
+  {
+    "number": 8,
+    "id": "R0L-PDHTIYg",
+    "title": "How to learn to code in 2025, part one",
+    "guid": "f6d6b159-fc97-46f5-8b32-fd6e7d1cab89"
+  },
+  {
+    "number": 7,
+    "id": "0ybS6QDQe_Q",
+    "title": "Where to spend your time as a new developer",
+    "guid": "975f8116-f9d7-4f7f-91fa-9af073a8297e"
+  },
+  {
+    "number": 6,
+    "id": "QWnhA25pOkQ",
+    "title": "Behind the Commit Your Code Conference",
+    "guid": "c0f0a124-72a9-49d5-9e44-7f8401880ba0"
+  },
+  {
+    "number": 5,
+    "id": "D__qVTpft_M",
+    "title": "Is tech hiring broken?",
+    "guid": "cfcd643b-aa42-4afa-b4c2-a3aa32d39526"
+  },
+  {
+    "number": 4,
+    "id": "niJ_oHR3kQo",
+    "title": "Avoiding common mistakes in a job search",
+    "guid": "d98166f6-f1b1-4178-8f4e-d2841c37dbcc"
+  },
+  {
+    "number": 3,
+    "id": "3unXj_oh3ok",
+    "title": "Feature flags in startups and enterprises",
+    "guid": "588f6308-f8ca-4d78-be1c-7405a3fa0dea"
+  },
+  {
+    "number": 2,
+    "id": "hGEdjVpiHW8",
+    "title": "How long does it take to land a developer job?",
+    "guid": "caac54e2-ab7e-4ed6-96fa-ee009f7d0df3"
+  },
+  {
+    "number": 1,
+    "id": "UilQOMLT4Yg",
+    "title": "Getting your first job in software",
+    "guid": "c7d32615-a812-45f6-ab30-f9f3ba32c483"
+  }
+]

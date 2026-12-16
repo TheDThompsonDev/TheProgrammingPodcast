@@ -1,0 +1,186 @@
+{
+  "title": "Steal these 14 Grok Bot Agents that we use! (game changer!)",
+  "date": "2026-11-20",
+  "seconds": 2624,
+  "audio": "https://traffic.megaphone.fm/APO8734314730.mp3",
+  "apple": "https://podcasts.apple.com/us/podcast/steal-these-14-grok-bot-agents-that-we-use-game-changer/id1778885184?i=1000803165909",
+  "spotify": "https://open.spotify.com/episode/7pZozCb4JO8okmYBXCSTiI",
+  "notesSource": "rss",
+  "notes": [
+    "How are developers and teams using Grokbot’s proactive AI agents? Danny Thompson and Leon Noel share real-world examples, from reviewing student code and fixing bugs to researching conference sponsors, managing follow-ups, disputing a medical bill, removing personal data from broker sites, and tracking subscriptions.",
+    "Undersold!",
+    "https://www.undersold.ai",
+    "🔗 Resources & Links Mentioned",
+    "The Developer's Guide to AI: Grab the newly released book by Danny Thompson from here! http://developersguide.ai/",
+    "Stay in Touch:",
+    "📧 Have ideas or questions for the show? Or are you a business that wants to talk business?",
+    "Email us at dannyandleonspodcast@gmail.com!",
+    "Danny Thompson",
+    "https://x.com/DThompsonDev",
+    "https://www.linkedin.com/in/DThompsonDev",
+    "www.DThompsonDev.com",
+    "Leon Noel",
+    "https://x.com/leonnoel",
+    "https://www.linkedin.com/in/leonnoel/",
+    "https://100devs.org/",
+    "📧 Have ideas or questions for the show? Or are you a business that wants to talk business?",
+    "Email us at dannyandleonspodcast@gmail.com!",
+    "- Flight assistant: Checked someone in for a flight, reserved a meal, and provided the itinerary.",
+    "- Chief of staff: Managed other bots and surfaced priorities, follow-ups, and deals to handle.",
+    "- Dr. Eggbot: Created and configured new bots from simple prompts.",
+    "Teaching assistant: Reviewed students’ code and submissions, then flagged where they were struggling.",
+    "- Wrangler: Monitored errors and bugs, then prepared fixes as pull requests.",
+    "- Undersold error bot: Turned new error logs into draft pull requests, using notes about past fixes and coding standards.",
+    "- LinkedIn outreach assistant: Suggested three people to reconnect with each morning and brought up past conversation context. Danny still wrote the messages himself.",
+    "- DM triage bot: Reviewed X and LinkedIn messages and surfaced the ones worth responding to.",
+    "- Conference sponsor researcher: Found companies that sponsor similar events, researched them, and helped prioritize personalized outreach.",
+    "- Meeting assistant: Captured who attended calls and what happened, so that context could be brought into future meetings.",
+    "- Medical-bill dispute bot: Found evidence that a $13,000 medical bill had already been paid, then submitted a dispute by fax.",
+    "- Data-broker removal bot: Found data brokers’ removal processes and sent requests to take someone’s information off their lists.",
+    "- Documentation research bot: Searched technical docs for information related to an issue and pulled the relevant material together.",
+    "- Penny: Looked for unclaimed money, tracked subscription renewals, and helped negotiate or cancel subscriptions.",
+    "- Proactive follow-up assistant: Reminded users to contact people or handle tasks they might otherwise forget.",
+    "Chapters",
+    "00:00 What proactive Grokbot agents can do",
+    "01:28 Flight check-in and meal reservations",
+    "04:07 Personal and business bots, computer use, and connectors",
+    "06:27 Handing off repetitive work to agents",
+    "07:46 Finding and building bots from the marketplace",
+    "09:09 Teaching assistant reviews student code",
+    "11:07 Wrangler monitors bugs and opens fixes",
+    "12:47 Automating error fixes for Undersold",
+    "14:14 Daily LinkedIn contact suggestions",
+    "15:47 A personal CRM that remembers your conversations",
+    "16:26 Sorting DMs and surfacing important messages",
+    "16:55 Finding and researching conference sponsors",
+    "19:13 Chief-of-staff bot tracks sales follow-ups",
+    "19:59 Meeting notes and context for future calls",
+    "20:27 Privacy, data access, and what to share",
+    "23:31 Who will people trust with their data?",
+    "25:18 Proactive follow-ups and transactional tasks",
+    "26:56 Disputing a $13,000 medical debt",
+    "29:21 Using a password manager and automating forms",
+    "29:50 Removing personal data from broker sites",
+    "30:46 Finding answers in technical documentation",
+    "32:08 CYC Stack and AI workflows for engineering teams",
+    "33:21 Penny finds money and manages subscriptions",
+    "34:42 Ask Danny and Leon: finding junior developer roles",
+    "35:20 Remote, local, and big-tech job searches",
+    "41:03 Interview prep and stronger answers"
+  ],
+  "links": [
+    "https://www.undersold.ai",
+    "http://developersguide.ai/",
+    "https://x.com/DThompsonDev",
+    "https://www.linkedin.com/in/DThompsonDev",
+    "https://x.com/leonnoel",
+    "https://www.linkedin.com/in/leonnoel/",
+    "https://100devs.org/"
+  ],
+  "chapters": [
+    [
+      0,
+      "What proactive Grokbot agents can do"
+    ],
+    [
+      88,
+      "Flight check-in and meal reservations"
+    ],
+    [
+      247,
+      "Personal and business bots, computer use, and connectors"
+    ],
+    [
+      387,
+      "Handing off repetitive work to agents"
+    ],
+    [
+      466,
+      "Finding and building bots from the marketplace"
+    ],
+    [
+      549,
+      "Teaching assistant reviews student code"
+    ],
+    [
+      667,
+      "Wrangler monitors bugs and opens fixes"
+    ],
+    [
+      767,
+      "Automating error fixes for Undersold"
+    ],
+    [
+      854,
+      "Daily LinkedIn contact suggestions"
+    ],
+    [
+      947,
+      "A personal CRM that remembers your conversations"
+    ],
+    [
+      986,
+      "Sorting DMs and surfacing important messages"
+    ],
+    [
+      1015,
+      "Finding and researching conference sponsors"
+    ],
+    [
+      1153,
+      "Chief-of-staff bot tracks sales follow-ups"
+    ],
+    [
+      1199,
+      "Meeting notes and context for future calls"
+    ],
+    [
+      1227,
+      "Privacy, data access, and what to share"
+    ],
+    [
+      1411,
+      "Who will people trust with their data?"
+    ],
+    [
+      1518,
+      "Proactive follow-ups and transactional tasks"
+    ],
+    [
+      1616,
+      "Disputing a $13,000 medical debt"
+    ],
+    [
+      1761,
+      "Using a password manager and automating forms"
+    ],
+    [
+      1790,
+      "Removing personal data from broker sites"
+    ],
+    [
+      1846,
+      "Finding answers in technical documentation"
+    ],
+    [
+      1928,
+      "CYC Stack and AI workflows for engineering teams"
+    ],
+    [
+      2001,
+      "Penny finds money and manages subscriptions"
+    ],
+    [
+      2082,
+      "Ask Danny and Leon: finding junior developer roles"
+    ],
+    [
+      2120,
+      "Remote, local, and big-tech job searches"
+    ],
+    [
+      2463,
+      "Interview prep and stronger answers"
+    ]
+  ]
+}

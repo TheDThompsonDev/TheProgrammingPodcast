@@ -1,0 +1,42 @@
+import { readFileSync, existsSync, mkdirSync, writeFileSync } from 'node:fs'
+import { dirname } from 'node:path'
+import { defineConfig } from 'vite'
+import { episodes, guests } from './src/data.ts'
+import { listenerScore, totalRatings } from './src/ratings.ts'
+import { audienceBreakdown } from './src/audience.ts'
+import { makeSite } from './scripts/pages.mjs'
+
+const site = new URL(process.env.SITE_URL || (process.env.VERCEL_PROJECT_PRODUCTION_URL
+  ? 'https://' + process.env.VERCEL_PROJECT_PRODUCTION_URL
+  : 'https://www.programmingpodcast.com')).origin
+
+const read = path => readFileSync(path, 'utf8')
+const render = makeSite({ site, episodes, guests, shell: read('page.html'), home: read('index.html'), art: read('src/art.svg') })
+const input = ['index.html']
+// Use the same crawlable HTML for local development and production builds.
+for (const path of render.paths) {
+  const page = path.endsWith('/')
+  const file = page ? path.slice(1) + 'index.html' : 'public' + path
+  if (page) input.push(file)
+  const { html } = render(path)
+  if (!existsSync(file) || read(file) !== html) {
+    mkdirSync(dirname(file), { recursive:true })
+    writeFileSync(file, html)
+  }
+}
+
+export default defineConfig({
+  appType: 'mpa',
+  build: { rollupOptions: { input } },
+  plugins: [{
+    name: 'podcast-home',
+    transformIndexHtml(html, ctx) {
+      if (ctx.path !== '/index.html') return html
+      return html.replace('content="/share.jpg"', 'content="' + site + '/share.jpg"')
+        .replace('<!--audience-->', audienceBreakdown)
+        .replace('id="listener-score"></span>', 'id="listener-score">' + listenerScore + '</span>')
+        .replace('id="rating-count"></span>', 'id="rating-count">' + totalRatings.toLocaleString('en-US') + '</span>')
+        .replace('</head>', '<link rel="canonical" href="' + site + '/">\n</head>')
+    }
+  }]
+})

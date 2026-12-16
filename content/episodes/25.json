@@ -1,0 +1,171 @@
+{
+  "title": "Stop Blaming Git! You’re Just Not Using It Right (Here’s How)",
+  "date": "2025-05-01",
+  "seconds": 2395,
+  "audio": "https://anchor.fm/s/fd45682c/podcast/play/101706990/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-24%2F398989104-44100-2-08c1742441d1e.mp3",
+  "apple": "https://podcasts.apple.com/us/podcast/stop-blaming-git-youre-just-not-using-it-right-heres-how/id1778885184?i=1000705684203",
+  "spotify": "https://open.spotify.com/episode/7nPJj071rNT4V5yJ9v5IXt",
+  "notesSource": "youtube",
+  "notes": [
+    "In this episode of The Programming Podcast, Danny Thompson and Leon Noel dive into the challenges of learning and teaching coding, especially in the era of AI-assisted development and vibe coding. From real stories inside their cohorts to practical Git strategies (merge vs rebase), they unpack what it takes to grow as a developer, the dangers of disconnection as you level up, and why some tools can actually hurt your learning if used incorrectly.",
+    "They also take a passionate stance on the AI hype cycle, including a fiery response to the claim that “AI will write 100% of code in a year.” Tune in for a raw, thoughtful, and energizing conversation that covers practical dev advice, community insight, and why mentorship still matters more than ever.",
+    "🔍 What You'll Learn in This Episode",
+    "- The real difference between Git merge vs Git rebase — with analogies that finally make sense",
+    "- How to teach complex technical concepts without \"drawing the owl\"",
+    "- Why junior developers struggle with AI tools (and how to actually learn from them)",
+    "- The rise of vibe coding and where it actually works — and where it fails",
+    "- How to write effective commit messages using professional Git conventions",
+    "- The danger of using Git GUIs without understanding terminal commands",
+    "- How AI falls short when it comes to code maintenance and debugging",
+    "- Why most AI-generated code isn’t production-ready without developer intervention",
+    "- The role of structured team collaboration in mastering version control",
+    "- What real-world developer workflows look like in enterprise-level software development",
+    "- Why companies still haven’t adopted AI — and what that says about AI in the workplace",
+    "- A breakdown of how to use AI terminals like Warp.dev to avoid Git mistakes",
+    "- Honest commentary on the AI hype cycle, vibe coding trends, and the future of development",
+    "⏱️ Chapters",
+    "0:00 – The Disconnection of Expertise: Remembering what it’s like not to know",
+    "1:18 – Vibe Coding and the \"Death of Excuses\"",
+    "2:03 – Inside the Cohort: Crunch Time & Team Struggles",
+    "3:01 – Weekly Demos and Learning Through Exposure",
+    "3:53 – Merge Conflict Chaos: Why Git Rebase vs Merge",
+    "5:14 – Teaching Git Rebase: Deck of Cards Analogy",
+    "9:01 – Git for Teams: Saving Points, Commit Hygiene & Strategy",
+    "12:46 – Push Your Commits! And Why Local-Only Isn’t Enough",
+    "14:58 – The Merge vs Rebase Breakdown (Visual Metaphor)",
+    "17:00 – When Rebase Becomes Default: Real Org Examples",
+    "18:49 – Don’t Fear Git: Every Dev Messes It Up Sometimes",
+    "20:05 – Learn Git in Context: Work with Teams, Not Solo",
+    "21:19 – Commit Message Best Practices (And Why They Matter)",
+    "24:26 – GitHub Integration Tips & the Power of Structured Messages",
+    "25:03 – Should Juniors Use GUI Git Tools? Pros & Cons",
+    "25:52 – How to Use AI Correctly as a Junior Developer",
+    "27:00 – The Rise of Vibe Coding: What Works, What Doesn’t",
+    "28:03 – Maintenance with AI? Not Even Close Yet",
+    "29:16 – The Anthropic CEO Hot Take & Dev Skepticism",
+    "30:29 – AI Hype and the Dev Community’s Trust Problem",
+    "31:06 – Devs Know Better: Why AI Claims Don’t Land",
+    "32:07 – Shoutout to Indian Rapper Whankind & Community Uplift",
+    "32:49 – $25/Week Discord Groups?! Rant Incoming",
+    "34:03 – Free is better than Paid: Why We’re Building a Better Community",
+    "35:03 – Real Vibe Coding Test at This Dot Labs",
+    "36:40 – Vibe Coding Is Fun, But Logic Is Still King",
+    "38:00 – Final Thoughts on Vibe Coding: MVPs vs. Long-Term Projects",
+    "39:01 – What’s Next: Choosing Tools That Help You Grow"
+  ],
+  "links": [],
+  "chapters": [
+    [
+      0,
+      "The Disconnection of Expertise: Remembering what it’s like not to know"
+    ],
+    [
+      78,
+      "Vibe Coding and the \"Death of Excuses\""
+    ],
+    [
+      123,
+      "Inside the Cohort: Crunch Time & Team Struggles"
+    ],
+    [
+      181,
+      "Weekly Demos and Learning Through Exposure"
+    ],
+    [
+      233,
+      "Merge Conflict Chaos: Why Git Rebase vs Merge"
+    ],
+    [
+      314,
+      "Teaching Git Rebase: Deck of Cards Analogy"
+    ],
+    [
+      541,
+      "Git for Teams: Saving Points, Commit Hygiene & Strategy"
+    ],
+    [
+      766,
+      "Push Your Commits! And Why Local-Only Isn’t Enough"
+    ],
+    [
+      898,
+      "The Merge vs Rebase Breakdown (Visual Metaphor)"
+    ],
+    [
+      1020,
+      "When Rebase Becomes Default: Real Org Examples"
+    ],
+    [
+      1129,
+      "Don’t Fear Git: Every Dev Messes It Up Sometimes"
+    ],
+    [
+      1205,
+      "Learn Git in Context: Work with Teams, Not Solo"
+    ],
+    [
+      1279,
+      "Commit Message Best Practices (And Why They Matter)"
+    ],
+    [
+      1466,
+      "GitHub Integration Tips & the Power of Structured Messages"
+    ],
+    [
+      1503,
+      "Should Juniors Use GUI Git Tools? Pros & Cons"
+    ],
+    [
+      1552,
+      "How to Use AI Correctly as a Junior Developer"
+    ],
+    [
+      1620,
+      "The Rise of Vibe Coding: What Works, What Doesn’t"
+    ],
+    [
+      1683,
+      "Maintenance with AI? Not Even Close Yet"
+    ],
+    [
+      1756,
+      "The Anthropic CEO Hot Take & Dev Skepticism"
+    ],
+    [
+      1829,
+      "AI Hype and the Dev Community’s Trust Problem"
+    ],
+    [
+      1866,
+      "Devs Know Better: Why AI Claims Don’t Land"
+    ],
+    [
+      1927,
+      "Shoutout to Indian Rapper Whankind & Community Uplift"
+    ],
+    [
+      1969,
+      "$25/Week Discord Groups?! Rant Incoming"
+    ],
+    [
+      2043,
+      "Free is better than Paid: Why We’re Building a Better Community"
+    ],
+    [
+      2103,
+      "Real Vibe Coding Test at This Dot Labs"
+    ],
+    [
+      2200,
+      "Vibe Coding Is Fun, But Logic Is Still King"
+    ],
+    [
+      2280,
+      "Final Thoughts on Vibe Coding: MVPs vs. Long-Term Projects"
+    ],
+    [
+      2341,
+      "What’s Next: Choosing Tools That Help You Grow"
+    ]
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "title": "Why Even Staff Engineers Feel Behind on AI Right Now! (You are not alone!)",
+  "date": "2025-12-30",
+  "seconds": 3592,
+  "audio": "https://traffic.megaphone.fm/APO7819928721.mp3",
+  "apple": "https://podcasts.apple.com/us/podcast/why-even-staff-engineers-feel-behind-on-ai-right-now/id1778885184?i=1000743179084",
+  "spotify": "https://open.spotify.com/episode/0k9ALlGz52AohVGje3C96h",
+  "notesSource": "rss",
+  "notes": [
+    "The “prompt-and-pray” era is over — and that’s a good thing.",
+    "In this episode, we break down why AI “magic” collapses under real production traffic (edge cases, hallucinations, messy inputs, and even infrastructure-level failures)… and what replaces it: actual AI engineering.",
+    "Danny frames the shift with four architectural pillars that make LLM features shippable and reliable:",
+    "- State orchestration (stop treating models like employees — they’re stateless CPUs)",
+    "- Constraint generation (JSON forcing, schema-driven outputs, type-safe sampling)",
+    "- Infrastructure reliability (retries, backoff, fallbacks — because inference can and will fail)",
+    "- Regression testing & evals (measure prompts like code, break builds when quality drops)",
+    "SITE https://www.programmingpodcast.com/",
+    "Stay in Touch:",
+    "📧 Have questions for the show? Or are you a business that wants to talk business?",
+    "Email us at dannyandleonspodcast@gmail.com!",
+    "Danny Thompson",
+    "https://x.com/DThompsonDev",
+    "/ dthompsondev",
+    "www.DThompsonDev.com",
+    "Leon Noel",
+    "https://x.com/leonnoel",
+    "/ leonnoel",
+    "https://100devs.org/",
+    "📧 Have questions for the show? Or are you a business that wants to talk business?",
+    "Email us at dannyandleonspodcast@gmail.com!",
+    "We also hit the reality of agent “throughput” vs human review bottlenecks (Phoenix Project vibes), why monolithic agents are a trap, and a listener question about networking + credibility after pitching an MVP that isn’t fully shipped yet.",
+    "If you’re building AI features for real users — not demos — this is the blueprint.",
+    "00:00 — The “prompt-and-pray” era is over",
+    "02:49 — AI hype fades: guardrails + reality",
+    "06:34 — Deterministic software vs probabilistic models",
+    "07:29 — The 4 pillars of AI engineering (overview)",
+    "11:37 — Pillar 1: state orchestration (FSM, stateless models)",
+    "20:26 — Pillar 2: constraint generation (JSON, schemas, type safety)",
+    "28:28 — Pillar 3: infra reliability (retries, fallbacks, failures)",
+    "32:21 — Pillar 4: evals + regression testing (LLM-as-judge)",
+    "43:40 — Listener question: networking, MVP pressure, and credibility"
+  ],
+  "links": [
+    "https://www.programmingpodcast.com/",
+    "https://x.com/DThompsonDev",
+    "https://x.com/leonnoel",
+    "https://100devs.org/"
+  ],
+  "chapters": [
+    [
+      0,
+      "The “prompt-and-pray” era is over"
+    ],
+    [
+      169,
+      "AI hype fades: guardrails + reality"
+    ],
+    [
+      394,
+      "Deterministic software vs probabilistic models"
+    ],
+    [
+      449,
+      "The 4 pillars of AI engineering (overview)"
+    ],
+    [
+      697,
+      "Pillar 1: state orchestration (FSM, stateless models)"
+    ],
+    [
+      1226,
+      "Pillar 2: constraint generation (JSON, schemas, type safety)"
+    ],
+    [
+      1708,
+      "Pillar 3: infra reliability (retries, fallbacks, failures)"
+    ],
+    [
+      1941,
+      "Pillar 4: evals + regression testing (LLM-as-judge)"
+    ],
+    [
+      2620,
+      "Listener question: networking, MVP pressure, and credibility"
+    ]
+  ]
+}

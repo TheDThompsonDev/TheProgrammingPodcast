@@ -1,0 +1,117 @@
+{
+  "title": "6 Game-Changers from Vercel Ship 2025: AI Gateway, Rolling Releases & More",
+  "date": "2025-07-03",
+  "seconds": 3212,
+  "audio": "https://anchor.fm/s/fd45682c/podcast/play/104992069/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-6-3%2F403261917-44100-2-5312a033706e3.mp3",
+  "apple": "https://podcasts.apple.com/us/podcast/6-game-changers-from-vercel-ship-2025-ai-gateway-rolling/id1778885184?i=1000715614295",
+  "spotify": "https://open.spotify.com/episode/0ac6mJ3iQH62TOQpvEGLAE",
+  "notesSource": "rss",
+  "notes": [
+    "In this episode, Danny and Leon are joined by James Quick, Head of Developer Experience at BigCommerce, to unpack all the major announcements from Vercel Ship 2025. We cover:",
+    "NEW SITE https://www.programmingpodcast.com/",
+    "Stay in Touch:",
+    "📧 Have ideas or questions for the show? Or are you a business that wants to talk business?",
+    "Email us at dannyandleonspodcast@gmail.com!",
+    "💡 Sponsor: Level Up Financial Planning",
+    "Changing careers or increasing your income? Get financial clarity with Level Up Financial Planning—helping early and mid-career tech professionals secure their financial future. Visit LevelUpFinancialPlanning.com for a free consultation!",
+    "https://www.levelupfinancialplanning.com/",
+    "Danny Thompson",
+    "https://x.com/DThompsonDev",
+    "https://www.linkedin.com/in/DThompsonDev",
+    "www.DThompsonDev.com",
+    "Leon Noel",
+    "https://x.com/leonnoel",
+    "https://www.linkedin.com/in/leonnoel/",
+    "https://100devs.org/",
+    "📧 Have ideas or questions for the show? Or are you a business that wants to talk business?",
+    "Email us at dannyandleonspodcast@gmail.com!",
+    "- The new AI Gateway and what “no vendor lock-in” really means",
+    "- Active CPU pricing and how it can save you real money at scale",
+    "- Rolling Releases vs. A/B testing for safer, incremental deployments",
+    "- Bot ID: Vercel’s AI-powered bot protection for logins, checkouts, and expensive LLM endpoints",
+    "- Micro-frontends and how they fit into your Next.js apps",
+    "- Sandboxes for isolated testing of AI agents and prototypes",
+    "- Plus, stick around for our Ask Danny & Leon Q&A on building a stand-out portfolio and getting your first software role",
+    "👍 If you enjoyed this deep dive, hit Like, Subscribe, and ring the 🔔 to never miss an episode!",
+    "💬 Drop your questions for the next Ask segment in the comments.",
+    "🌐 Follow us on Twitter: @DThompsonDev | @LeonNoel",
+    "Timestamps",
+    "00:00 – Welcome & Host Introductions",
+    "01:42 – Overview of Vercel Ship 2025",
+    "07:08 – AI Gateway: One Endpoint for Every Model",
+    "10:22 – Active CPU Pricing: Pay Only for What You Use",
+    "14:46 – Rolling Releases: Safer, Incremental Deployments",
+    "20:52 – Rolling Releases vs. A/B Testing Explained",
+    "24:47 – Bot ID: Invisible AI-Powered Bot Protection",
+    "30:03 – Sponsor Break: Level Up Financial Planning",
+    "33:07 – UX & Partnership: Why Vercel’s Strategy Matters",
+    "36:05 – Sandboxes: Isolated AI & Code Testing",
+    "40:03 – The Shift to AI Cloud & Future Workflows",
+    "44:47 – Ask Danny & Leon: Portfolio, LinkedIn & Landing Jobs",
+    "53:30 – Wrap-Up & What’s Next",
+    "Enjoy the show!"
+  ],
+  "links": [
+    "https://www.programmingpodcast.com/",
+    "https://www.levelupfinancialplanning.com/",
+    "https://x.com/DThompsonDev",
+    "https://www.linkedin.com/in/DThompsonDev",
+    "https://x.com/leonnoel",
+    "https://www.linkedin.com/in/leonnoel/",
+    "https://100devs.org/"
+  ],
+  "chapters": [
+    [
+      0,
+      "Welcome & Host Introductions"
+    ],
+    [
+      102,
+      "Overview of Vercel Ship 2025"
+    ],
+    [
+      428,
+      "AI Gateway: One Endpoint for Every Model"
+    ],
+    [
+      622,
+      "Active CPU Pricing: Pay Only for What You Use"
+    ],
+    [
+      886,
+      "Rolling Releases: Safer, Incremental Deployments"
+    ],
+    [
+      1252,
+      "Rolling Releases vs. A/B Testing Explained"
+    ],
+    [
+      1487,
+      "Bot ID: Invisible AI-Powered Bot Protection"
+    ],
+    [
+      1803,
+      "Sponsor Break: Level Up Financial Planning"
+    ],
+    [
+      1987,
+      "UX & Partnership: Why Vercel’s Strategy Matters"
+    ],
+    [
+      2165,
+      "Sandboxes: Isolated AI & Code Testing"
+    ],
+    [
+      2403,
+      "The Shift to AI Cloud & Future Workflows"
+    ],
+    [
+      2687,
+      "Ask Danny & Leon: Portfolio, LinkedIn & Landing Jobs"
+    ],
+    [
+      3210,
+      "Wrap-Up & What’s Next"
+    ]
+  ]
+}

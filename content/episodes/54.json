@@ -1,0 +1,236 @@
+{
+  "title": "Did Google Just KILL Cursor with Gemini 3 Pro?!?",
+  "date": "2025-11-19",
+  "seconds": 3610,
+  "audio": "https://anchor.fm/s/fd45682c/podcast/play/111429550/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-19%2F412802913-44100-2-7f496b58bc8d6.mp3",
+  "apple": "https://podcasts.apple.com/us/podcast/did-google-just-kill-cursor-with-gemini-3-pro/id1778885184?i=1000737482459",
+  "spotify": "https://open.spotify.com/episode/2eQue9LcPNBQ8xXtr8EsJM",
+  "notesSource": "youtube",
+  "notes": [
+    "Google just dropped a bombshell with Gemini 3 Pro and their new AI editor, Antigravity. Is this the \"reset moment\" the AI industry desperately needed, or is it another fleeting hype cycle? In this high-energy episode, join Danny and Leon as they dive deep into the mind-blowing benchmarks of Gemini 3 Pro, including the \"Humanity's Last Exam\" and the insane \"Vending Bench.\"",
+    "Listen to this on Spotify or anywhere else you listen to podcasts!",
+    "https://open.spotify.com/episode/2eQue9LcPNBQ8xXtr8EsJM?si=3a946e28c44f4f94",
+    "But the real game-changer might be Antigravity, Google's audacious new AI editor. We explore how Antigravity isn't just another VS Code fork – it's a paradigm shift, transforming developers into \"agent managers\" and introducing parallel AI workflows with automatic testing and UI generation. Could this be the end of traditional coding as we know it, or is Google moving too fast?",
+    "We also discuss the brewing \"AI War,\" the strategic plays of tech giants like Apple and Google, and how OpenAI's significant burn rate might put them in a precarious position. Is the future of AI about who has the smartest model, or who owns the default settings on your phone? Plus, don't miss our hot takes on whether developers need to embrace AI for efficiency, or risk being left behind. This episode is packed with strategic insights, technical breakdowns, and a glimpse into the future of software development.",
+    "Stay in Touch:",
+    "📧 Have ideas or questions for the show? Or are you a business that wants to talk business?",
+    "Email us at dannyandleonspodcast@gmail.com!",
+    "Danny Thompson",
+    "https://x.com/DThompsonDev",
+    "https://www.linkedin.com/in/DThompsonDev",
+    "www.DThompsonDev.com",
+    "Leon Noel",
+    "https://x.com/leonnoel",
+    "https://www.linkedin.com/in/leonnoel/",
+    "https://100devs.org/",
+    "📧 Have ideas or questions for the show? Or are you a business that wants to talk business?",
+    "Email us at dannyandleonspodcast@gmail.com!",
+    "Chapters:",
+    "0:00:00 - The Gemini 3 & Antigravity Drop: A New Era?",
+    "0:00:51 - Why OpenAI's Monopoly is Under Threat",
+    "0:01:39 - The Impact of Antigravity on Developers",
+    "0:02:54 - Setting the Stage: The AI \"Reset Moment\"",
+    "0:03:55 - Mind-Blowing Benchmarks: Gemini 3 Pro's Dominance",
+    "0:06:23 - The Vending Bench: Long-Term Business Value for AI Agents",
+    "0:08:05 - The Pelican on a Bike: Proving AI Progress",
+    "0:09:15 - Gemini 3 vs. ChatGPT & Claude: Understanding the Nuances",
+    "0:11:00 - Gemini 3 Pro's UI Design & Intuition",
+    "0:12:21 - The Multimodal & Reasoning Power of Gemini",
+    "0:14:57 - The AI War: Five Paths for Dominance",
+    "0:16:31 - The \"Genius Ceiling\" & Distribution Advantage",
+    "0:17:30 - The Default Setting Path: Apple, Google & Siri's Future",
+    "0:21:09 - Google's Ecosystem Advantage & Deep Integration",
+    "0:22:20 - The War Chest: OpenAI's Burn Rate vs. Google/Apple",
+    "0:24:36 - The Antitrust Pickle & Browser Wars 2.0",
+    "0:26:29 - The Intermingling & Fear of Being Left Behind",
+    "0:28:35 - Diving into Antigravity: The \"Agent Manager\" Paradigm Shift",
+    "0:29:53 - Manager Mode: From Coding to Orchestrating AI Agents",
+    "0:31:15 - Antigravity's Auto-Testing & UI Generation Capabilities",
+    "0:32:18 - The Human-in-the-Loop & Parallel Workflows",
+    "0:33:43 - Why Cursor Isn't \"Killed\" (Yet) & Antigravity's Potential",
+    "0:35:06 - The Headless Browser & Customizable UI's for the Future",
+    "0:37:09 - Antigravity's Jank, Missing Features & Release Theory",
+    "0:38:28 - Sundar Pichai's Playful Release & Public Hype",
+    "0:41:06 - Antigravity's Automatic In-Depth Testing Blown Minds",
+    "0:42:37 - Gemini's Incremental Improvements & Real Use Cases",
+    "0:44:27 - The IDE Integration: Bringing All Tools into One",
+    "0:45:30 - Addressing Glitches: Google's Strategy for a \"Big Bang\" Release",
+    "0:46:58 - Our Unsponsored Take: Don't Get Gapped Out",
+    "0:47:57 - Adapting to Change: Why Opinions Evolve in AI",
+    "0:49:10 - The Consultant's Edge: Rapid Prototyping with Antigravity",
+    "0:50:54 - Ask Danny & Leon: Can You Get By Without AI?",
+    "0:51:09 - AI in Hiring: The Growing Expectation for Engineers",
+    "0:52:51 - The \"Pickleball Paradox\" & The Art of Prompting",
+    "0:55:55 - Why Bad Prompts Lead to Mediocre Results",
+    "0:56:35 - AI Streamlining: Tiny Teams vs. Giants",
+    "0:58:01 - Embracing the Process: From System Languages to JavaScript",
+    "0:58:59 - Work vs. Passion: Finding Joy in the AI Era",
+    "01:00:10 - Conclusion"
+  ],
+  "links": [
+    "https://open.spotify.com/episode/2eQue9LcPNBQ8xXtr8EsJM?si=3a946e28c44f4f94",
+    "https://x.com/DThompsonDev",
+    "https://www.linkedin.com/in/DThompsonDev",
+    "https://x.com/leonnoel",
+    "https://www.linkedin.com/in/leonnoel/",
+    "https://100devs.org/"
+  ],
+  "chapters": [
+    [
+      0,
+      "The Gemini 3 & Antigravity Drop: A New Era?"
+    ],
+    [
+      51,
+      "Why OpenAI's Monopoly is Under Threat"
+    ],
+    [
+      99,
+      "The Impact of Antigravity on Developers"
+    ],
+    [
+      174,
+      "Setting the Stage: The AI \"Reset Moment\""
+    ],
+    [
+      235,
+      "Mind-Blowing Benchmarks: Gemini 3 Pro's Dominance"
+    ],
+    [
+      383,
+      "The Vending Bench: Long-Term Business Value for AI Agents"
+    ],
+    [
+      485,
+      "The Pelican on a Bike: Proving AI Progress"
+    ],
+    [
+      555,
+      "Gemini 3 vs. ChatGPT & Claude: Understanding the Nuances"
+    ],
+    [
+      660,
+      "Gemini 3 Pro's UI Design & Intuition"
+    ],
+    [
+      741,
+      "The Multimodal & Reasoning Power of Gemini"
+    ],
+    [
+      897,
+      "The AI War: Five Paths for Dominance"
+    ],
+    [
+      991,
+      "The \"Genius Ceiling\" & Distribution Advantage"
+    ],
+    [
+      1050,
+      "The Default Setting Path: Apple, Google & Siri's Future"
+    ],
+    [
+      1269,
+      "Google's Ecosystem Advantage & Deep Integration"
+    ],
+    [
+      1340,
+      "The War Chest: OpenAI's Burn Rate vs. Google/Apple"
+    ],
+    [
+      1476,
+      "The Antitrust Pickle & Browser Wars 2.0"
+    ],
+    [
+      1589,
+      "The Intermingling & Fear of Being Left Behind"
+    ],
+    [
+      1715,
+      "Diving into Antigravity: The \"Agent Manager\" Paradigm Shift"
+    ],
+    [
+      1793,
+      "Manager Mode: From Coding to Orchestrating AI Agents"
+    ],
+    [
+      1875,
+      "Antigravity's Auto-Testing & UI Generation Capabilities"
+    ],
+    [
+      1938,
+      "The Human-in-the-Loop & Parallel Workflows"
+    ],
+    [
+      2023,
+      "Why Cursor Isn't \"Killed\" (Yet) & Antigravity's Potential"
+    ],
+    [
+      2106,
+      "The Headless Browser & Customizable UI's for the Future"
+    ],
+    [
+      2229,
+      "Antigravity's Jank, Missing Features & Release Theory"
+    ],
+    [
+      2308,
+      "Sundar Pichai's Playful Release & Public Hype"
+    ],
+    [
+      2466,
+      "Antigravity's Automatic In-Depth Testing Blown Minds"
+    ],
+    [
+      2557,
+      "Gemini's Incremental Improvements & Real Use Cases"
+    ],
+    [
+      2667,
+      "The IDE Integration: Bringing All Tools into One"
+    ],
+    [
+      2730,
+      "Addressing Glitches: Google's Strategy for a \"Big Bang\" Release"
+    ],
+    [
+      2818,
+      "Our Unsponsored Take: Don't Get Gapped Out"
+    ],
+    [
+      2877,
+      "Adapting to Change: Why Opinions Evolve in AI"
+    ],
+    [
+      2950,
+      "The Consultant's Edge: Rapid Prototyping with Antigravity"
+    ],
+    [
+      3054,
+      "Ask Danny & Leon: Can You Get By Without AI?"
+    ],
+    [
+      3069,
+      "AI in Hiring: The Growing Expectation for Engineers"
+    ],
+    [
+      3171,
+      "The \"Pickleball Paradox\" & The Art of Prompting"
+    ],
+    [
+      3355,
+      "Why Bad Prompts Lead to Mediocre Results"
+    ],
+    [
+      3395,
+      "AI Streamlining: Tiny Teams vs. Giants"
+    ],
+    [
+      3481,
+      "Embracing the Process: From System Languages to JavaScript"
+    ],
+    [
+      3539,
+      "Work vs. Passion: Finding Joy in the AI Era"
+    ]
+  ]
+}

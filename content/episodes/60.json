@@ -1,0 +1,39 @@
+{
+  "title": "The death of Tailwind? What's happening to open source in 2026",
+  "date": "2026-01-20",
+  "seconds": 3098,
+  "audio": "https://traffic.megaphone.fm/APO6679258040.mp3",
+  "apple": "https://podcasts.apple.com/us/podcast/the-death-of-tailwind-whats-happening-to-open-source-in-2026/id1778885184?i=1000745902230",
+  "spotify": "https://open.spotify.com/episode/7KhaPIZM5w8ZHNSPPWxOrv",
+  "notesSource": "rss",
+  "notes": [
+    "Is Tailwind actually “dying” or are we watching something bigger happen in real time?",
+    "In this episode of The Programming Podcast, we dig into a brutal 2026 reality check for developers: the tools and communities we’ve relied on for years are getting shaken up by AI in ways most people didn’t see coming.",
+    "We break down the Tailwind situation, including the GitHub discussion that surfaced a behind-the-curtain truth about modern open source: documentation traffic is the funnel, and AI is bypassing it. When LLMs stop sending humans to your docs, what happens to paid products, sponsorships, and ultimately the ability to maintain the framework at all?",
+    "Then we shift to the other major signal: Stack Overflow’s decline. The charts are ugly, and the reasons are deeper than just “people use AI now.” We talk about the human cost of hostile community dynamics, why developer Q&A moved to Discord long before LLMs took off, and what it means when the internet’s most “verified” coding resource starts fading.",
+    "Finally, we go big-picture: if open source loses funding and loses maintainers, what happens to the future of software? And where do new developers go when both the old learning paths and the new AI-heavy paths are unreliable?",
+    "✅ If you made it to the end, comment: “Documentation Traffic.” so we know who is a real one!",
+    "SITE https://www.programmingpodcast.com/",
+    "Stay in Touch:",
+    "📧 Have questions for the show? Or are you a business that wants to talk business?",
+    "Email us at dannyandleonspodcast@gmail.com!",
+    "Danny Thompson",
+    "https://x.com/DThompsonDev",
+    "/ dthompsondev",
+    "www.DThompsonDev.com",
+    "Leon Noel",
+    "https://x.com/leonnoel",
+    "/ leonnoel",
+    "https://100devs.org/",
+    "📧 Have questions for the show? Or are you a business that wants to talk business?",
+    "Email us at dannyandleonspodcast@gmail.com!",
+    "Subscribe if you want honest, no-hype conversations about where software development is heading in 2026."
+  ],
+  "links": [
+    "https://www.programmingpodcast.com/",
+    "https://x.com/DThompsonDev",
+    "https://x.com/leonnoel",
+    "https://100devs.org/"
+  ],
+  "chapters": []
+}

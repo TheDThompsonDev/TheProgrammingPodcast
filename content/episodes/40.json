@@ -1,0 +1,217 @@
+{
+  "title": "This is HOW Figma Beat Adobe and Became Worth $58 Billion",
+  "date": "2025-08-14",
+  "seconds": 3731,
+  "audio": "https://anchor.fm/s/fd45682c/podcast/play/106864746/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-7-14%2F405661271-44100-2-cc692baae9d3a.mp3",
+  "apple": "https://podcasts.apple.com/us/podcast/this-is-how-figma-beat-adobe-and-became-worth-%2458-billion/id1778885184?i=1000721962838",
+  "spotify": "https://open.spotify.com/episode/4zDgqxq9WIi1bBXLF1aNLS",
+  "notesSource": "youtube",
+  "notes": [
+    "In this episode of The Programming Podcast, Leon Noel and Danny Thompson dive deep into the wild, twist-filled journey of Figma, from a college side project that almost became a meme generator to a $58 billion IPO. Listen on spotify or anywhere else you listen to podcasts https://open.spotify.com/episode/4zDgqxq9WIi1bBXLF1aNLS?si=53bcd066b6624ed8",
+    "We break Figma’s story into five acts, uncovering the pivotal moments, technical breakthroughs, and business decisions that made it one of the most beloved design tools in the world. From WebGL wizardry to multiplayer design magic, early skepticism to industry adoption by giants like Uber and Notion, we explore how Dylan Field and Evan Wallace built a browser-based platform that changed design forever.",
+    "NEW SITE https://www.programmingpodcast.com/",
+    "Stay in Touch:",
+    "📧 Have ideas or questions for the show? Or are you a business that wants to talk business?",
+    "Email us at dannyandleonspodcast@gmail.com!",
+    "💡 Sponsor: Level Up Financial Planning",
+    "Changing careers or increasing your income? Get financial clarity with Level Up Financial Planning—helping early and mid-career tech professionals secure their financial future. Visit LevelUpFinancialPlanning.com for a free consultation!",
+    "https://www.levelupfinancialplanning.com/",
+    "Danny Thompson",
+    "https://x.com/DThompsonDev",
+    "https://www.linkedin.com/in/DThompsonDev",
+    "www.DThompsonDev.com",
+    "Leon Noel",
+    "https://x.com/leonnoel",
+    "https://www.linkedin.com/in/leonnoel/",
+    "https://100devs.org/",
+    "📧 Have ideas or questions for the show? Or are you a business that wants to talk business?",
+    "Email us at dannyandleonspodcast@gmail.com!",
+    "You’ll hear about:",
+    "- The origin story and near-misses (drones, memes, and more)",
+    "- Technical innovations with WebGL, WebAssembly, and real-time collaboration",
+    "- The leadership and hiring lessons learned the hard way",
+    "- Figma’s breakout moments during Adobe Fireworks’ demise and the pandemic",
+    "- The $20 billion Adobe acquisition that never happened — and the $1 billion breakup fee",
+    "- How Figma stayed true to its vision and went public with massive momentum",
+    "Whether you’re a designer, developer, startup founder, or just curious about how tech products scale from scrappy beginnings to global dominance, this is a masterclass in perseverance, timing, and execution.",
+    "🎧 Listen in, drop a like, and let us know in the comments if you use Figma!",
+    "Chapters",
+    "00:00 – Intro & Setting the Stage",
+    "01:14 – Figma in Five Acts",
+    "02:54 – Act 1: The Idea Maze – Drones, Memes, and Crossroads",
+    "06:13 – The Best Meme Generator Nobody Needed",
+    "08:56 – WebGL Breakthroughs and Browser-Based Design",
+    "12:29 – The Power of GPU Rendering & WebAssembly",
+    "15:53 – Key Performance Tricks – Batch & Delta Rendering",
+    "17:57 – Building a Custom Text Engine & Multiplayer Vision",
+    "27:00 – The Adobe Fireworks Discontinuation Moment",
+    "29:12 – Naming the Product – Why “Figma” Stayed",
+    "31:13 – Act 2: Building and Struggling with Perseverance",
+    "33:40 – Early Management Struggles and Leadership Pivot",
+    "36:33 – Choosing Urgency Over Perfection",
+    "37:14 – Early Launch Without Multiplayer",
+    "39:18 – Harsh Early Feedback and User Skepticism",
+    "40:59 – Securing New Funding & Preparing for Multiplayer",
+    "41:23 – Act 3: Unlocking Multiplayer Design",
+    "42:41 – Design Parties and Winning Over Skeptics",
+    "44:27 – Big-Name Adoption: Uber, Notion, and Market Validation",
+    "46:44 – Series B & C Fundraising Momentum",
+    "46:50 – Act 4: Scale and Impact",
+    "47:04 – Engineers Handling Support for Deep Empathy",
+    "48:22 – Browser-Based Updates and Rapid Iteration",
+    "49:43 – Monetization Debate & Investor Pushback",
+    "51:44 – Act 5: The Pandemic Changes Everything",
+    "52:57 – Figma’s Remote Collaboration Advantage",
+    "54:37 – The Launch of FigJam",
+    "55:39 – Capitalizing on Two Key Market Moments",
+    "56:39 – Adobe’s $20B Acquisition Attempt",
+    "58:08 – Regulatory Block & $1B Breakup Fee",
+    "59:31 – Secondary Funding and IPO Readiness",
+    "1:00:41 – Dylan Field’s Final Lessons & Closing Thoughts",
+    "1:02:02 – Outro"
+  ],
+  "links": [
+    "https://open.spotify.com/episode/4zDgqxq9WIi1bBXLF1aNLS?si=53bcd066b6624ed8",
+    "https://www.programmingpodcast.com/",
+    "https://www.levelupfinancialplanning.com/",
+    "https://x.com/DThompsonDev",
+    "https://www.linkedin.com/in/DThompsonDev",
+    "https://x.com/leonnoel",
+    "https://www.linkedin.com/in/leonnoel/",
+    "https://100devs.org/"
+  ],
+  "chapters": [
+    [
+      0,
+      "Intro & Setting the Stage"
+    ],
+    [
+      74,
+      "Figma in Five Acts"
+    ],
+    [
+      174,
+      "Act 1: The Idea Maze – Drones, Memes, and Crossroads"
+    ],
+    [
+      373,
+      "The Best Meme Generator Nobody Needed"
+    ],
+    [
+      536,
+      "WebGL Breakthroughs and Browser-Based Design"
+    ],
+    [
+      749,
+      "The Power of GPU Rendering & WebAssembly"
+    ],
+    [
+      953,
+      "Key Performance Tricks – Batch & Delta Rendering"
+    ],
+    [
+      1077,
+      "Building a Custom Text Engine & Multiplayer Vision"
+    ],
+    [
+      1620,
+      "The Adobe Fireworks Discontinuation Moment"
+    ],
+    [
+      1752,
+      "Naming the Product – Why “Figma” Stayed"
+    ],
+    [
+      1873,
+      "Act 2: Building and Struggling with Perseverance"
+    ],
+    [
+      2020,
+      "Early Management Struggles and Leadership Pivot"
+    ],
+    [
+      2193,
+      "Choosing Urgency Over Perfection"
+    ],
+    [
+      2234,
+      "Early Launch Without Multiplayer"
+    ],
+    [
+      2358,
+      "Harsh Early Feedback and User Skepticism"
+    ],
+    [
+      2459,
+      "Securing New Funding & Preparing for Multiplayer"
+    ],
+    [
+      2483,
+      "Act 3: Unlocking Multiplayer Design"
+    ],
+    [
+      2561,
+      "Design Parties and Winning Over Skeptics"
+    ],
+    [
+      2667,
+      "Big-Name Adoption: Uber, Notion, and Market Validation"
+    ],
+    [
+      2804,
+      "Series B & C Fundraising Momentum"
+    ],
+    [
+      2810,
+      "Act 4: Scale and Impact"
+    ],
+    [
+      2824,
+      "Engineers Handling Support for Deep Empathy"
+    ],
+    [
+      2902,
+      "Browser-Based Updates and Rapid Iteration"
+    ],
+    [
+      2983,
+      "Monetization Debate & Investor Pushback"
+    ],
+    [
+      3104,
+      "Act 5: The Pandemic Changes Everything"
+    ],
+    [
+      3177,
+      "Figma’s Remote Collaboration Advantage"
+    ],
+    [
+      3277,
+      "The Launch of FigJam"
+    ],
+    [
+      3339,
+      "Capitalizing on Two Key Market Moments"
+    ],
+    [
+      3399,
+      "Adobe’s $20B Acquisition Attempt"
+    ],
+    [
+      3488,
+      "Regulatory Block & $1B Breakup Fee"
+    ],
+    [
+      3571,
+      "Secondary Funding and IPO Readiness"
+    ],
+    [
+      3641,
+      "Dylan Field’s Final Lessons & Closing Thoughts"
+    ],
+    [
+      3722,
+      "Outro"
+    ]
+  ]
+}

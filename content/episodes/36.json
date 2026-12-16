@@ -1,0 +1,142 @@
+{
+  "title": "Windsurf vs. Tech Giants: OpenAI, Microsoft & Google Showdown",
+  "date": "2025-07-17",
+  "seconds": 3275,
+  "audio": "https://anchor.fm/s/fd45682c/podcast/play/105601564/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-6-16%2F404042182-44100-2-02ee0258e6d2d.mp3",
+  "apple": "https://podcasts.apple.com/us/podcast/windsurf-vs-tech-giants-openai-microsoft-google-showdown/id1778885184?i=1000717697326",
+  "spotify": "https://open.spotify.com/episode/08uy88ewPLBjTNBMi0vpyd",
+  "notesSource": "youtube",
+  "notes": [
+    "Listen on spotify or anywhere else you listen to podcasts!",
+    "https://open.spotify.com/episode/08uy88ewPLBjTNBMi0vpyd?si=3e45e774cf1942cf",
+    "In this special three-act deep dive of The Programming Podcast, hosts Danny Thompson (Director of Technology at This Dot Labs) and Leon Noel (Managing Director of Engineering at Resilient Coders) unpack the roller-coaster saga of Windsurf’s attempted acquisition.",
+    "- Act I covers the OpenAI offer, a jaw-dropping $3 billion deal that promised to supercharge OpenAI’s IDE ambitions, only to be derailed by Microsoft’s pre-existing IP clause granting co-ownership of any new code.",
+    "- Act II explores Google’s strategic “halo hire”, where Verun Moan sidestepped a full buyout in favor of a $2.4 billion non-exclusive licensing deal that bolsters Gemini without triggering antitrust alarms.",
+    "- Finally, in Act III, we analyze Cognition.ai’s employee-first acquisition, where key Windsurf engineers joined the Devon team under an ownership-stake model, keeping Windsurf alive and profitable.",
+    "Stick around for our “Ask Danny & Leon” segment, where we lay out an actionable AI roadmap from advanced prompting techniques and RAG/vector database strategies to core programming principles to help you stay relevant in today’s AI-driven dev landscape.",
+    "Stay in Touch:",
+    "📧 Have ideas or questions for the show? Or are you a business that wants to talk business?",
+    "Email us at dannyandleonspodcast@gmail.com!",
+    "Danny Thompson",
+    "https://x.com/DThompsonDev",
+    "https://www.linkedin.com/in/DThompsonDev",
+    "www.DThompsonDev.com",
+    "Leon Noel",
+    "https://x.com/leonnoel",
+    "https://www.linkedin.com/in/leonnoel/",
+    "https://100devs.org/",
+    "📧 Have ideas or questions for the show? Or are you a business that wants to talk business?",
+    "Email us at dannyandleonspodcast@gmail.com!",
+    "📖 Chapters / Timestamps",
+    "0:00 Intro & Three-Act Structure Overview",
+    "1:04 Act I Meet Windsurf (What & Why It Matters)",
+    "3:47 OpenAI’s \\$3 B Acquisition Talks & Market Context",
+    "6:01 Windsurf’s \\$100 M ARR & IDE Wars Dynamics",
+    "8:38 Microsoft’s Hidden IP Co-Ownership Clause Explained",
+    "11:40 Deal Collapse: 48 Hours to Ruin",
+    "12:05 Act II Google’s “Halo Hire” Strategy",
+    "13:27 Licensing vs. Acquisition: Financials & Antitrust",
+    "19:03 Google’s Non-Exclusive License & Gemini Integration",
+    "23:04 Impact on Enterprise Adoption & Customer Base",
+    "24:09 Act III Cognition.ai Acquires Key Talent",
+    "26:00 “Aqua Hire” vs. Full Buyout: Talent Over IP",
+    "29:03 Employee-First Ownership Model & Vesting",
+    "30:52 Meta & the Broader AI Talent Arms Race",
+    "33:43 What This Means for AI Tooling Market",
+    "36:52 “Ask Danny & Leon” Building Your AI Roadmap",
+    "44:03 Deep Dive: Prompting, RAG, Caching & Pre-Fetching",
+    "49:08 Core Dev Principles for Effective AI Use",
+    "53:12 Sneak Peek: *Practical Developer’s Guide to AI*",
+    "54:01 Outro, Viewer Giveaway & Next Episode Teaser"
+  ],
+  "links": [
+    "https://open.spotify.com/episode/08uy88ewPLBjTNBMi0vpyd?si=3e45e774cf1942cf",
+    "https://x.com/DThompsonDev",
+    "https://www.linkedin.com/in/DThompsonDev",
+    "https://x.com/leonnoel",
+    "https://www.linkedin.com/in/leonnoel/",
+    "https://100devs.org/"
+  ],
+  "chapters": [
+    [
+      0,
+      "Intro & Three-Act Structure Overview"
+    ],
+    [
+      64,
+      "Act I Meet Windsurf (What & Why It Matters)"
+    ],
+    [
+      227,
+      "OpenAI’s \\$3 B Acquisition Talks & Market Context"
+    ],
+    [
+      361,
+      "Windsurf’s \\$100 M ARR & IDE Wars Dynamics"
+    ],
+    [
+      518,
+      "Microsoft’s Hidden IP Co-Ownership Clause Explained"
+    ],
+    [
+      700,
+      "Deal Collapse: 48 Hours to Ruin"
+    ],
+    [
+      725,
+      "Act II Google’s “Halo Hire” Strategy"
+    ],
+    [
+      807,
+      "Licensing vs. Acquisition: Financials & Antitrust"
+    ],
+    [
+      1143,
+      "Google’s Non-Exclusive License & Gemini Integration"
+    ],
+    [
+      1384,
+      "Impact on Enterprise Adoption & Customer Base"
+    ],
+    [
+      1449,
+      "Act III Cognition.ai Acquires Key Talent"
+    ],
+    [
+      1560,
+      "“Aqua Hire” vs. Full Buyout: Talent Over IP"
+    ],
+    [
+      1743,
+      "Employee-First Ownership Model & Vesting"
+    ],
+    [
+      1852,
+      "Meta & the Broader AI Talent Arms Race"
+    ],
+    [
+      2023,
+      "What This Means for AI Tooling Market"
+    ],
+    [
+      2212,
+      "“Ask Danny & Leon” Building Your AI Roadmap"
+    ],
+    [
+      2643,
+      "Deep Dive: Prompting, RAG, Caching & Pre-Fetching"
+    ],
+    [
+      2948,
+      "Core Dev Principles for Effective AI Use"
+    ],
+    [
+      3192,
+      "Sneak Peek: *Practical Developer’s Guide to AI"
+    ],
+    [
+      3241,
+      "Outro, Viewer Giveaway & Next Episode Teaser"
+    ]
+  ]
+}

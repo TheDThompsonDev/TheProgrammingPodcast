@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Join Danny Thompson and Leon Noel for conversations with the people building software. Meet past guests, watch highlights, and pitch an episode of The Programming Podcast.">
+  <meta name="theme-color" content="#f7f4e9">
+  <meta property="og:title" content="The Programming Podcast with Danny Thompson and Leon Noel">
+  <meta property="og:description" content="Meet the engineers, founders, and educators behind the code. Watch their conversations and join us as a guest.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Programming Podcast with Danny Thompson and Leon Noel">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/mark.svg">
+  <link rel="stylesheet" href="/src/style.css">
+  <title>The Programming Podcast with Danny Thompson &amp; Leon Noel</title>
+  <script type="module" src="/src/main.ts"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="#top"><img src="/mark.svg" alt="" width="55" height="42"><span>The Programming<br>Podcast</span></a>
+    <nav id="navigation" aria-label="Main navigation">
+      <a href="/guests/">Guests</a><a href="/episodes/">Episodes</a><a href="/sponsors/">Sponsors</a>
+    </nav>
+    <button class="pill dark" data-contact>Be a guest <i data-lucide="arrow-up-right"></i></button>
+    <button class="menu" aria-label="Toggle navigation" aria-controls="navigation" aria-expanded="false"><i data-lucide="menu"></i><i data-lucide="x"></i></button>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="headline">
+      <div class="intro">
+        <h1 id="headline">
+          <span class="first-line"><span>The</span><span class="wave" aria-hidden="true"></span></span>
+          <span class="title-line">Programming</span>
+          <span class="title-line blue-ink">Podcast<svg aria-hidden="true" viewBox="0 0 440 35" preserveAspectRatio="none"><path d="M3 28Q150-3 435 7Q259 7 45 32Q140 17 318 14" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></span>
+        </h1>
+        <p>From Gemini to React Native, <strong>Danny Thompson</strong> and <strong>Leon Noel</strong> talk to the people behind the tools you build with.</p>
+        <div class="actions">
+          <button class="pill primary latest"><i data-lucide="play"></i> Play latest episode</button>
+          <div class="listen">
+            <button class="pill stroke" aria-expanded="false" aria-controls="platforms"><i data-lucide="headphones"></i> Listen on <i data-lucide="chevron-down"></i></button>
+            <div id="platforms" hidden>
+              <a href="https://www.youtube.com/@TheProgrammingPodcast/videos" target="_blank" rel="noopener">YouTube <i data-lucide="arrow-up-right"></i></a>
+              <a href="https://open.spotify.com/show/6d59PZ138KeoKfq5hoVvyQ" target="_blank" rel="noopener">Spotify <i data-lucide="arrow-up-right"></i></a>
+              <a href="https://podcasts.apple.com/us/podcast/the-programming-podcast/id1778885184" target="_blank" rel="noopener">Apple Podcasts <i data-lucide="arrow-up-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="cover">
+        <div id="art"></div>
+        <button class="stamp" aria-label="Watch highlights" data-clip="0" data-episode="61">
+          <svg viewBox="0 0 132 132" aria-hidden="true">
+            <defs><path id="ring" d="M66 66m-46 0a46 46 0 1 1 92 0a46 46 0 1 1 -92 0"/></defs>
+            <text><textPath href="#ring" textLength="288">WATCH HIGHLIGHTS ✦ WATCH HIGHLIGHTS ✦ </textPath></text>
+          </svg>
+          <i data-lucide="play"></i>
+        </button>
+      </div>
+    </section>
+    <section id="companies" class="companies" aria-labelledby="company-heading">
+      <div class="wrap">
+        <span id="company-heading">Guests from</span>
+        <div class="company-logos">
+          <button data-episode="61" aria-label="Watch Logan Kilpatrick, Gemini team at Google DeepMind">
+            <img src="/marks/google-wordmark.svg" alt="Google">
+          </button>
+          <button data-episode="22" aria-label="Watch Andy Wong, Software Engineer at Meta">
+            <img src="/marks/meta.svg" alt="Meta">
+          </button>
+          <button data-episode="69" aria-label="Watch Adam Argyle, Staff Engineer at Shopify">
+            <img src="/marks/shopify-wordmark-light.svg" alt="Shopify">
+          </button>
+          <button data-episode="64" aria-label="Watch Monica Bajaj, VP of Engineering at Okta">
+            <img src="/marks/okta.svg" alt="Okta">
+          </button>
+          <button data-episode="85" aria-label="Watch James Ide, Co-founder and CTO of Expo">
+            <span class="expo-mark"><img src="/marks/expo.svg" alt="">Expo</span>
+          </button>
+          <button data-episode="50" aria-label="Watch Matt DeBergalis, CEO of Apollo GraphQL">
+            <img src="/marks/apollo.svg" alt="Apollo GraphQL">
+          </button>
+          <button data-episode="20" aria-label="Watch Robbie Wagner, Staff Engineer at HashiCorp">
+            <img src="/marks/hashicorp.svg" alt="HashiCorp">
+          </button>
+          <button data-episode="7" aria-label="Watch Quincy Larson, Founder of freeCodeCamp">
+            <img src="/freecodecamp.svg" alt="freeCodeCamp">
+          </button>
+        </div>
+      </div>
+    </section>
+    <section id="guests" class="block">
+      <div class="wrap">
+        <h2>The guest <em>lineup</em></h2>
+        <div class="guest-stage">
+          <svg class="backprint" viewBox="-15 0 740 535" preserveAspectRatio="none" aria-hidden="true"><use href="#blue-brush"/></svg>
+          <svg class="backprint" viewBox="-15 0 740 535" preserveAspectRatio="none" aria-hidden="true"><use href="#blue-brush"/></svg>
+          <div id="guest-list" class="gallery" aria-label="Guest interviews">
+            <button class="lineup-card guest-invite" data-contact>
+              <span class="polaroid">
+                <span class="guest-image">
+                  <svg class="print" viewBox="0 0 360 335" aria-hidden="true">
+                    <path fill="url(#dots)" d="M0 197L360 73V335H0Z"/>
+                    <path fill="var(--blue)" d="M0 301L93 220 15 188 122 177 71 65 161 146 181 12 206 137 295 47 251 149 355 117 271 193 360 230 256 241 309 331 203 260 153 335 128 254Z"/>
+                    <g transform="rotate(22 180 179)" stroke="#fffcf2" stroke-width="9" fill="currentColor">
+                      <rect x="130" y="60" width="100" height="153" rx="50"/>
+                      <path d="M92 153H119V164A61 61 0 0 0 241 164V153H268V164Q268 242 194 253V287H166V253Q92 242 92 164Z"/>
+                      <path d="M130 113H163M130 139H163M197 113H230M197 139H230" stroke-width="7"/>
+                    </g>
+                  </svg>
+                  <span class="play"><i data-lucide="arrow-up-right"></i></span>
+                </span>
+                <span class="caption"><strong>Be a guest</strong><span class="role">Join Danny &amp; Leon on the show</span></span>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="numbers wrap">
+      <a href="/sponsors/#ratings" title="See Spotify and Apple Podcasts US ratings"><i data-lucide="star"></i><span><b><span id="listener-score"></span><span>/5</span></b><span id="rating-count"></span> listener ratings</span></a>
+      <a href="https://www.youtube.com/@TheProgrammingPodcast/about" target="_blank" rel="noopener"><i data-lucide="circle-play"></i><span><b>240K+</b>YouTube views</span></a>
+      <a href="https://www.youtube.com/@TheProgrammingPodcast" target="_blank" rel="noopener"><i data-lucide="users"></i><span><b>17K+</b>YouTube subscribers</span></a>
+      <a href="/episodes/"><i data-lucide="mic"></i><span><b id="count">85</b>Episodes</span></a>
+    </div>
+    <section id="ratings" class="wrap audience home-audience" aria-label="Podcast audience and ratings"><!--audience--></section>
+    <aside class="voices" aria-label="Press and listener reviews">
+      <div class="wrap">
+        <a href="https://www.freecodecamp.org/news/playing-the-developer-job-search-game-to-win-in-2025-with-danny-thompson-and-leon-noel-podcast-188" target="_blank" rel="noopener">
+          <img src="/freecodecamp.svg" alt="freeCodeCamp" width="208" height="24" loading="lazy">
+          <blockquote>“Two legends in the self&#8209;taught developer community.”</blockquote>
+          <span>Quincy Larson’s interview with Danny &amp; Leon <i data-lucide="arrow-up-right"></i></span>
+        </a>
+        <a href="https://podcasts.apple.com/us/podcast/the-programming-podcast/id1778885184" target="_blank" rel="noopener">
+          <div class="stars" aria-label="Five stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+          <blockquote>“Motivating and full of wisdom for developers. It’s definitely worth a listen!”</blockquote>
+          <span>VamosUnited on Apple Podcasts <i data-lucide="arrow-up-right"></i></span>
+        </a>
+      </div>
+    </aside>
+    <section id="episodes" class="wrap block">
+      <div class="row">
+        <h2>Latest episodes</h2>
+        <a class="more" href="/episodes/">All episodes <i data-lucide="arrow-right"></i></a>
+      </div>
+      <div id="episode-list"></div>
+    </section>
+    <section id="clips" class="wrap block">
+      <div class="row"><h2>Show <em>highlights</em></h2></div>
+      <div id="clip-list" class="tiles"></div>
+    </section>
+    <section id="hosts" class="wrap block">
+      <div class="row"><h2>Behind the <em>mics</em></h2></div>
+      <div class="hosts">
+        <article>
+          <div class="portrait"><img src="/hosts.jpg" loading="lazy" alt="Danny Thompson"></div>
+          <div>
+            <h3><a target="_blank" rel="noopener" href="https://www.dthompsondev.com/">Danny Thompson <i data-lucide="arrow-up-right"></i></a></h3>
+            <p>Developer advocate, co-author of <em>The Developer’s Guide to AI</em>, and organizer of the Commit Your Code Conference. Danny helps developers find their first job and grow into leaders.</p>
+          </div>
+        </article>
+        <article>
+          <div class="portrait"><img src="/hosts.jpg" loading="lazy" alt="Leon Noel"></div>
+          <div>
+            <h3><a target="_blank" rel="noopener" href="https://leonnoel.com/">Leon Noel <i data-lucide="arrow-up-right"></i></a></h3>
+            <p>Founder of 100Devs and managing director of engineering at Resilient Coders. Leon teaches people how to build full-stack apps and turn that experience into a career in software.</p>
+          </div>
+        </article>
+      </div>
+      <h3 class="elsewhere">Danny &amp; Leon on other shows</h3>
+      <div class="appearances">
+        <a target="_blank" rel="noopener" href="https://www.freecodecamp.org/news/playing-the-developer-job-search-game-to-win-in-2025-with-danny-thompson-and-leon-noel-podcast-188">
+          <img src="/freecodecamp.webp" loading="lazy" alt="">
+          <div><strong>The freeCodeCamp Podcast</strong>Finding your first job in tech with Quincy Larson</div><i data-lucide="arrow-up-right"></i>
+        </a>
+        <a target="_blank" rel="noopener" href="https://whiskey.fm/the-transactional-trap-how-97-of-developers-are-using-ai-wrong-w-leon-noel-danny-thompson">
+          <img src="/whiskey.webp" loading="lazy" alt="">
+          <div><strong>Whiskey Web and Whatnot</strong>How developers use AI with Robbie Wagner and Adam Argyle</div><i data-lucide="arrow-up-right"></i>
+        </a>
+      </div>
+    </section>
+    <section class="invitation">
+      <div class="wrap">
+        <h2>What would you build <em>differently?</em></h2>
+        <p>Take us inside a decision you made. The tradeoffs you faced might be exactly what another developer is working through.</p>
+        <button class="pill light" data-contact>Be a guest <i data-lucide="arrow-up-right"></i></button>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><a class="brand" href="#top"><img width="46" height="36" src="/mark.svg" alt="">The Programming Podcast</a><a href="mailto:dannyandleonspodcast@gmail.com">dannyandleonspodcast@gmail.com</a></footer>
+  <dialog id="contact" aria-labelledby="contact-title">
+
+    <button class="close" aria-label="Close"><i data-lucide="x"></i></button>
+    <div class="invite-poster">
+      <div class="brand"><img src="/mark.svg" alt="" width="42">The Programming Podcast</div>
+      <h2 id="contact-title">Join us <em>on the mic.</em></h2>
+      <svg viewBox="0 0 720 535" aria-hidden="true"><use href="#show-art"/></svg>
+    </div>
+    <div class="letter">
+      <h3>We’re Danny and Leon.</h3>
+      <p>We’d love to hear about a decision you made that other developers could learn from. What surprised you? Would you do it the same way again?</p>
+      <p>Our guests have taken us inside Google DeepMind, Expo, and Okta. More than 17,000 people subscribe on YouTube, and we share each episode on Spotify and Apple Podcasts.</p>
+      <button class="sample" data-episode="61" data-clip="0">
+        <img src="/episodes/clip61.jpg" alt="" loading="lazy">
+        <span>Logan Kilpatrick on what makes AI useful<small>Watch a 1:16 excerpt</small></span><i data-lucide="circle-play"></i>
+      </button>
+      <p>Reply to your invitation or send us a topic you’d like to explore.</p>
+      <a class="pill primary" href="mailto:dannyandleonspodcast@gmail.com?subject=Joining%20The%20Programming%20Podcast&amp;body=Hi%20Danny%20and%20Leon%2C%0A%0A">Email Danny &amp; Leon <i data-lucide="arrow-up-right"></i></a>
+      <div class="copy"><span>dannyandleonspodcast@gmail.com</span><button aria-label="Copy email address"><i data-lucide="copy"></i></button></div>
+      <small role="status"></small>
+    </div>
+  </dialog>
+  <dialog id="player" aria-labelledby="video-title">
+    <div class="row"><span id="video-meta"></span><button class="close" aria-label="Close video" autofocus><i data-lucide="x"></i></button></div>
+    <div id="screen"></div>
+    <h2 id="video-title"></h2>
+    <div id="highlights" hidden>
+      <div class="row"><strong>Show highlights</strong><span id="clip-count"></span></div>
+      <div id="playlist"></div>
+    </div>
+    <a id="details" class="more">Episode page &amp; transcript <i data-lucide="arrow-right"></i></a>
+    <div id="chapters"></div>
+    <div id="other-visits"></div>
+    <div class="video-actions">
+      <a class="more" target="_blank" rel="noopener">Watch on YouTube <i data-lucide="arrow-up-right"></i></a>
+      <button class="more" id="share"><i data-lucide="link"></i><span aria-live="polite">Copy link</span></button>
+    </div>
+    <input id="share-url" aria-label="Share link" hidden readonly>
+  </dialog>
+</body>
+</html>

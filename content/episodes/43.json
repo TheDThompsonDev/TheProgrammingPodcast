@@ -1,0 +1,170 @@
+{
+  "title": "49,000 voted. This is the #1 Software Developer Role in 2025!",
+  "date": "2025-09-04",
+  "seconds": 3328,
+  "audio": "https://anchor.fm/s/fd45682c/podcast/play/107834722/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-8-4%2F406896948-44100-2-921f1ea0a3e1e.mp3",
+  "apple": "https://podcasts.apple.com/us/podcast/49-000-voted-this-is-the-1-software-developer-role-in-2025/id1778885184?i=1000725041145",
+  "spotify": "https://open.spotify.com/episode/353TylSsxwHOVglbs8E3jd",
+  "notesSource": "rss",
+  "notes": [
+    "49,000 developers just crowned Full-Stack the #1 software developer role of 2025. We dig into the Stack Overflow Developer Survey (2025) and turn the data into an actionable career roadmap: what to learn, what to ignore, and how AI actually fits into your workflow.",
+    "NEW SITE https://www.programmingpodcast.com/",
+    "Stay in Touch:",
+    "📧 Have ideas or questions for the show? Or are you a business that wants to talk business?",
+    "Email us at dannyandleonspodcast@gmail.com!",
+    "💡 Sponsor: Level Up Financial Planning",
+    "Changing careers or increasing your income? Get financial clarity with Level Up Financial Planning—helping early and mid-career tech professionals secure their financial future. Visit LevelUpFinancialPlanning.com for a free consultation!",
+    "https://www.levelupfinancialplanning.com/",
+    "Danny Thompson",
+    "https://x.com/DThompsonDev",
+    "https://www.linkedin.com/in/DThompsonDev",
+    "www.DThompsonDev.com",
+    "Leon Noel",
+    "https://x.com/leonnoel",
+    "https://www.linkedin.com/in/leonnoel/",
+    "https://100devs.org/",
+    "📧 Have ideas or questions for the show? Or are you a business that wants to talk business?",
+    "Email us at dannyandleonspodcast@gmail.com!",
+    "We break down:",
+    "- Why Full-Stack leads (and what skills to stack to stay hireable)",
+    "- The SQL vs NoSQL reality (Postgres on top) and how to pivot if you’re Mongo-first",
+    "- Languages & frameworks that matter in 2025 (JS/TS, React/Next, .NET/Spring)",
+    "- Tools to master: Docker (near-universal) + AWS (still the gap)",
+    "- IDE reality: VS Code dominance, Cursor surge, where JetBrains fits",
+    "- LLMs in practice: GPT usage, Claude’s rise, and smart model-routing",
+    "- Agents, “vibe coding,” and where AI saves real time (tests, data, docs)",
+    "- Pay & jobs snapshot + a blunt Q&A: CSS fundamentals vs Tailwind",
+    "Chapters",
+    "00:00 Cold open — the #1 role reveal",
+    "00:36 Why this survey still matters (and its biases)",
+    "01:55 Intros + Commit Your Code plug",
+    "03:14 Who answered: 49k respondents, pros, age, country",
+    "07:03 How devs learn in 2025: docs, AI tools, videos, bootcamps",
+    "11:07 The reveal: Full-Stack is #1",
+    "12:42 What that means for careers (front-end-only is shrinking)",
+    "14:28 Languages: JS/TS, Python, C#/Java — what to prioritize",
+    "17:29 Sponsor — Level Up Financial Planning (levelupfinancialplanning.com)",
+    "18:34 Databases: SQL dominance (Postgres first) + Mongo in context",
+    "20:27 Cloud & dev tools: Docker as default, the AWS gap",
+    "21:41 Web frameworks: React/Next, jQuery still huge, .NET & Spring",
+    "23:11 IDEs: VS Code, Cursor surge, JetBrains, Vim/Neovim",
+    "24:42 LLMs in practice: GPT vs Claude + model routing",
+    "29:00 Team tools: GitHub/Jira/Miro + new Git alternatives",
+    "30:24 OS choices: Windows vs macOS, WSL split",
+    "31:16 Admired vs used: Rust/Elixir, Supabase, reality check",
+    "37:02 AI adoption & where it helps most (search, tests, data, docs)",
+    "41:41 Accuracy, complex tasks, and human-in-the-loop",
+    "44:20 Dealing with “almost right” outputs (mindset shift)",
+    "46:40 Agents & “vibe coding” + the Goose demo story",
+    "50:32 Jobs, remote, US pay snapshot",
+    "51:34 Q&A: CSS fundamentals → then Tailwind",
+    "55:12 Outro"
+  ],
+  "links": [
+    "https://www.programmingpodcast.com/",
+    "https://www.levelupfinancialplanning.com/",
+    "https://x.com/DThompsonDev",
+    "https://www.linkedin.com/in/DThompsonDev",
+    "https://x.com/leonnoel",
+    "https://www.linkedin.com/in/leonnoel/",
+    "https://100devs.org/"
+  ],
+  "chapters": [
+    [
+      0,
+      "Cold open — the #1 role reveal"
+    ],
+    [
+      36,
+      "Why this survey still matters (and its biases)"
+    ],
+    [
+      115,
+      "Intros + Commit Your Code plug"
+    ],
+    [
+      194,
+      "Who answered: 49k respondents, pros, age, country"
+    ],
+    [
+      423,
+      "How devs learn in 2025: docs, AI tools, videos, bootcamps"
+    ],
+    [
+      667,
+      "The reveal: Full-Stack is #1"
+    ],
+    [
+      762,
+      "What that means for careers (front-end-only is shrinking)"
+    ],
+    [
+      868,
+      "Languages: JS/TS, Python, C#/Java — what to prioritize"
+    ],
+    [
+      1049,
+      "Sponsor — Level Up Financial Planning (levelupfinancialplanning.com)"
+    ],
+    [
+      1114,
+      "Databases: SQL dominance (Postgres first) + Mongo in context"
+    ],
+    [
+      1227,
+      "Cloud & dev tools: Docker as default, the AWS gap"
+    ],
+    [
+      1301,
+      "Web frameworks: React/Next, jQuery still huge, .NET & Spring"
+    ],
+    [
+      1391,
+      "IDEs: VS Code, Cursor surge, JetBrains, Vim/Neovim"
+    ],
+    [
+      1482,
+      "LLMs in practice: GPT vs Claude + model routing"
+    ],
+    [
+      1740,
+      "Team tools: GitHub/Jira/Miro + new Git alternatives"
+    ],
+    [
+      1824,
+      "OS choices: Windows vs macOS, WSL split"
+    ],
+    [
+      1876,
+      "Admired vs used: Rust/Elixir, Supabase, reality check"
+    ],
+    [
+      2222,
+      "AI adoption & where it helps most (search, tests, data, docs)"
+    ],
+    [
+      2501,
+      "Accuracy, complex tasks, and human-in-the-loop"
+    ],
+    [
+      2660,
+      "Dealing with “almost right” outputs (mindset shift)"
+    ],
+    [
+      2800,
+      "Agents & “vibe coding” + the Goose demo story"
+    ],
+    [
+      3032,
+      "Jobs, remote, US pay snapshot"
+    ],
+    [
+      3094,
+      "Q&A: CSS fundamentals → then Tailwind"
+    ],
+    [
+      3312,
+      "Outro"
+    ]
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Why Is Everyone Getting Hacked Right Now?!",
+  "date": "2026-11-06",
+  "seconds": 1661,
+  "audio": "https://traffic.megaphone.fm/APO6637796760.mp3",
+  "apple": "https://podcasts.apple.com/us/podcast/why-is-everyone-getting-hacked-right-now/id1778885184?i=1000800305301",
+  "spotify": "https://open.spotify.com/episode/07sTRRLt5mhLd4BIfFRw4D",
+  "notesSource": "youtube",
+  "notes": [
+    "We break down the current hacking landscape to explain why individual users and PHP developers are facing increased risks. This episode of the programming podcast analyzes the mechanics behind these attacks and the specific steps you need to take to harden your systems against unauthorized access.",
+    "Undersold!",
+    "https://www.undersold.ai",
+    "🔗 Resources & Links Mentioned",
+    "The Developer's Guide to AI: Grab the newly released book by Danny Thompson from here! http://developersguide.ai/",
+    "Stay in Touch:",
+    "📧 Have ideas or questions for the show? Or are you a business that wants to talk business?",
+    "Email us at dannyandleonspodcast@gmail.com!",
+    "Danny Thompson",
+    "https://x.com/DThompsonDev",
+    "https://www.linkedin.com/in/DThompsonDev",
+    "www.DThompsonDev.com",
+    "Leon Noel",
+    "https://x.com/leonnoel",
+    "https://www.linkedin.com/in/leonnoel/",
+    "https://100devs.org/",
+    "📧 Have ideas or questions for the show? Or are you a business that wants to talk business?",
+    "Email us at dannyandleonspodcast@gmail.com!",
+    "Our discussion focuses on practical security measures for those maintaining web applications. We examine how to identify vulnerabilities and implement necessary defensive strategies to keep your data safe. Understanding these patterns is essential for any developer looking to maintain a secure environment in an era of frequent data breaches.",
+    "Subscribe for weekly software breakdowns, and let us know in the comments what security topics you want us to cover next."
+  ],
+  "links": [
+    "https://www.undersold.ai",
+    "http://developersguide.ai/",
+    "https://x.com/DThompsonDev",
+    "https://www.linkedin.com/in/DThompsonDev",
+    "https://x.com/leonnoel",
+    "https://www.linkedin.com/in/leonnoel/",
+    "https://100devs.org/"
+  ],
+  "chapters": []
+}

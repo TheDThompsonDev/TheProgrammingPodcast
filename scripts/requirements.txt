@@ -1,0 +1,4 @@
+youtube-transcript-api==1.2.6
+onnx-asr==0.13.0
+onnxruntime==1.23.2
+numpy>=2,<3
