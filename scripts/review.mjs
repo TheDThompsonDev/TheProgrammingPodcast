@@ -24,7 +24,7 @@ if (drafts.length) {
       if (!card.initials) {
         const bytes = readFileSync(output + '.jpg')
         const mime = bytes[0] === 137 ? 'png' : bytes[0] === 82 ? 'webp' : 'jpeg'
-        print = print.replace('/guests/' + card.photo + '.jpg', 'data:image/' + mime + ';base64,' + bytes.toString('base64'))
+        print = print.replace('/guests/' + card.photo + '.' + (card.format || 'jpg'), 'data:image/' + mime + ';base64,' + bytes.toString('base64'))
       }
       await page.evaluate(async markup => {
         const gallery = document.getElementById('guest-list')

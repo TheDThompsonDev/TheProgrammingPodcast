@@ -1,4 +1,5 @@
 """Offline release rehearsal. Network responses are fixtures; builds and browser checks are real."""
+import io
 import json
 import os
 from pathlib import Path
@@ -131,9 +132,15 @@ def rehearsal():
     else:
         raise AssertionError('Stale approval was accepted')
     avery.write_bytes(original)
-    for action, path in [('dismiss', morgan), ('approve', avery)]:
-        subprocess.run([sys.executable, 'scripts/publish.py', action], check=True,
-                       env={**os.environ, 'REVIEW_CODE': publish.code(path)})
+    decisions = {publish.code(morgan): 'dismiss', token: 'approve'}
+    def lookup(request, timeout):
+        assert request.get_header('Authorization') == 'Bearer mock-reader'
+        version = json.loads(request.data)['read']
+        return io.BytesIO(json.dumps({'code': version, 'action': decisions[version]}).encode())
+    with patch.dict(os.environ, {'GUEST_REVIEW_READER': 'mock-reader'}), patch.object(publish, 'urlopen', lookup):
+        assert publish.check_inbox() == 2
+        assert publish.check_inbox() == 0
+    publish.report()
     before = publish.GUESTS.read_bytes()
     sync.main()
     publish.prepare()

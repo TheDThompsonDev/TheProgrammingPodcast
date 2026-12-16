@@ -77,3 +77,20 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m "Update podcast episodes, highlights and guest lineup"
           git push origin HEAD:main
+
+      # Process email decisions separately so an inbox outage cannot hold back a release.
+      - name: Read confirmed guest decisions
+        if: env.ACTION == 'sync'
+        id: inbox
+        env:
+          GUEST_REVIEW_READER: ${{ secrets.GUEST_REVIEW_READER }}
+        run: python scripts/publish.py inbox
+      - name: Verify and publish email decisions
+        if: steps.inbox.outputs.applied && steps.inbox.outputs.applied != '0'
+        run: |
+          npm run verify:release
+          git add content/guests.json public/guests .github/guest-review
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Apply confirmed guest card decisions"
+          git push origin HEAD:main

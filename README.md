@@ -20,6 +20,14 @@ Run `npm run sync` with Node 22.12+, Python 3.12, curl and FFmpeg on the path. N
 
 The [GitHub Actions workflow](https://github.com/TheDThompsonDev/TheProgrammingPodcast/actions/workflows/episodes.yml) checks the feed every three hours at minute 17 UTC. Use **Run workflow → sync** on `main` for an immediate check. Episodes, platform links, thumbnails, transcripts, ratings, guest appearances and highlights are checked before a normal fast-forward push. Vercel builds from `main`. If a platform is late, the next run retries. A conflicting push or ambiguous YouTube match fails visibly in Actions. A scheduled check with no changes makes no commit.
 
+### Email review
+
+A local Codex schedule checks the committed queue using connected Gmail on the reviewer's Windows computer. Each new card version gets a preview and two signed links. On the podcast site, confirm the choice to record it. Simply opening a link never records a decision. An already confirmed choice cannot be reversed from the email. Links expire after 14 days. Keep them private because anyone with the link can confirm the action. Test previews use a separate storage namespace and cannot alter the roster.
+
+The local sender reads the remote `main` branch without modifying the working tree. Its signing key is protected with Windows DPAPI in the reviewer's local application data. That secret also lives in Vercel production as `GUEST_REVIEW_KEY`. The decision endpoint stores one immutable object per draft version in a private Vercel Blob store. Only the derived reader credential (`GUEST_REVIEW_READER`) goes into GitHub Actions. Keep addresses, signing material, tokens and generated emails out of the repository and logs. A machine or Windows account change requires reprovisioning the local key and schedule. The notification step waits for this computer and Codex to be awake.
+
+Every three hours and on manual sync, the publishing job reads decisions for the exact pending card versions after the episode push. Each decision is rechecked before the build. An inbox outage or stale link cannot publish an old version. Review the Actions log if an approved card doesn't appear after the next successful sync. The manual review process below remains available as a fallback.
+
 ### Guest approval
 
 1. New releases publish independently of new guest cards. The importer looks for introductions in titles, notes, guest lists and the first six minutes of transcripts. Exact roster names or aliases with participation cues add return appearances automatically. A repeated pending name updates one draft. The episode text remains public throughout.

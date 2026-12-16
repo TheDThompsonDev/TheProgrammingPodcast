@@ -2,10 +2,12 @@
 import argparse
 import hashlib
 import html
+import json
 import os
 import re
 import shutil
 import unicodedata
+from urllib.request import Request, urlopen
 
 from discover import discover, highlight, key, research
 from sync import ROOT, CONTENT, read, save
@@ -127,6 +129,28 @@ def decide(action, token):
         file.unlink(missing_ok=True)
 
 
+def check_inbox():
+    """Only look up exact versions checked out from main. Never accept an arbitrary path or guest."""
+    applied = 0
+    pending = sorted(QUEUE.glob('*.json'))
+    if not pending:
+        return 0
+    reader = os.environ['GUEST_REVIEW_READER'].strip()
+    for path in pending:
+        version = code(path)
+        request = Request('https://theprogrammingpodcast.vercel.app/api/guest-review',
+                          data=json.dumps({'read': version}).encode(),
+                          headers={'Content-Type': 'application/json', 'Authorization': 'Bearer ' + reader})
+        with urlopen(request, timeout=20) as response:
+            result = json.loads(response.read(2048))
+        if result.get('code') != version or result.get('action') not in (None, 'approve', 'dismiss'):
+            raise ValueError('Unexpected guest review result')
+        if result['action']:
+            decide(result['action'], version)
+            applied += 1
+    return applied
+
+
 def report():
     rows = ['# Guest cards awaiting review', '',
             'These drafts are public in this repository but excluded from the site. '
@@ -164,10 +188,18 @@ def report():
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
-    parser.add_argument('action', choices=('sync', 'approve', 'dismiss'), nargs='?', default='sync')
+    parser.add_argument('action', choices=('sync', 'approve', 'dismiss', 'inbox'), nargs='?', default='sync')
     args = parser.parse_args()
     if args.action == 'sync':
         prepare()
+    elif args.action == 'inbox':
+        count = check_inbox()
+        print(count, 'email decisions applied')
+        if os.environ.get('GITHUB_OUTPUT'):
+            with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf8') as output:
+                print(f'applied={count}', file=output)
+        if not count:
+            raise SystemExit(0)
     else:
         decide(args.action, os.environ.get('REVIEW_CODE', ''))
     report()
