@@ -54,7 +54,7 @@ function card(e) {
 function guestDirectory(guests, home, art) {
   const cards = guests.map((guest,index) => `
     <a class="lineup-card guest" id="guest-${guest.photo}" href="${url(guest.episode)}"
-      data-alias="${esc(guest.alias || '')}" aria-label="${esc(guest.name)}, ${esc(guest.role)}. Open episode ${guest.episode}">
+      data-alias="${esc(guest.alias || '')}" aria-description="Open episode ${guest.episode}">
       ${guestPrint(guest,index)}
     </a>`).join('')
   // Reuse the homepage stage and invitation, including its brush and dot patterns.
@@ -111,7 +111,16 @@ function detail(e, list) {
   const youtube = 'https://www.youtube.com/watch?v=' + e.id
   const transcript = readTranscript(e)
   const audio = transcript?.source === 'audio'
-  const jump = (time, text, type, id='') => `<a ${id ? 'id="'+id+'" ' : ''}href="${type === 'audio' ? esc(e.audio)+'#t='+time : youtube+'&amp;t='+Math.floor(time)+'s'}" data-${type}="${time}"><time>${clock(time)}</time><span>${esc(text)}</span></a>`
+  const jump = (time, text, type, id) => {
+    const href = type === 'audio' ? esc(e.audio)+'#t='+time : youtube+'&amp;t='+Math.floor(time)+'s'
+    const link = `href="${href}" data-${type}="${time}"`
+    const timestamp = `<time>${clock(time)}</time>`
+    if (!id) return `<a ${link}>${timestamp}<span>${esc(text)}</span></a>`
+    return `<div class="passage" id="${id}">
+      <a ${link} aria-label="${clock(time)}, play ${type} from here">${timestamp}</a>
+      <p>${esc(text)}</p>
+    </div>`
+  }
   const platform = `<div class="listen-links">${external(e.spotify,'Spotify')}${external(e.apple,'Apple Podcasts')}${external(youtube,'YouTube')}</div>`
   const related = list.filter(x => x.number !== e.number && x.people.some(p => e.people.includes(p)))
   const index = list.indexOf(e)
@@ -130,6 +139,8 @@ function detail(e, list) {
         </div>
         <div class="media">
           <div id="watch" data-id="${e.id}"><a href="${youtube}" data-video="0" aria-label="Watch episode ${e.number}"><img src="/episodes/${e.number}.jpg" alt=""><span>${icon('play')}</span></a></div>
+          <button class="more" id="return-to-source" hidden></button>
+          <span role="status" id="playback-status"></span>
           ${platform}
           <audio controls preload="none" src="${esc(e.audio)}" aria-label="Listen to episode ${e.number}"></audio>
         </div>
@@ -153,14 +164,22 @@ function detail(e, list) {
     ${transcript ? `<section id="transcript"><div class="wrap">
       <h2>Full <em>transcript</em></h2>
       <p>${transcript.generated ? 'Automatically transcribed. Names and technical terms may contain errors. ' : ''}Select a timestamp to play the ${audio?'audio. Ad breaks may shift the timing.':'video.'}</p>
+      <details class="correction">
+        <summary>Report a transcript error</summary>
+        <label>Timestamp <select id="correction-time">
+          ${transcript.segments.map(([t])=>`<option value="passage-${Math.floor(t)}">${clock(t)}</option>`).join('')}
+        </select></label>
+        <a id="correction-email" href="mailto:${email}?subject=Transcript%20correction%20for%20episode%20${e.number}">Email Danny and Leon</a>
+      </details>
       <div class="transcript-tools">
         <label class="find">${icon('search')}<input id="find" type="search" aria-label="Search this transcript" placeholder="Search this transcript"></label>
         <a class="more" href="#main">Back to episode ↑</a>
         <span aria-live="polite" id="hits"></span>
       </div>
+      <a class="skip-passages" href="#more-episodes">Skip transcript and go to more episodes</a>
       <div class="passages">${transcript.segments.map(([t,text])=>jump(t,text,audio?'audio':'video','passage-'+Math.floor(t))).join('')}</div>
     </div></section>` : ''}
-    <section class="wrap recommendations"><h2>More <em>episodes</em></h2><div class="more-cards">${neighbors.map(card).join('')}</div></section>
+    <section class="wrap recommendations" id="more-episodes" tabindex="-1"><h2>More <em>episodes</em></h2><div class="more-cards">${neighbors.map(card).join('')}</div></section>
   </main>`
 }
 

@@ -8,11 +8,16 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "share": "node scripts/share.mjs",
-    "sync": "python scripts/refresh.py && npm run build && npm run check",
-    "check": "node scripts/check.mjs"
+    "sync": "python scripts/refresh.py && python scripts/publish.py && npm run verify:release",
+    "verify:release": "npm run build && npm run check && node --experimental-strip-types scripts/review.mjs",
+    "test:publishing": "python scripts/test_publish.py",
+    "check": "node scripts/check.mjs",
+    "check:a11y": "node scripts/accessibility.mjs"
   },
   "devDependencies": {
+    "axe-core": "^4.14.1",
     "playwright": "^1.66.0",
+    "simple-icons": "^16.41.0",
     "typescript": "^5.9.3",
     "vite": "^7.3.8"
   },

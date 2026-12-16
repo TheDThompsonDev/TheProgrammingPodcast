@@ -1,3 +1,4 @@
+import { approvedCompanies } from './scripts/companies.mjs'
 import { createHash } from 'node:crypto'
 import { readFileSync, existsSync, mkdirSync, writeFileSync } from 'node:fs'
 import { dirname } from 'node:path'
@@ -40,6 +41,7 @@ export default defineConfig({
       if (ctx.path !== '/index.html') return html
       return html.replaceAll('content="/share.jpg"', 'content="' + shareImage + '"')
         .replace('<!--audience-->', audienceBreakdown)
+        .replace('<!--approved-companies-->', () => approvedCompanies(guests, html))
         .replace('id="listener-score"></span>', 'id="listener-score">' + listenerScore + '</span>')
         .replace('id="rating-count"></span>', 'id="rating-count">' + totalRatings.toLocaleString('en-US') + '</span>')
         .replace('</head>', '<link rel="canonical" href="' + site + '/">\n</head>')

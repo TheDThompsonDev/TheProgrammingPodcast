@@ -57,8 +57,10 @@
         <div id="art"></div>
         <button class="stamp" aria-label="Watch highlights" data-clip="0" data-episode="61">
           <svg viewBox="0 0 132 132" aria-hidden="true">
-            <defs><path id="ring" d="M66 66m-46 0a46 46 0 1 1 92 0a46 46 0 1 1 -92 0"/></defs>
-            <text><textPath href="#ring" textLength="288">WATCH HIGHLIGHTS ✦ WATCH HIGHLIGHTS ✦ </textPath></text>
+            <defs><path id="ring" d="M66 66m-46 0a46 46 0 1 1 92 0a46 46 0 1 1 -92 0"/>
+              <text id="stamp-text"><textPath href="#ring" textLength="288">WATCH HIGHLIGHTS ✦ WATCH HIGHLIGHTS ✦ </textPath></text>
+            </defs>
+            <use href="#stamp-text"/>
           </svg>
           <i data-lucide="play"></i>
         </button>
@@ -69,29 +71,30 @@
         <span id="company-heading">Guests from</span>
         <div class="company-logos">
           <button data-episode="61" aria-label="Watch Logan Kilpatrick, Gemini team at Google DeepMind">
-            <img src="/marks/google-wordmark.svg" alt="Google">
+            <img src="/marks/google-wordmark.svg" alt="Google"><span class="company-name">Google</span>
           </button>
           <button data-episode="22" aria-label="Watch Andy Wong, Software Engineer at Meta">
-            <img src="/marks/meta.svg" alt="Meta">
+            <img src="/marks/meta.svg" alt="Meta"><span class="company-name">Meta</span>
           </button>
           <button data-episode="69" aria-label="Watch Adam Argyle, Staff Engineer at Shopify">
-            <img src="/marks/shopify-wordmark-light.svg" alt="Shopify">
+            <img src="/marks/shopify-wordmark-light.svg" alt="Shopify"><span class="company-name">Shopify</span>
           </button>
           <button data-episode="64" aria-label="Watch Monica Bajaj, VP of Engineering at Okta">
-            <img src="/marks/okta.svg" alt="Okta">
+            <img src="/marks/okta.svg" alt="Okta"><span class="company-name">Okta</span>
           </button>
           <button data-episode="85" aria-label="Watch James Ide, Co-founder and CTO of Expo">
             <span class="expo-mark"><img src="/marks/expo.svg" alt="">Expo</span>
           </button>
           <button data-episode="50" aria-label="Watch Matt DeBergalis, CEO of Apollo GraphQL">
-            <img src="/marks/apollo.svg" alt="Apollo GraphQL">
+            <img src="/marks/apollo.svg" alt="Apollo GraphQL"><span class="company-name">Apollo GraphQL</span>
           </button>
           <button data-episode="20" aria-label="Watch Robbie Wagner, Staff Engineer at HashiCorp">
-            <img src="/marks/hashicorp.svg" alt="HashiCorp">
+            <img src="/marks/hashicorp.svg" alt="HashiCorp"><span class="company-name">HashiCorp</span>
           </button>
           <button data-episode="7" aria-label="Watch Quincy Larson, Founder of freeCodeCamp">
-            <img src="/freecodecamp.svg" alt="freeCodeCamp">
+            <img src="/freecodecamp.svg" alt="freeCodeCamp"><span class="company-name">freeCodeCamp</span>
           </button>
+          <!--approved-companies-->
         </div>
       </div>
     </section>
@@ -101,7 +104,7 @@
         <div class="guest-stage">
           <svg class="backprint" viewBox="-15 0 740 535" preserveAspectRatio="none" aria-hidden="true"><use href="#blue-brush"/></svg>
           <svg class="backprint" viewBox="-15 0 740 535" preserveAspectRatio="none" aria-hidden="true"><use href="#blue-brush"/></svg>
-          <div id="guest-list" class="gallery" aria-label="Guest interviews">
+          <div id="guest-list" class="gallery" role="group" aria-label="Guest interviews">
             <button class="lineup-card guest-invite" data-contact>
               <span class="polaroid">
                 <span class="guest-image">
@@ -210,7 +213,7 @@
         <img src="/episodes/clip61.jpg" alt="" loading="lazy">
         <span>Logan Kilpatrick on what makes AI useful<small>Watch a 1:16 excerpt</small></span><i data-lucide="circle-play"></i>
       </button>
-      <p>Reply to your invitation or send us a topic you’d like to explore.</p>
+      <p>Reply privately to suggest a topic, ask for an agenda or request accommodations.</p>
       <a class="pill primary" href="mailto:dannyandleonspodcast@gmail.com?subject=Joining%20The%20Programming%20Podcast&amp;body=Hi%20Danny%20and%20Leon%2C%0A%0A">Email Danny &amp; Leon <i data-lucide="arrow-up-right"></i></a>
       <div class="copy"><span>dannyandleonspodcast@gmail.com</span><button aria-label="Copy email address"><i data-lucide="copy"></i></button></div>
       <small role="status"></small>

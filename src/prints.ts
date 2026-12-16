@@ -35,16 +35,23 @@ const accents = [
   '<g fill="none" stroke="currentColor" stroke-width="6"><path d="M268 41Q337 37 327 112T259 120Q221 63 281 58T307 124Q267 150 257 108T299 82Q323 101 289 117T282 89L294 100M31 165l46-22M42 120l30 4M66 88l16 18"/></g>',
 ]
 
-export function guestPrint({ photo, name, role, credit, episode }: typeof import('./data').guests[number], index: number) {
+const escapeText = (value: string) => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
+const inks = ['#ff925d','#b4caff','#99dfcf','#f6b9d6','#ffc25d','#e1ef72']
+
+export function guestPrint({ photo, name, role, credit, episode, initials, format }: typeof import('./data').guests[number], index: number) {
+  if (!/^[a-z0-9-]+$/.test(photo)) throw Error('Invalid guest portrait ID')
+  const letters = initials ? name.split(' ').map(part => part[0]).join('').slice(0, 2) : ''
   return `<span class="polaroid">
-      <span class="guest-image">${coverArt(photo, index)}<span class="serial">EP. ${episode}</span><span class="play"><i data-lucide="play"></i></span></span>
-      <span class="caption"><strong>${name}</strong><span class="role">${role}</span><span class="credit">${credit}</span></span>
+      <span class="guest-image">${coverArt(photo, index, letters, format)}<span class="serial">EP. ${episode}</span><span class="play"><i data-lucide="play"></i></span></span>
+      <span class="caption"><strong>${escapeText(name)}</strong><span class="role">${escapeText(role)}</span><span class="credit">${escapeText(credit)}</span></span>
     </span>`
 }
 
-function coverArt(photo: string, index: number) {
-  const [color, mask] = prints[photo] ?? ['#b2caff', 'M0 0H360V360H0Z']
-  const src = '/guests/' + photo + '.' + (extensions[photo] ?? 'jpg')
+function coverArt(photo: string, index: number, letters: string, format?: string) {
+  const [color, mask] = prints[photo] ?? [inks[index % inks.length], 'M32 360V179a148 148 0 0 1 296 0V360Z']
+  const extension = format ?? extensions[photo] ?? 'jpg'
+  if (!['jpg', 'png', 'webp'].includes(extension)) throw Error('Invalid portrait format')
+  const src = '/guests/' + photo + '.' + extension
   const position = photo === 'pariss' ? 'translate(-17 17)' : photo === 'yoon' ? 'translate(5 12)' : ''
   return `<svg class="print" viewBox="0 0 360 335" aria-hidden="true" style="background:${color}">
     <defs>
@@ -58,7 +65,9 @@ function coverArt(photo: string, index: number) {
     <g class="cut" transform="${position}">
       <path fill="#fffdf5" stroke="#fffdf5" stroke-width="10" stroke-linejoin="round" d="${mask}"/>
       <g clip-path="url(#mask-${photo})">
-        <image href="${src}" width="360" height="360" preserveAspectRatio="xMidYMid slice"/>
+        ${letters
+          ? `<text x="180" y="242" text-anchor="middle" font-size="130" font-family="Anton">${escapeText(letters)}</text>`
+          : `<image href="${src}" width="360" height="360" preserveAspectRatio="xMidYMid slice"/>`}
         <rect width="360" height="360" fill="url(#dots-${photo})" opacity=".23"/>
       </g>
     </g>

@@ -5,6 +5,28 @@ import { readFileSync, existsSync } from 'node:fs'
 const read = path => readFileSync(path, 'utf8')
 const json = path => JSON.parse(read(path))
 const catalog = json('content/catalog.json')
+const guests = json('content/guests.json')
+const features = json('content/highlights.json')
+const guestKeys = new Set()
+const guestNames = new Set()
+const episodes = new Set(catalog.map(e=>e.number))
+for (const guest of guests) {
+  const key = guest.name.trim().toLowerCase()
+  assert(!guestKeys.has(guest.photo) && !guestNames.has(key), 'Duplicate guest ' + key)
+  guestKeys.add(guest.photo)
+  guestNames.add(key)
+  const visits = [guest.episode, ...(guest.also || [])]
+  assert(visits.every(n => episodes.has(n)) && new Set(visits).size === visits.length, 'Invalid guest appearances ' + key)
+  for (const n of visits) assert(read(`dist/episodes/${n}/index.html`).includes('href="/guests/#guest-' + guest.photo + '"'))
+  if (!guest.initials) assert((guest.format ? [guest.format] : ['jpg','webp','png']).some(ext => existsSync('dist/guests/' + guest.photo + '.' + ext)), 'Missing portrait ' + key)
+}
+for (const e of catalog.filter(e=>e.number > 85)) {
+  const clip = features[e.number]
+  assert(clip?.chapters?.every(pair => pair.length === 2 && /^\d+:\d{2}$/.test(pair[0]) && pair[1]), 'Invalid chapter shortcuts')
+  assert(clip && clip.title && clip.start >= 0 && clip.start < clip.end &&
+    clip.end <= json('content/episodes/' + e.number + '.json').seconds, 'Invalid highlight for episode ' + e.number)
+}
+assert(!existsSync('dist/.github/guest-review'), 'Draft queue must stay outside public assets')
 const archive = read('dist/episodes/index.html')
 const { spotify, apple, asOf } = json('content/ratings.json')
 const total = spotify.count + apple.count
@@ -55,7 +77,7 @@ for (const path of paths) {
   if (path === '/guests/') {
     const people = schema.mainEntity.itemListElement
     const cards = [...html.matchAll(/class="lineup-card guest" id="([^"]+)" href="([^"]+)"/g)]
-    assert(cards.length && cards.length === people.length, 'Guest directory size')
+    assert(cards.length === guests.length && cards.length === people.length, 'Guest directory size')
     for (const [i,[,id,href]] of cards.entries()) {
       assert.equal(people[i].item.url, schema.url + '#' + id)
       assert(paths.includes(href) && href.startsWith('/episodes/'), 'Missing interview for ' + id)
@@ -99,6 +121,8 @@ for (const path of paths) {
   assert(Math.abs(t.end-e.seconds) <= Math.max(60,e.seconds*.05),path+' transcript duration')
   assert(t.segments.length && html.includes('id="transcript"'), path + ' transcript')
   assert.equal(html.match(/<time>/g)?.length,t.segments.length + e.chapters.length,path+' rendered timestamps')
+  assert.equal(html.match(/class="passage" id="passage-\d+"/g)?.length,t.segments.length,path+' transcript paragraphs')
+  assert(html.includes('href="#more-episodes"') && html.includes('id="correction-email"'))
   let last = 0, count = 0
   for (const [time, text] of t.segments) {
     assert(time >= last && time - last <= 90 && time <= t.end && text.trim(),path+' transcript gap near '+last)

@@ -1,0 +1,174 @@
+[
+  {
+    "name": "James Ide",
+    "role": "Co-founder & CTO, Expo",
+    "credit": "Previously at Facebook & Google",
+    "photo": "ide",
+    "episode": 85
+  },
+  {
+    "name": "Logan Kilpatrick",
+    "role": "Product Lead at Google DeepMind",
+    "credit": "Google AI Studio & Gemini API",
+    "photo": "logan",
+    "episode": 61
+  },
+  {
+    "name": "Monica Bajaj",
+    "role": "SVP of Engineering at Okta",
+    "credit": "Leads global engineering for Auth0",
+    "photo": "monica",
+    "episode": 64
+  },
+  {
+    "name": "Matt DeBergalis",
+    "role": "Co-founder & CEO, Apollo GraphQL",
+    "credit": "Co-founded Meteor.js",
+    "photo": "matt",
+    "episode": 50
+  },
+  {
+    "name": "Pariss Chandler",
+    "role": "Founder & CEO, Black Tech Pipeline",
+    "credit": "Creator of #BlackTechTwitter",
+    "photo": "pariss",
+    "episode": 26
+  },
+  {
+    "name": "Quincy Larson",
+    "role": "Founder of freeCodeCamp",
+    "credit": "Host of the freeCodeCamp Podcast",
+    "photo": "quincy",
+    "episode": 7
+  },
+  {
+    "name": "Jeremy Castile",
+    "role": "VP of Developer Research",
+    "credit": "GitKraken",
+    "photo": "castile",
+    "episode": 73
+  },
+  {
+    "name": "Kent C. Dodds",
+    "role": "Creator of React Testing Library",
+    "credit": "Author of Epic React",
+    "photo": "kent",
+    "episode": 49
+  },
+  {
+    "name": "Dr. Barbara Oakley",
+    "role": "NYT bestselling author",
+    "credit": "Co-creator of Learning How to Learn",
+    "photo": "barbara",
+    "episode": 48
+  },
+  {
+    "name": "Ray Fernando",
+    "role": "12-year Apple engineering veteran",
+    "credit": "Helped build Apple Watch updates",
+    "photo": "ray",
+    "episode": 81
+  },
+  {
+    "name": "Andy Wong",
+    "role": "Software Engineer at Meta",
+    "credit": "Mentor to early-career engineers",
+    "photo": "andy",
+    "episode": 22
+  },
+  {
+    "name": "Shruti Kapoor",
+    "role": "Lead Member of Technical Staff, Slack",
+    "credit": "Staff Engineer at PayPal",
+    "photo": "shruti",
+    "episode": 15
+  },
+  {
+    "name": "Mark Thompson",
+    "role": "Developer Advocate at Google",
+    "credit": "Angular team · @marktechson",
+    "photo": "mark",
+    "episode": 23,
+    "alias": "Mark Techson"
+  },
+  {
+    "name": "Santiago Valdarrama",
+    "role": "Machine Learning Engineer",
+    "credit": "Instructor at ML School",
+    "photo": "santiago",
+    "episode": 27,
+    "alias": "svpino"
+  },
+  {
+    "name": "Adam Argyle",
+    "role": "Staff Design Engineer at Shopify",
+    "credit": "Creator of Open Props",
+    "photo": "adam",
+    "episode": 69
+  },
+  {
+    "name": "Robbie Wagner",
+    "role": "Staff Engineer at HashiCorp",
+    "credit": "Co-host of Whiskey Web and Whatnot",
+    "photo": "robbie",
+    "episode": 20,
+    "also": [
+      69
+    ]
+  },
+  {
+    "name": "James Q Quick",
+    "role": "Developer Educator at Cloudflare",
+    "credit": "Previously at Microsoft & Auth0",
+    "photo": "james",
+    "episode": 17,
+    "also": [
+      34
+    ],
+    "alias": "James Quick"
+  },
+  {
+    "name": "Dev Agrawal",
+    "role": "SolidJS core team member",
+    "credit": "DevRel at Clerk & PowerSync",
+    "photo": "dev",
+    "episode": 14
+  },
+  {
+    "name": "Chris Griffing",
+    "role": "Developer Advocate at GitKraken",
+    "credit": "Live coding on Twitch",
+    "photo": "griffing",
+    "episode": 73
+  },
+  {
+    "name": "Leah Thompson",
+    "role": "Marketing Engineer at Laravel",
+    "credit": "Developer Relations team",
+    "photo": "leah",
+    "episode": 26
+  },
+  {
+    "name": "Jeremy Parker",
+    "role": "Frontend Engineer at Sift",
+    "credit": "Developer tools and interfaces",
+    "photo": "parker",
+    "episode": 26
+  },
+  {
+    "name": "Yoo Jin Bae",
+    "role": "Software Engineer at NBCUniversal",
+    "credit": "Cloud infrastructure & DevOps",
+    "photo": "yoon",
+    "episode": 26,
+    "alias": "Yoon Bae"
+  },
+  {
+    "name": "Zac Wilson",
+    "role": "Co-creator of Seed Genius",
+    "credit": "Database tooling for developers",
+    "photo": "zac",
+    "episode": 26,
+    "alias": "Zachery Wilson"
+  }
+]

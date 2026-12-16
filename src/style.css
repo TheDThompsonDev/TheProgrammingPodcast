@@ -36,7 +36,7 @@ button, input { color: inherit; font: inherit }
 button, a { -webkit-tap-highlight-color: transparent; transition: color .2s, background-color .2s, transform .2s }
 button { cursor: pointer; background: none; border: 0; padding: 0; text-align: inherit }
 a { color: inherit; text-decoration: none }
-button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid #5279ff; outline-offset: 4px }
+:is(button, a, input, select, summary, iframe, audio):focus-visible { outline: 3px solid #5279ff; outline-offset: 4px }
 ::selection { background: #c0ceff; color: black }
 svg, img { display: block }
 .lucide { width: 20px; height: 20px; stroke-width: 2.1; flex-shrink: 0 }
@@ -64,7 +64,7 @@ nav a:hover, footer a:hover, .hosts a:hover, .appearances a:hover { color: var(-
 .light:hover { background: var(--ink); color: white }
 
 /* Cover */
-.actions { gap: 14px }
+.actions { gap: 14px; flex-wrap: wrap }
 .listen { position: relative }
 .listen .lucide-chevron-down { width: 17px; transition: transform .25s }
 .listen [aria-expanded=true] .lucide-chevron-down { transform: rotate(180deg) }
@@ -104,7 +104,7 @@ nav a:hover, footer a:hover, .hosts a:hover, .appearances a:hover { color: var(-
 
 .invitation p { margin: 18px auto 28px; max-width: 510px; font-size: 20px; text-wrap: balance }
 .invitation button { margin: auto }
-footer { padding-block: 32px }
+footer { padding-block: 32px; flex-wrap: wrap; gap: 12px; overflow-wrap: anywhere }
 
 /* Overlays */
 html:has(dialog[open]) { overflow: hidden }
@@ -148,7 +148,9 @@ dialog .row { margin-bottom: 22px }
 }
 @media (max-width: 760px) {
   .wrap { width: min(90%, 570px) }
-  header { height: 74px; gap: 10px }
+  header { min-height: 74px; height: auto; gap: 10px }
+  header .brand { min-width: 0 }
+  header .brand img { min-width: 0 }
   .brand { font-size: 15px }
   .brand img { width: 38px }
   .dark { margin-left: auto; height: 39px; font-size: 14px; padding: 0 15px; gap: 5px }
@@ -162,7 +164,7 @@ dialog .row { margin-bottom: 22px }
   .menu[aria-expanded=false] .lucide-x, .menu[aria-expanded=true] .lucide-menu { display: none }
 
   .actions .pill { font-size: clamp(14px, 3.4vw, 17px); padding: 0 clamp(15px, 4vw, 21px); gap: 7px; height: 48px }
-  #platforms { left: auto; right: 0 }
+  #platforms:not(.align-start) { left: auto; right: 0 }
   .tiles { grid-template-columns: 1fr; gap: 28px }
   .tile .play { width: 42px; height: 42px; left: 14px; bottom: 14px }
   .tiles strong { font-size: 23px }

@@ -2,7 +2,17 @@
 
 December 15, 2026 · Local production build and interactive preview · WCAG 2.2 AA target
 
-**The site has barriers that people can encounter today. Do not claim full conformance.** Start with navigation and playback. Both can move a listener away from the control they need next. A second priority is making each episode understandable without hearing the audio.
+## Follow-up on December 15, 2026
+
+The findings and evidence below record the original site. The current build shares the mobile menu across pages and moves focus to the player when a listener starts playback. Timestamp links are separate from the transcript paragraphs. A return button restores the selected passage or chapter. Listeners can skip a transcript and send a timestamped correction.
+
+The guest cards now take their names from the printed text. The logo row supports arrow keys and shows company names in forced colors. Automatic decorative motion ends within 4.5 seconds, with reduced motion still respected. Spacing, focus indicators and narrow layouts were adjusted. Local screenshot comparisons covered the homepage, lineup, Guests, Sponsors, archive and episode 85 at 1366, 390 and 320 CSS pixels.
+
+Run `npm run build`, `npm run check` and `npm run check:a11y`. The follow-up Chrome run used axe-core 4.14.1 for 103 scans covering 89 pages, eight additional narrow views and six menu or dialog states. No automated violations were reported. Review contrast over artwork, grain and overlapping layers manually. External frames were excluded. The keyboard tests use a stand-in for the embedded player and block external media, so they cover site controls and focus handoff only.
+
+**Open work** includes listening tests with screen readers, voice control, physical devices, browser zoom and real playback. Corrections include the host and guest introductions in episode 85. All 85 transcripts remain labeled automatic. For each release, compare the audio and captions with the published media, check speaker changes and on-screen information, and verify clip timing. Do not claim full conformance based on these checks.
+
+## Original review
 
 ## What worked in Chrome
 
@@ -66,7 +76,6 @@ Start with the homepage clips and newest guest episodes. Give listeners a correc
 
 ## Community and outreach
 
-- Add a footer link called **Accessibility and feedback**. Publish the accessibility target, known limitations, last review date, a monitored contact and how to request an alternative format. Only promise a response window the team can meet. Track fixes and close the loop with reporters.
 - Add a short **What to expect** section to the guest invitation. Give the actual time commitment, recording format, preparation, caption process and how to request accommodations privately. Allow a prospective guest to request the agenda in advance without disclosing a diagnosis.
 - Refresh the historical 40-episode platform split when current data is available. For sponsor decisions, include a dated measure such as median first-30-day downloads across the most recent ten episodes with a full 30-day window. Keep platform ratings distinct from unique listeners.
 - Invite and compensate disabled listeners for a short task-based test. Ask them to find an interview, play a specific passage, read along, report a correction and request guest accommodations. Retest their reported barriers after changes.

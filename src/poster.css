@@ -10,7 +10,7 @@ body::after {
 }
 .intro { position: relative; z-index: 2 }
 #headline {
-  width: fit-content; margin: 0 0 0 -.018em;
+  width: fit-content; max-width: 100%; overflow-wrap: anywhere; margin: 0 0 0 -.018em;
   font: 400 min(7.74vw, 118px)/1 var(--display);
   text-transform: uppercase; letter-spacing: -.025em;
   transform: rotate(-2.8deg); transform-origin: 38% 60%;
@@ -23,7 +23,7 @@ body::after {
 .wave { display: flex; gap: .045em; height: .52em; align-items: center; transform: rotate(1deg) }
 .wave i { display: block; width: .027em; background: var(--blue); border-radius: 9px }
 @media (prefers-reduced-motion: no-preference) {
-  .wave i { animation: levels 1.5s infinite ease-in-out }
+  .wave i { animation: levels 1.5s 3 ease-in-out }
   @keyframes levels { 0%, 100% { transform: scaleY(.6) } 35% { transform: scaleY(1.28) } 69% { transform: scaleY(.83) } }
   .intro h1 { animation: title-in .58s both cubic-bezier(.22,.8,.27,1) }
   .cover { animation: photo-in .72s both cubic-bezier(.22,.8,.27,1) }
@@ -52,12 +52,12 @@ body::after {
 .stamp .lucide { position: absolute; top: 32%; left: 34%; width: 36%; height: 36%; fill: var(--ink); stroke-width: 1.2 }
 .stamp:hover { transform: scale(1.09) rotate(-5deg) }
 @media (prefers-reduced-motion: no-preference) {
-  .stamp svg:first-child { animation: spin 24s linear infinite }
-  @keyframes spin { to { transform: rotate(360deg) } }
+  .stamp svg:first-child { animation: spin 4.5s ease-in-out }
+  @keyframes spin { 50% { transform: rotate(34deg) } }
 }
 .companies {
   background: var(--blue); color: white; position: relative; z-index: 1;
-  box-shadow: 0 3px 0 var(--blue); overflow-x: auto; scrollbar-width: none;
+  box-shadow: 0 3px 0 var(--blue); overflow-x: auto; scrollbar-width: thin; scrollbar-color: white var(--blue); scroll-padding-inline: 14px;
 }
 .companies .wrap {
   display: flex; align-items: center; gap: clamp(24px, 2.5vw, 40px);
@@ -83,6 +83,14 @@ body::after {
 .company-logos img[alt="freeCodeCamp"] { height: .59em }
 .company-logos .expo-mark { display: flex; align-items: center; gap: .13em; font-weight: 730; letter-spacing: -.045em }
 .company-logos .expo-mark img { height: .74em }
+.company-logos .added-company { display: flex; gap: .25em; font-size: .84em; font-weight: 750; white-space: nowrap }
+.added-company svg { fill: currentColor; width: 1em; height: 1em }
+.company-name { display: none }
+@media (forced-colors: active) {
+  .company-logos img, body::after, #guests::before { display: none }
+  .company-name { display: inline }
+  .company-logos button { border: 1px solid ButtonText; padding-inline: 10px }
+}
 
 /* The guest lineup */
 .block { padding-block: clamp(50px, 5.1vw, 88px) }
@@ -159,7 +167,7 @@ main h2 em { color: var(--blue); font: 400 .92em/1 var(--marker); text-transform
 .invitation .light:hover { color: var(--paper); background: var(--blue) }
 #highlights .row { margin: 20px 0 10px }
 #clip-count { font: 500 14px var(--mono) }
-#playlist { display: grid; grid-template-columns: repeat(3,1fr); gap: 8px }
+#playlist:not([hidden]) { display: grid; grid-template-columns: repeat(3,1fr); gap: 8px }
 #playlist button { display: flex; gap: 12px; background: #e9e8e2; align-items: center; border-radius: 8px; padding: 8px; font-weight: 700; line-height: 1.2; font-size: 15px }
 #playlist img { width: 34%; border-radius: 4px; aspect-ratio: 16/10; object-fit: cover }
 #playlist button:hover { background: #dfe4ff }

@@ -1,22 +1,9 @@
+import { setupNavigation } from './navigation'
 import { ArrowLeft, ArrowRight, ArrowUpRight, CirclePlay, Copy, Link, Menu, Play, Rss, Search, Star, X, createIcons } from 'lucide'
 
 createIcons({icons:{ ArrowLeft, ArrowRight, ArrowUpRight, CirclePlay, Copy, Link, Menu, Play, Rss, Search, Star, X }})
 const get = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T
-const menu = document.querySelector<HTMLButtonElement>('.menu')!
-function toggle(open: boolean) {
-  get('navigation').classList.toggle('open',open)
-  menu.setAttribute('aria-expanded', String(open))
-}
-menu.onclick = () => toggle(menu.getAttribute('aria-expanded') !== 'true')
-document.addEventListener('click', event => {
-  if (!menu.contains(event.target as Node)) toggle(false)
-})
-document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
-    toggle(false)
-    menu.focus()
-  }
-})
+setupNavigation()
 
 if (get('guest-query')) {
   const search = get<HTMLInputElement>('guest-query')
@@ -126,10 +113,15 @@ if (get('cards')) {
     filter()
   }
   get('clear').onclick = () => { input.value = year.value = ''; spoken.checked = false; filter(); input.focus() }
-  spoken.onchange = () => { filter(); input.focus() }
+  spoken.onchange = filter
   input.oninput = year.onchange = filter
   if (sort.value === 'old') get('cards').replaceChildren(...[...cards].reverse())
   filter()
+}
+
+function focusPlayer(player: HTMLElement) {
+  player.focus({ preventScroll: true })
+  player.scrollIntoView({ block: 'center', behavior: 'instant' })
 }
 
 function playVideo(container: Element, id: string, start: number, title: string) {
@@ -139,7 +131,7 @@ function playVideo(container: Element, id: string, start: number, title: string)
   frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'
   frame.allowFullscreen = true
   container.replaceChildren(frame)
-  container.scrollIntoView({block:'nearest'})
+  focusPlayer(frame)
 }
 
 for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-sample]')) {
@@ -164,15 +156,33 @@ if (get('watch')) {
   const video = get('watch')
   const cover = video.innerHTML
   const audio = document.querySelector('audio')!
+  const back = get<HTMLButtonElement>('return-to-source')
+  const status = get('playback-status')
   audio.onplay = () => { if (video.querySelector('iframe')) video.innerHTML = cover }
   document.addEventListener('click', event => {
     const link = (event.target as Element).closest<HTMLAnchorElement>('[data-video],[data-audio]')
     if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
     event.preventDefault()
+    status.textContent = ''
+    const passage = link.closest('.passage')
+    back.hidden = video.contains(link)
+    if (!back.hidden) {
+      const player = link.dataset.audio ? audio : video
+      player.after(back)
+      back.textContent = passage ? 'Return to passage' : 'Return to chapter'
+      back.onclick = () => {
+        const destination = link.getClientRects().length ? link : get('find')
+        destination.focus({ preventScroll: true })
+        destination.scrollIntoView({ block: 'center', behavior: 'instant' })
+        back.hidden = true
+      }
+    }
     if (link.dataset.audio) {
       audio.currentTime = Number(link.dataset.audio)
-      audio.play().catch(()=>{ audio.focus() })
-      audio.scrollIntoView({block:'center'})
+      focusPlayer(audio)
+      audio.play().catch(error => {
+        if (error.name !== 'AbortError') status.textContent = 'Audio could not play. Try one of the listening links above.'
+      })
     } else {
       audio.pause()
       playVideo(video,video.dataset.id!,Number(link.dataset.video),document.querySelector('h1')!.innerText)
@@ -181,28 +191,52 @@ if (get('watch')) {
 }
 if (get('find')) {
   const find = get<HTMLInputElement>('find')
-  const rows = [...document.querySelectorAll<HTMLElement>('.passages a')].map(row => {
-    const span = row.querySelector('span')!
-    return {row, span, text:span.textContent!}
+  const passages = document.querySelector<HTMLElement>('.passages')!
+  const rows = [...passages.querySelectorAll<HTMLElement>('.passage')].map(row => {
+    const paragraph = row.querySelector('p')!
+    return { row, paragraph, text: paragraph.textContent! }
   })
+  const time = get<HTMLSelectElement>('correction-time')
+  const email = get<HTMLAnchorElement>('correction-email')
+  const mailto = email.href
+  function updateCorrection() {
+    const url = new URL(location.pathname + '#' + time.value, location.origin)
+    const timestamp = time.selectedOptions[0].text
+    email.href = mailto + '&body=' + encodeURIComponent(`At ${timestamp} in ${url.href}\n\nSuggested correction\n`)
+  }
+  function selectPassage(id: string) {
+    if (!id.startsWith('passage-') || !document.getElementById(id)) return
+    time.value = id
+    updateCorrection()
+  }
+  time.onchange = updateCorrection
+  updateCorrection()
+  selectPassage(location.hash.slice(1))
+  window.addEventListener('hashchange', () => selectPassage(location.hash.slice(1)))
+  passages.addEventListener('focusin', event => {
+    const row = (event.target as Element).closest('.passage')
+    if (row) selectPassage(row.id)
+  })
+
   find.oninput = () => {
     let count = 0
     const term = find.value.trim().toLowerCase()
-    for (const { row,span,text } of rows) {
+    for (const { row, paragraph, text } of rows) {
       const offset = text.toLowerCase().indexOf(term)
       row.hidden = offset < 0
       if (row.hidden) continue
       count++
-      if (!term) span.textContent = text
+      if (count === 1 && term) selectPassage(row.id)
+      if (!term) paragraph.textContent = text
       else {
         const mark = document.createElement('mark')
         mark.textContent = text.slice(offset, offset + term.length)
-        span.replaceChildren(text.slice(0,offset), mark, text.slice(offset + term.length))
+        paragraph.replaceChildren(text.slice(0,offset), mark, text.slice(offset + term.length))
       }
     }
     get('hits').textContent = term ? count + (count === 1 ? ' passage' : ' passages') : ''
     if (get('transcript').getBoundingClientRect().top < 0) {
-      get('transcript').scrollIntoView({behavior:'instant'})
+      passages.scrollIntoView({behavior:'instant'})
     }
   }
 }
