@@ -58,15 +58,14 @@ function guestDirectory(guests, home, art) {
       ${guestPrint(guest,index)}
     </a>`).join('')
   // Reuse the homepage stage and invitation, including its brush and dot patterns.
-  const dots = art.match(/<pattern id="dots"[\s\S]*?<\/pattern>/)[0]
-  const brush = art.match(/<g id="blue-brush"[\s\S]*?\n  <\/g>/)[0]
+  const stageArt = art.match(/<defs id="stage-art">[\s\S]*?<\/defs>/)[0]
   const stage = home.match(/<div class="guest-stage">[\s\S]*?<\/button>\s*<\/div>\s*<\/div>/)[0]
     .replace('<button class="lineup-card guest-invite" data-contact>', () =>
       cards + '<a class="lineup-card guest-invite" href="/#be-a-guest">')
     .replace('</button>', '</a>')
   return `<main id="main" class="directory">
     <section id="guests" aria-labelledby="guest-title">
-      <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>${dots}${brush}</defs></svg>
+      <svg width="0" height="0" aria-hidden="true" style="position:absolute">${stageArt}</svg>
       <div class="wrap">
         <div class="directory-head">
           <h1 id="guest-title">The guest <em>lineup</em></h1>
@@ -219,7 +218,7 @@ function sponsor(home, art, list) {
   </main>`
 }
 
-export function makeSite({ site, shell, episodes, guests, home, art }) {
+export function makeSite({ site, shareImage, shell, episodes, guests, home, art }) {
   const list = episodes.map(row => {
     const meta = read('content/episodes/' + row.number + '.json')
     const people = guests.filter(g=>g.episode===row.number || g.also?.includes(row.number))
@@ -249,7 +248,7 @@ export function makeSite({ site, shell, episodes, guests, home, art }) {
       : isSponsor
       ? 'Reach software developers with Danny Thompson and Leon Noel. Explore past sponsors and request advertising rates and availability.'
       : 'Browse every episode of The Programming Podcast by topic, guest or year. Find videos, audio, transcripts, show notes and chapter links.'
-    const image = site + (e ? '/episodes/'+e.number+'.jpg' : '/share.jpg')
+    const image = e ? site + '/episodes/' + e.number + '.jpg' : shareImage
     const canonical = site + path
     const schema = { '@context':'https://schema.org', name:e?.title ?? title, url:canonical, description, image }
     if(e) Object.assign(schema, {
@@ -273,9 +272,14 @@ export function makeSite({ site, shell, episodes, guests, home, art }) {
       <meta property="og:title" content="${esc(title)}">
       <meta property="og:description" content="${esc(description)}">
       <meta property="og:image" content="${esc(image)}">
+      ${e ? '' : `<meta property="og:image:width" content="1200">
+      <meta property="og:image:height" content="630">
+      <meta property="og:image:alt" content="The Programming Podcast with Danny Thompson and Leon Noel">
+      <meta name="twitter:image:alt" content="The Programming Podcast with Danny Thompson and Leon Noel">`}
       <meta property="og:url" content="${esc(canonical)}">
       <meta property="og:type" content="website">
       <meta name="twitter:card" content="summary_large_image">
+      <meta name="twitter:image" content="${esc(image)}">
       ${jsonld(schema)}`
     const content = e ? detail(e,list) : isGuests ? guestDirectory(guests,home,art) : isSponsor ? sponsor(home,art,list) : archive(list)
     const active = e ? '/episodes/' : path

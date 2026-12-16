@@ -37,7 +37,11 @@ The video player offers Copy link for an episode, chapter or clip. Shared links 
 
 Edit display titles in `content/catalog.json` if needed. Guest credits, curated highlights and clip times are maintained in `src/data.ts`. The guest grid shows the full guest list in order. Each card displays a role and a second career credit. Both are searchable in the episode archive. Guest images live in `public/guests/`, with hand-drawn portrait masks and colors in `src/prints.ts`. Clip start and end values are seconds into the full YouTube episode, with previews in `public/episodes/clip{number}.jpg`. The cover and invitation currently open the first clip with Logan Kilpatrick. Update their episode and clip attributes in `index.html` if you change that order.
 
-YouTube views and subscribers are a snapshot. Update those figures and links in `index.html`. The episode count comes from the list. Host artwork in `src/art.svg` uses two masks specific to the composition of `public/hosts.jpg`. Update the static `public/share.jpg` separately when changing the cover.
+YouTube views and subscribers are a snapshot. Update those figures and links in `index.html`. The episode count comes from the list.
+
+The homepage hero, guest invitation and sponsors page share `src/art.svg`. Its outer clip path aligns both photos with the blue brush. The guest directory reuses the `stage-art` definitions for its backdrop. If you rename `public/hero-danny.webp` or `public/hero-leon.webp`, update the SVG and the preloads in `index.html`.
+
+After changing the hero, run `npm run share` with Chrome or Playwright Chromium installed. Review the 1200 × 630 preview in `public/share.jpg` and include it with the changes before building. Individual episode links use their own thumbnails.
 
 ## Content sources
 

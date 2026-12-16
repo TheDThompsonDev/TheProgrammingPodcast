@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto'
 import { readFileSync, existsSync, mkdirSync, writeFileSync } from 'node:fs'
 import { dirname } from 'node:path'
 import { defineConfig } from 'vite'
@@ -11,7 +12,12 @@ const site = new URL(process.env.SITE_URL || (process.env.VERCEL_PROJECT_PRODUCT
   : 'https://www.programmingpodcast.com')).origin
 
 const read = path => readFileSync(path, 'utf8')
-const render = makeSite({ site, episodes, guests, shell: read('page.html'), home: read('index.html'), art: read('src/art.svg') })
+// Give crawlers a fresh image URL whenever the social card changes.
+const version = existsSync('public/share.jpg')
+  ? '?v=' + createHash('sha256').update(readFileSync('public/share.jpg')).digest('hex').slice(0, 12)
+  : ''
+const shareImage = site + '/share.jpg' + version
+const render = makeSite({ site, shareImage, episodes, guests, shell: read('page.html'), home: read('index.html'), art: read('src/art.svg') })
 const input = ['index.html']
 // Use the same crawlable HTML for local development and production builds.
 for (const path of render.paths) {
@@ -32,7 +38,7 @@ export default defineConfig({
     name: 'podcast-home',
     transformIndexHtml(html, ctx) {
       if (ctx.path !== '/index.html') return html
-      return html.replace('content="/share.jpg"', 'content="' + site + '/share.jpg"')
+      return html.replaceAll('content="/share.jpg"', 'content="' + shareImage + '"')
         .replace('<!--audience-->', audienceBreakdown)
         .replace('id="listener-score"></span>', 'id="listener-score">' + listenerScore + '</span>')
         .replace('id="rating-count"></span>', 'id="rating-count">' + totalRatings.toLocaleString('en-US') + '</span>')

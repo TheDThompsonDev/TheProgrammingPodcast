@@ -17,6 +17,8 @@ assert(read('dist/robots.txt').includes(origin + '/sitemap.xml'))
 const paths = ['/', '/guests/', '/episodes/', '/sponsors/', ...catalog.map(e=>'/episodes/'+e.number+'/')]
 const mapUrls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1])
 assert.deepEqual(mapUrls.sort(), paths.map(p=>origin+p).sort())
+const shareImage = read('dist/index.html').match(/property="og:image" content="([^"]+)"/)?.[1]
+assert(shareImage?.startsWith(origin + '/share.jpg?v=') && existsSync('dist/share.jpg'), 'Missing social preview')
 const seen = new Set()
 function unique(value, message) {
   assert(value && !seen.has(value), message + ' missing or repeated')
@@ -27,6 +29,10 @@ let chapters = 0, words = 0, fromAudio = 0, seconds = 0
 for (const path of paths) {
   const html = read('dist' + path + 'index.html')
   assert(html.includes('rel="canonical" href="' + origin + path + '"'), path + ' canonical')
+  const number = path.match(/^\/episodes\/(\d+)\/$/)?.[1]
+  const image = number ? origin + '/episodes/' + number + '.jpg' : shareImage
+  assert(html.includes('property="og:image" content="' + image + '"'), path + ' Open Graph image')
+  assert(html.includes('name="twitter:image" content="' + image + '"'), path + ' Twitter image')
   const navigation = html.match(/<nav id="navigation"[\s\S]*?<\/nav>/)?.[0]
   assert(['/guests/', '/episodes/', '/sponsors/'].every(href=>navigation?.includes('href="'+href+'"')), path + ' navigation')
   unique(html.match(/<title>([^<]+)<\/title>/)?.[1], path + ' title')

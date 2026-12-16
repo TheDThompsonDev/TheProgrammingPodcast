@@ -41,7 +41,7 @@ body::after {
 .hero .stroke { border-color: var(--ink) }
 .cover { position: relative; width: 109%; margin-left: -3%; isolation: isolate }
 #art { transform: rotate(1deg); pointer-events: none }
-#art .labels { font: 700 45px Caveat, cursive }
+#show-art .labels { font: 700 45px Caveat, cursive }
 #art > svg { width: 100% }
 .stamp {
   position: absolute; bottom: 0; right: 4%; border-radius: 50%; background: var(--flash);
